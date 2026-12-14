@@ -1,10 +1,12 @@
 name: Package Windows release
 
 on:
+  push:
+    branches: ['release/v*']
   workflow_dispatch:
     inputs:
       tag:
-        description: Tag for the existing draft release
+        description: Version tag to publish from this revision
         required: true
         type: string
 
@@ -16,31 +18,46 @@ jobs:
     runs-on: windows-latest
     env:
       GH_TOKEN: ${{ github.token }}
-      RELEASE_TAG: ${{ inputs.tag }}
+      RELEASE_REF: ${{ inputs.tag || github.ref_name }}
     steps:
       - uses: actions/checkout@v4
         with:
           persist-credentials: false
-      - name: Confirm the tag and empty draft
+      - name: Check the release version
         shell: pwsh
         run: |
-          if ($env:RELEASE_TAG -cnotmatch '^v\d+\.\d+\.\d+(-preview\.\d+)?$') { throw 'Invalid release tag.' }
-          $release = gh release view $env:RELEASE_TAG --repo $env:GITHUB_REPOSITORY --json isDraft,assets | ConvertFrom-Json
-          if ($LASTEXITCODE -ne 0 -or !$release.isDraft -or $release.assets.Count -ne 0) { throw 'An empty draft release is required.' }
-      - uses: actions/checkout@v4
-        with:
-          ref: refs/tags/${{ inputs.tag }}
-          path: release-source
-          persist-credentials: false
+          $tag = $env:RELEASE_REF -creplace '^release/', ''
+          if ($tag -cnotmatch '^v\d+\.\d+\.\d+(-preview\.\d+)?$') { throw 'Invalid release tag.' }
+          [xml]$project = Get-Content -LiteralPath .\StashLens\StashLens.csproj -Raw
+          if ("v$($project.Project.PropertyGroup.Version)" -cne $tag) { throw 'The release tag does not match the project version.' }
+          "RELEASE_TAG=$tag" >> $env:GITHUB_ENV
       - uses: actions/setup-dotnet@v4
         with:
-          global-json-file: release-source/global.json
+          global-json-file: global.json
       - name: Build and verify the Windows ZIP
         shell: pwsh
         run: |
-          .\scripts\package-windows-release.ps1 -SourceRoot .\release-source -OutputDirectory (Join-Path $env:RUNNER_TEMP 'windows-release') -Tag $env:RELEASE_TAG
-      - name: Attach the verified ZIP and checksum
+          .\scripts\package-windows-release.ps1 -SourceRoot . -OutputDirectory (Join-Path $env:RUNNER_TEMP 'windows-release') -Tag $env:RELEASE_TAG
+      - name: Publish the verified ZIP and checksum
         shell: pwsh
         run: |
           $archive = Join-Path $env:RUNNER_TEMP 'windows-release\StashScanner-Windows-x64.zip'
-          gh release upload $env:RELEASE_TAG $archive "$archive.sha256" --repo $env:GITHUB_REPOSITORY
+          $checksum = (Get-FileHash -LiteralPath $archive -Algorithm SHA256).Hash.ToLowerInvariant()
+          $notes = Join-Path $env:RUNNER_TEMP 'windows-release-notes.md'
+          @"
+          ## Windows x64
+
+          Extract the whole ZIP and open StashScanner.exe. The package includes the app, native DLLs and the .NET Desktop Runtime. The package passed the Windows startup check with its bundled runtime.
+
+          Windows ZIP SHA-256
+
+          $checksum
+
+          The tagged source is available for inspection. You may download and run the official compiled app. Reusing the original code requires permission. [Source terms](https://github.com/vibe-coding-life/StashScanner/blob/$env:RELEASE_TAG/LICENSE)
+          "@ | Set-Content -LiteralPath $notes -Encoding utf8
+          gh release create $env:RELEASE_TAG $archive "$archive.sha256" --repo $env:GITHUB_REPOSITORY --target $env:GITHUB_SHA --title "StashScanner $env:RELEASE_TAG" --prerelease --draft --notes-file $notes
+          if ($LASTEXITCODE -ne 0) { throw 'The release archive could not be attached.' }
+          $release = gh release view $env:RELEASE_TAG --repo $env:GITHUB_REPOSITORY --json assets | ConvertFrom-Json
+          $binary = $release.assets | Where-Object { $_.name -ceq 'StashScanner-Windows-x64.zip' }
+          if ($binary.digest -cne "sha256:$checksum") { throw 'The uploaded archive checksum differs from the build.' }
+          gh release edit $env:RELEASE_TAG --repo $env:GITHUB_REPOSITORY --draft=false
