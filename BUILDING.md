@@ -1,6 +1,8 @@
 # Build StashScanner on Windows
 
-Use a Windows x64 machine and install the x64 .NET SDK specified in [global.json](global.json). The SDK includes the desktop runtime used to run a framework-dependent build. Native OCR also uses the [Microsoft Visual C++ x64 Redistributable](https://aka.ms/vs/17/release/vc_redist.x64.exe).
+Get written permission before compiling the original source. [Source terms](LICENSE) · [Request permission](mailto:contact@stashscanner.com)
+
+Use a Windows x64 machine and install the x64 .NET 10 SDK specified in `global.json`. Download and extract the source ZIP for the release you want to build. [SDK version](global.json) · [.NET 10 downloads](https://dotnet.microsoft.com/download/dotnet/10.0) · [Releases](https://github.com/vibe-coding-life/StashScanner/releases) The SDK includes the desktop runtime used to run a framework-dependent build. Native OCR also uses the [Microsoft Visual C++ x64 Redistributable](https://aka.ms/vs/17/release/vc_redist.x64.exe).
 
 ## Compile and run
 
