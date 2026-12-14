@@ -8,8 +8,9 @@ if ($env:OS -ne 'Windows_NT') { throw 'Run this script with the Windows x64 .NET
 if ($Tag -cnotmatch '^v\d+\.\d+\.\d+(-preview\.\d+)?$') { throw "Unexpected release tag: $Tag" }
 
 $source = (Resolve-Path -LiteralPath $SourceRoot).Path
-$destination = Join-Path $OutputDirectory 'StashScanner'
-if (Test-Path -LiteralPath $OutputDirectory) { throw 'Choose a new package output directory.' }
+$outputRoot = $ExecutionContext.SessionState.Path.GetUnresolvedProviderPathFromPSPath($OutputDirectory)
+$destination = Join-Path $outputRoot 'StashScanner'
+if (Test-Path -LiteralPath $outputRoot) { throw 'Choose a new package output directory.' }
 New-Item -ItemType Directory -Path $destination | Out-Null
 
 Push-Location -LiteralPath $source
@@ -48,7 +49,7 @@ try {
     & (Join-Path $source 'scripts\test-windows-startup.ps1') -PackagePath $destination -RequireBundledRuntime
 
     $archiveName = 'StashScanner-Windows-x64.zip'
-    $archive = Join-Path $OutputDirectory $archiveName
+    $archive = Join-Path $outputRoot $archiveName
     Compress-Archive -Path (Join-Path $destination '*') -DestinationPath $archive -CompressionLevel Fastest
     if ((Get-Item -LiteralPath $archive).Length -gt 256MB) { throw 'The download exceeds the updater size limit.' }
     $digest = (Get-FileHash -LiteralPath $archive -Algorithm SHA256).Hash.ToLowerInvariant()
