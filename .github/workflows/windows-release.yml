@@ -1,0 +1,46 @@
+name: Package Windows release
+
+on:
+  workflow_dispatch:
+    inputs:
+      tag:
+        description: Tag for the existing draft release
+        required: true
+        type: string
+
+permissions:
+  contents: write
+
+jobs:
+  package:
+    runs-on: windows-latest
+    env:
+      GH_TOKEN: ${{ github.token }}
+      RELEASE_TAG: ${{ inputs.tag }}
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - name: Confirm the tag and empty draft
+        shell: pwsh
+        run: |
+          if ($env:RELEASE_TAG -cnotmatch '^v\d+\.\d+\.\d+(-preview\.\d+)?$') { throw 'Invalid release tag.' }
+          $release = gh release view $env:RELEASE_TAG --repo $env:GITHUB_REPOSITORY --json isDraft,assets | ConvertFrom-Json
+          if ($LASTEXITCODE -ne 0 -or !$release.isDraft -or $release.assets.Count -ne 0) { throw 'An empty draft release is required.' }
+      - uses: actions/checkout@v4
+        with:
+          ref: refs/tags/${{ inputs.tag }}
+          path: release-source
+          persist-credentials: false
+      - uses: actions/setup-dotnet@v4
+        with:
+          global-json-file: release-source/global.json
+      - name: Build and verify the Windows ZIP
+        shell: pwsh
+        run: |
+          .\scripts\package-windows-release.ps1 -SourceRoot .\release-source -OutputDirectory (Join-Path $env:RUNNER_TEMP 'windows-release') -Tag $env:RELEASE_TAG
+      - name: Attach the verified ZIP and checksum
+        shell: pwsh
+        run: |
+          $archive = Join-Path $env:RUNNER_TEMP 'windows-release\StashScanner-Windows-x64.zip'
+          gh release upload $env:RELEASE_TAG $archive "$archive.sha256" --repo $env:GITHUB_REPOSITORY
