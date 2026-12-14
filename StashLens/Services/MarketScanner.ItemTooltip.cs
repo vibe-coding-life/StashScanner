@@ -21,9 +21,18 @@ public sealed partial class MarketScanner
         var proposed=dark.FindContoursAsArray(RetrievalModes.List,ContourApproximationModes.ApproxSimple)
             .Concat(separated.FindContoursAsArray(RetrievalModes.List,ContourApproximationModes.ApproxSimple)).Concat(edges.FindContoursAsArray(RetrievalModes.List,ContourApproximationModes.ApproxSimple)).Select(Cv2.BoundingRect)
             .Where(r=>r.Left>0&&r.Top>0&&r.Right<search.Width&&r.Bottom<search.Height)
-            .Where(r=>r.Width>=75*scale&&r.Width<=850*scale&&r.Height>=18*scale&&r.Height<=110*scale&&r.Width>=r.Height*2.4)
-            .Where(r=>Math.Max(0,Math.Max(r.Left+search.X-cursor.X,cursor.X-r.Right-search.X))<=120*scale
-                &&Math.Max(0,Math.Max(r.Top+search.Y-cursor.Y,cursor.Y-r.Bottom-search.Y))<=100*scale)
+            .Where(r => r.Width <= 850 * scale && r.Height >= 18 * scale && r.Height <= 110 * scale)
+            .Where(r =>
+            {
+                int horizontalGap = Math.Max(0, Math.Max(r.Left + search.X - cursor.X, cursor.X - r.Right - search.X));
+                int verticalGap = Math.Max(0, Math.Max(r.Top + search.Y - cursor.Y, cursor.Y - r.Bottom - search.Y));
+                if (horizontalGap > 120 * scale || verticalGap > 100 * scale) return false;
+                if (r.Width >= 75 * scale && r.Width >= r.Height * 2.4) return true;
+
+                // Short item names use narrower popups close to the cursor.
+                return r.Height >= 30 * scale && r.Height <= 48 * scale && r.Width >= 52 * scale
+                    && r.Width >= r.Height * 1.4 && horizontalGap <= 24 * scale && verticalGap <= 24 * scale;
+            })
             .Where(r=>
             {
                 int count=0,black=0;
