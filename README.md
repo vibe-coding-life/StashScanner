@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="StashLens/Assets/app-logo.png" alt="StashScanner logo" width="160" height="160">
+  <img src="assets/logo.png" alt="StashScanner website logo" width="540" height="180">
 </p>
 
 # StashScanner
