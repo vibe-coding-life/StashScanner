@@ -1,0 +1,1503 @@
+{
+  "version": 1,
+  "glyphs": [
+    {
+      "character": "S",
+      "width": 6,
+      "height": 8,
+      "ink": "AAEBAQEBAQEAAAAAAQAAAAAAAQEBAAAAAAABAQEAAAAAAAEBAAAAAAABAQEBAQEA",
+      "source": "user-fixture:2026-10-13-clean-tarkov-3-ammo-windows.png#0-0-4; explicitly designated font training"
+    },
+    {
+      "character": "P",
+      "width": 6,
+      "height": 8,
+      "ink": "AQEBAQEAAQAAAAEBAQAAAAABAQAAAAABAQEBAQEBAQEAAAAAAQAAAAAAAQAAAAAA",
+      "source": "user-fixture:2026-10-13-clean-tarkov-3-ammo-windows.png#0-0-4; explicitly designated font training"
+    },
+    {
+      "character": "-",
+      "width": 5,
+      "height": 8,
+      "ink": "AAAAAAAAAAAAAAAAAAAAAAAAAAABAQEBAQAAAAAAAAAAAAAAAAAAAA==",
+      "source": "user-fixture:2026-10-13-clean-tarkov-3-ammo-windows.png#0-0-4; explicitly designated font training"
+    },
+    {
+      "character": "6",
+      "width": 6,
+      "height": 8,
+      "ink": "AAEBAQEBAQEAAAABAQAAAAAAAQEBAQEAAQABAQEBAQAAAAABAQAAAAABAQEBAQEA",
+      "source": "user-fixture:2026-10-13-clean-tarkov-3-ammo-windows.png#0-0-4; explicitly designated font training"
+    },
+    {
+      "character": "S",
+      "width": 6,
+      "height": 8,
+      "ink": "AAEBAQEAAQEAAAAAAQAAAAAAAAEBAAAAAAABAQEAAAAAAAEBAAAAAAABAQEBAQEA",
+      "source": "user-fixture:2026-10-13-clean-tarkov-3-ammo-windows.png#0-0-4; explicitly designated font training"
+    },
+    {
+      "character": "P",
+      "width": 6,
+      "height": 8,
+      "ink": "AQEBAQEAAQAAAAABAQAAAAABAQAAAAABAQEBAQEAAQAAAAAAAQAAAAAAAQAAAAAA",
+      "source": "user-fixture:2026-10-13-clean-tarkov-3-ammo-windows.png#0-0-4; explicitly designated font training"
+    },
+    {
+      "character": "6",
+      "width": 6,
+      "height": 8,
+      "ink": "AAEBAQEBAQAAAAAAAQAAAAAAAQEBAQEAAQAAAAEBAQAAAAABAQAAAAABAQEBAQEA",
+      "source": "user-fixture:2026-10-13-clean-tarkov-3-ammo-windows.png#0-0-4; explicitly designated font training"
+    },
+    {
+      "character": "S",
+      "width": 6,
+      "height": 8,
+      "ink": "AAEBAQEAAQEAAAAAAQAAAAAAAAEBAAAAAAAAAQEAAAAAAAABAAAAAAABAQEBAQEA",
+      "source": "user-fixture:2026-10-13-clean-tarkov-3-ammo-windows.png#0-0-4; explicitly designated font training"
+    },
+    {
+      "character": "6",
+      "width": 6,
+      "height": 8,
+      "ink": "AAEBAQEAAQAAAAAAAQAAAAAAAQEBAQEAAQAAAAEBAQAAAAABAQAAAAABAAEBAQEA",
+      "source": "user-fixture:2026-10-13-clean-tarkov-3-ammo-windows.png#0-0-4; explicitly designated font training"
+    },
+    {
+      "character": "M",
+      "width": 8,
+      "height": 8,
+      "ink": "AQAAAAAAAQEBAQAAAAABAQEBAAAAAQEBAQABAAABAQEBAAEBAQABAQEAAAEBAAEBAQAAAQAAAQEBAAAAAAABAQ==",
+      "source": "user-fixture:2026-10-13-clean-tarkov-3-ammo-windows.png#0-0-5; explicitly designated font training"
+    },
+    {
+      "character": "8",
+      "width": 6,
+      "height": 8,
+      "ink": "AAEBAQEAAAEAAAABAQEAAAABAAEAAQEBAAEBAQEBAQEAAAABAQEAAAABAAEBAQEB",
+      "source": "user-fixture:2026-10-13-clean-tarkov-3-ammo-windows.png#0-0-5; explicitly designated font training"
+    },
+    {
+      "character": "0",
+      "width": 6,
+      "height": 8,
+      "ink": "AAEBAQEAAQAAAAEBAQAAAQEBAQABAQEBAQABAAEBAQEBAAEBAQEAAAEBAQEBAQEA",
+      "source": "user-fixture:2026-10-13-clean-tarkov-3-ammo-windows.png#0-0-5; explicitly designated font training"
+    },
+    {
+      "character": "M",
+      "width": 8,
+      "height": 8,
+      "ink": "AQAAAAAAAQEBAQAAAAABAQEBAAAAAQEBAQABAAABAAEBAAEBAQAAAQEAAAEBAAABAQAAAAAAAAEBAAAAAAAAAQ==",
+      "source": "user-fixture:2026-10-13-clean-tarkov-3-ammo-windows.png#0-0-5; explicitly designated font training"
+    },
+    {
+      "character": "8",
+      "width": 6,
+      "height": 8,
+      "ink": "AAEBAQEAAAEAAAABAAEAAAABAAEAAAABAAEBAQEBAQEAAAABAQEAAAABAAEBAQEB",
+      "source": "user-fixture:2026-10-13-clean-tarkov-3-ammo-windows.png#0-0-5; explicitly designated font training"
+    },
+    {
+      "character": "M",
+      "width": 8,
+      "height": 8,
+      "ink": "AQAAAAAAAQEBAQAAAAABAQEBAAAAAQEBAQABAAABAAEBAAEAAQAAAQEAAAEBAAABAQAAAAAAAAEBAAAAAAAAAQ==",
+      "source": "user-fixture:2026-10-13-clean-tarkov-3-ammo-windows.png#0-0-5; explicitly designated font training"
+    },
+    {
+      "character": "8",
+      "width": 5,
+      "height": 8,
+      "ink": "AAEBAQABAAAAAQEAAAABAQAAAAEBAQEBAQEAAAABAQAAAAEBAQEBAQ==",
+      "source": "user-fixture:2026-10-13-clean-tarkov-3-ammo-windows.png#0-0-5; explicitly designated font training"
+    },
+    {
+      "character": "0",
+      "width": 5,
+      "height": 8,
+      "ink": "AAEBAQEBAAAAAQEAAAEBAQAAAQEBAAEAAQEBAAABAQEAAAEBAQEBAQ==",
+      "source": "user-fixture:2026-10-13-clean-tarkov-3-ammo-windows.png#0-0-5; explicitly designated font training"
+    },
+    {
+      "character": "M",
+      "width": 8,
+      "height": 8,
+      "ink": "AQAAAAAAAQEBAQAAAAEBAQEBAAAAAQEBAQEBAAEBAQEBAAEAAQABAQEAAQEBAAEBAQAAAQAAAQEBAAAAAAABAQ==",
+      "source": "user-fixture:2026-10-13-clean-tarkov-3-ammo-windows.png#0-1-1; explicitly designated font training"
+    },
+    {
+      "character": "8",
+      "width": 6,
+      "height": 8,
+      "ink": "AAEBAQEAAQEAAAEBAQEAAAABAQEBAQEBAQEBAQEBAQAAAAABAQAAAAABAAEBAQEB",
+      "source": "user-fixture:2026-10-13-clean-tarkov-3-ammo-windows.png#0-1-1; explicitly designated font training"
+    },
+    {
+      "character": "5",
+      "width": 6,
+      "height": 8,
+      "ink": "AQEBAQEBAQEAAAAAAQEAAAAAAQEBAQEAAAEBAQEBAAAAAAABAAAAAAABAQEBAQEB",
+      "source": "user-fixture:2026-10-13-clean-tarkov-3-ammo-windows.png#0-1-1; explicitly designated font training"
+    },
+    {
+      "character": "6",
+      "width": 6,
+      "height": 8,
+      "ink": "AAEBAQEBAQEAAAABAQEAAAAAAQEBAQEAAQEBAQEBAQEAAAABAQEAAAABAAEBAQEB",
+      "source": "user-fixture:2026-10-13-clean-tarkov-3-ammo-windows.png#0-1-1; explicitly designated font training"
+    },
+    {
+      "character": "A",
+      "width": 6,
+      "height": 8,
+      "ink": "AAABAQAAAAABAQAAAAABAQEAAAEBAAEAAAEAAAEAAAEBAQEBAQEAAAABAQAAAAAB",
+      "source": "user-fixture:2026-10-13-clean-tarkov-3-ammo-windows.png#0-1-1; explicitly designated font training"
+    },
+    {
+      "character": "1",
+      "width": 4,
+      "height": 8,
+      "ink": "AAEBAAEBAQAAAAEAAAABAAAAAQAAAAEAAAABAAEBAQE=",
+      "source": "user-fixture:2026-10-13-clean-tarkov-3-ammo-windows.png#0-1-1; explicitly designated font training"
+    },
+    {
+      "character": "M",
+      "width": 7,
+      "height": 8,
+      "ink": "AQAAAAAAAQEBAAAAAAEBAQAAAAEBAQEBAAEBAQEAAQABAAEBAAABAQABAQAAAAAAAQEAAAAAAAE=",
+      "source": "user-fixture:2026-10-13-clean-tarkov-3-ammo-windows.png#0-1-1; explicitly designated font training"
+    },
+    {
+      "character": "8",
+      "width": 6,
+      "height": 8,
+      "ink": "AAEBAQEAAQEAAAEBAQAAAAABAQEAAAEBAAEBAQEBAQAAAAABAQAAAAABAAEBAQEB",
+      "source": "user-fixture:2026-10-13-clean-tarkov-3-ammo-windows.png#0-1-1; explicitly designated font training"
+    },
+    {
+      "character": "5",
+      "width": 5,
+      "height": 8,
+      "ink": "AQEBAQEBAAAAAAEAAAAAAQEBAQAAAAABAQAAAAABAAAAAAEBAQEBAQ==",
+      "source": "user-fixture:2026-10-13-clean-tarkov-3-ammo-windows.png#0-1-1; explicitly designated font training"
+    },
+    {
+      "character": "6",
+      "width": 6,
+      "height": 8,
+      "ink": "AAEBAQEBAQEAAAABAQEAAAAAAQEBAQEAAQEAAAEBAQEAAAABAQEAAAABAAEBAQEB",
+      "source": "user-fixture:2026-10-13-clean-tarkov-3-ammo-windows.png#0-1-1; explicitly designated font training"
+    },
+    {
+      "character": "M",
+      "width": 7,
+      "height": 8,
+      "ink": "AQAAAAAAAQEAAAAAAAEBAQAAAAEBAQEBAAEBAQEAAQABAAEBAAABAAABAQAAAAAAAQEAAAAAAAE=",
+      "source": "user-fixture:2026-10-13-clean-tarkov-3-ammo-windows.png#0-1-1; explicitly designated font training"
+    },
+    {
+      "character": "8",
+      "width": 6,
+      "height": 8,
+      "ink": "AAEBAQEAAQEAAAABAQAAAAABAQEAAAEBAAEBAQEBAQAAAAABAQAAAAABAAEBAQEA",
+      "source": "user-fixture:2026-10-13-clean-tarkov-3-ammo-windows.png#0-1-1; explicitly designated font training"
+    },
+    {
+      "character": "5",
+      "width": 5,
+      "height": 8,
+      "ink": "AQEBAQEBAAAAAAEAAAAAAQEBAQAAAAABAQAAAAABAAAAAAEBAQEBAA==",
+      "source": "user-fixture:2026-10-13-clean-tarkov-3-ammo-windows.png#0-1-1; explicitly designated font training"
+    },
+    {
+      "character": "6",
+      "width": 6,
+      "height": 8,
+      "ink": "AAEBAQEBAAEAAAAAAQAAAAAAAQEBAQEAAQEAAAABAQAAAAABAQAAAAABAAEBAQEB",
+      "source": "user-fixture:2026-10-13-clean-tarkov-3-ammo-windows.png#0-1-1; explicitly designated font training"
+    },
+    {
+      "character": "A",
+      "width": 6,
+      "height": 8,
+      "ink": "AAABAQAAAAABAQAAAAABAQEAAAABAAEAAAEAAAEAAAEBAQEBAAEAAAABAQAAAAAB",
+      "source": "user-fixture:2026-10-13-clean-tarkov-3-ammo-windows.png#0-1-1; explicitly designated font training"
+    },
+    {
+      "character": "1",
+      "width": 4,
+      "height": 8,
+      "ink": "AAABAAABAQAAAAEAAAABAAAAAQAAAAEAAAABAAEBAQE=",
+      "source": "user-fixture:2026-10-13-clean-tarkov-3-ammo-windows.png#0-1-1; explicitly designated font training"
+    },
+    {
+      "character": "F",
+      "width": 5,
+      "height": 8,
+      "ink": "AQEBAQEBAAAAAAEAAAAAAQEBAQABAQEBAAEAAAAAAQAAAAABAAAAAA==",
+      "source": "user-fixture:2026-10-13-clean-tarkov-3-ammo-windows.png#0-1-4; explicitly designated font training"
+    },
+    {
+      "character": "M",
+      "width": 8,
+      "height": 8,
+      "ink": "AQEAAAAAAAEBAQAAAAABAQEBAQAAAQEBAQABAAABAAEBAAEBAQEAAQEAAAEBAAABAQAAAAAAAAEBAAAAAAAAAQ==",
+      "source": "user-fixture:2026-10-13-clean-tarkov-3-ammo-windows.png#0-1-4; explicitly designated font training"
+    },
+    {
+      "character": "J",
+      "width": 6,
+      "height": 8,
+      "ink": "AAABAQEBAAAAAAEBAAAAAAEBAAAAAAEBAAAAAAEBAAAAAAEBAQAAAAEBAAEBAQEA",
+      "source": "user-fixture:2026-10-13-clean-tarkov-3-ammo-windows.png#0-1-4; explicitly designated font training"
+    },
+    {
+      "character": "S",
+      "width": 5,
+      "height": 8,
+      "ink": "AAEBAQEBAAAAAQEAAAAAAQEBAAAAAAEBAQAAAAABAAAAAAEBAQEBAQ==",
+      "source": "user-fixture:2026-10-13-clean-tarkov-3-ammo-windows.png#0-1-4; explicitly designated font training"
+    },
+    {
+      "character": "X",
+      "width": 6,
+      "height": 8,
+      "ink": "AQAAAAABAQEAAAEBAAEBAQEAAAABAQAAAAABAQAAAAEBAQEAAAEAAAEAAQEAAAEB",
+      "source": "user-fixture:2026-10-13-clean-tarkov-3-ammo-windows.png#0-1-4; explicitly designated font training"
+    },
+    {
+      "character": "F",
+      "width": 5,
+      "height": 8,
+      "ink": "AQEBAQEBAAAAAAEAAAAAAQAAAAABAQEBAAEAAAAAAQAAAAABAAAAAA==",
+      "source": "user-fixture:2026-10-13-clean-tarkov-3-ammo-windows.png#0-1-4; explicitly designated font training"
+    },
+    {
+      "character": "M",
+      "width": 8,
+      "height": 8,
+      "ink": "AQAAAAAAAAEBAQAAAAABAQEBAQAAAQEBAQABAAABAAEBAAEBAQEAAQEAAAEBAAABAQAAAAAAAAEBAAAAAAAAAQ==",
+      "source": "user-fixture:2026-10-13-clean-tarkov-3-ammo-windows.png#0-1-4; explicitly designated font training"
+    },
+    {
+      "character": "J",
+      "width": 6,
+      "height": 8,
+      "ink": "AAAAAQEBAAAAAAEBAAAAAAEBAAAAAAEBAAAAAAEBAAAAAAEBAQAAAAEBAAEBAQEA",
+      "source": "user-fixture:2026-10-13-clean-tarkov-3-ammo-windows.png#0-1-4; explicitly designated font training"
+    },
+    {
+      "character": "S",
+      "width": 5,
+      "height": 8,
+      "ink": "AAEBAQEBAAAAAAEAAAAAAQEBAAAAAAEBAQAAAAABAAAAAAEBAQEBAQ==",
+      "source": "user-fixture:2026-10-13-clean-tarkov-3-ammo-windows.png#0-1-4; explicitly designated font training"
+    },
+    {
+      "character": "X",
+      "width": 6,
+      "height": 8,
+      "ink": "AQAAAAABAAEAAAEBAAEBAAEAAAABAQAAAAABAQAAAAABAQEAAAEAAAEAAQEAAAAB",
+      "source": "user-fixture:2026-10-13-clean-tarkov-3-ammo-windows.png#0-1-4; explicitly designated font training"
+    },
+    {
+      "character": "M",
+      "width": 8,
+      "height": 8,
+      "ink": "AQAAAAAAAAEBAQAAAAABAQEBAQAAAAEBAQABAAABAAEBAAABAQEAAQEAAAEBAAABAQAAAAAAAAEBAAAAAAAAAQ==",
+      "source": "user-fixture:2026-10-13-clean-tarkov-3-ammo-windows.png#0-1-4; explicitly designated font training"
+    },
+    {
+      "character": "J",
+      "width": 5,
+      "height": 8,
+      "ink": "AAAAAQEAAAAAAQAAAAABAAAAAAEAAAAAAQAAAAABAQAAAAEAAQEBAQ==",
+      "source": "user-fixture:2026-10-13-clean-tarkov-3-ammo-windows.png#0-1-4; explicitly designated font training"
+    },
+    {
+      "character": "S",
+      "width": 5,
+      "height": 8,
+      "ink": "AAEBAQEBAAAAAAEAAAAAAQEAAAAAAAEBAAAAAAABAAAAAAEBAQEBAQ==",
+      "source": "user-fixture:2026-10-13-clean-tarkov-3-ammo-windows.png#0-1-4; explicitly designated font training"
+    },
+    {
+      "character": "X",
+      "width": 6,
+      "height": 8,
+      "ink": "AQAAAAABAAEAAAEAAAEAAAEAAAABAQAAAAABAQAAAAABAQAAAAEAAAEAAQAAAAAB",
+      "source": "user-fixture:2026-10-13-clean-tarkov-3-ammo-windows.png#0-1-4; explicitly designated font training"
+    },
+    {
+      "character": "P",
+      "width": 5,
+      "height": 8,
+      "ink": "AQEBAQEBAAAAAQEAAAABAQAAAAEBAQEBAQEAAAAAAQAAAAABAAAAAA==",
+      "source": "user-fixture:2026-10-13-clean-tarkov-3-ammo-windows.png#0-1-5; explicitly designated font training"
+    },
+    {
+      "character": "P",
+      "width": 6,
+      "height": 8,
+      "ink": "AQEBAQEAAQAAAAEBAQAAAAABAQAAAAABAQEBAQEAAQAAAAAAAQAAAAAAAQAAAAAA",
+      "source": "user-fixture:2026-10-13-clean-tarkov-3-ammo-windows.png#0-1-5; explicitly designated font training"
+    },
+    {
+      "character": "B",
+      "width": 6,
+      "height": 8,
+      "ink": "AQEBAQEAAQEAAAEBAQEAAAABAQEBAQEBAQEBAQEBAQEAAAABAQEAAAABAQEBAQEB",
+      "source": "user-fixture:2026-10-13-clean-tarkov-3-ammo-windows.png#0-1-5; explicitly designated font training"
+    },
+    {
+      "character": "S",
+      "width": 6,
+      "height": 8,
+      "ink": "AAEBAQEBAQEAAAABAQEAAAAAAAEBAAAAAAABAQEAAAAAAAEBAAAAAAABAQEBAQEA",
+      "source": "user-fixture:2026-10-13-clean-tarkov-3-ammo-windows.png#0-1-5; explicitly designated font training"
+    },
+    {
+      "character": "B",
+      "width": 6,
+      "height": 8,
+      "ink": "AQEBAQEAAQAAAAABAQAAAAABAQEAAAEBAQEBAQEBAQAAAAABAQAAAAABAQEBAQEB",
+      "source": "user-fixture:2026-10-13-clean-tarkov-3-ammo-windows.png#0-1-5; explicitly designated font training"
+    },
+    {
+      "character": "S",
+      "width": 6,
+      "height": 8,
+      "ink": "AAEBAQEBAQEAAAAAAQAAAAAAAAEBAAAAAAAAAQEAAAAAAAABAAAAAAABAQEBAQEA",
+      "source": "user-fixture:2026-10-13-clean-tarkov-3-ammo-windows.png#0-1-5; explicitly designated font training"
+    },
+    {
+      "character": "P",
+      "width": 5,
+      "height": 8,
+      "ink": "AQEBAQABAAAAAQEAAAABAQAAAAEBAQEBAQEAAAAAAQAAAAABAAAAAA==",
+      "source": "user-fixture:2026-10-13-clean-tarkov-3-ammo-windows.png#0-1-5; explicitly designated font training"
+    },
+    {
+      "character": "B",
+      "width": 6,
+      "height": 8,
+      "ink": "AQEBAQEAAQAAAAABAQAAAAABAQAAAAEBAQEBAQEBAQAAAAABAQAAAAABAQEBAQEB",
+      "source": "user-fixture:2026-10-13-clean-tarkov-3-ammo-windows.png#0-1-5; explicitly designated font training"
+    },
+    {
+      "character": "7",
+      "width": 6,
+      "height": 8,
+      "ink": "AQEBAQEBAAAAAAABAAAAAAEBAAAAAAEAAAAAAQEAAAAAAQAAAAABAQAAAAABAQAA",
+      "source": "user-fixture:2026-10-13-clean-tarkov-3-ammo-windows.png#0-2-3; explicitly designated font training"
+    },
+    {
+      "character": "N",
+      "width": 6,
+      "height": 8,
+      "ink": "AQEAAAABAQEAAAABAQEBAAABAQEBAQABAQEAAQABAQEAAQEBAQEAAAEBAQEAAAEB",
+      "source": "user-fixture:2026-10-13-clean-tarkov-3-ammo-windows.png#0-2-3; explicitly designated font training"
+    },
+    {
+      "character": "4",
+      "width": 6,
+      "height": 8,
+      "ink": "AAAAAAEBAAAAAAEBAAAAAQABAAABAQABAAEBAAABAQEBAQEBAAEBAQEBAAAAAAAB",
+      "source": "user-fixture:2026-10-13-clean-tarkov-3-ammo-windows.png#0-2-3; explicitly designated font training"
+    },
+    {
+      "character": "N",
+      "width": 6,
+      "height": 8,
+      "ink": "AQEAAAABAQEAAAABAQEBAAABAQEBAQABAQEAAQABAQEAAQEBAQEAAAEBAQEAAAAB",
+      "source": "user-fixture:2026-10-13-clean-tarkov-3-ammo-windows.png#0-2-3; explicitly designated font training"
+    },
+    {
+      "character": "4",
+      "width": 6,
+      "height": 8,
+      "ink": "AAAAAAABAAAAAAEBAAAAAQABAAABAAABAAEBAAABAQEBAQEBAAEBAQEBAAAAAAAB",
+      "source": "user-fixture:2026-10-13-clean-tarkov-3-ammo-windows.png#0-2-3; explicitly designated font training"
+    },
+    {
+      "character": "7",
+      "width": 5,
+      "height": 8,
+      "ink": "AQEBAQEAAAAAAQAAAAEBAAAAAQAAAAEAAAAAAQAAAAEAAAAAAQAAAA==",
+      "source": "user-fixture:2026-10-13-clean-tarkov-3-ammo-windows.png#0-2-3; explicitly designated font training"
+    },
+    {
+      "character": "N",
+      "width": 6,
+      "height": 8,
+      "ink": "AQEAAAABAQEAAAABAQEBAAABAQABAAABAQAAAQABAQAAAQEBAQAAAAEBAQAAAAAB",
+      "source": "user-fixture:2026-10-13-clean-tarkov-3-ammo-windows.png#0-2-3; explicitly designated font training"
+    },
+    {
+      "character": "4",
+      "width": 6,
+      "height": 8,
+      "ink": "AAAAAAABAAAAAAEBAAAAAQABAAABAAABAAEAAAABAQEBAQEBAAAAAAABAAAAAAAB",
+      "source": "user-fixture:2026-10-13-clean-tarkov-3-ammo-windows.png#0-2-3; explicitly designated font training"
+    },
+    {
+      "character": "A",
+      "width": 7,
+      "height": 8,
+      "ink": "AAABAQAAAAAAAQEBAAAAAAEAAQAAAAEBAAEAAAABAQEBAQAAAQEBAQEAAAEAAAABAAEBAAAAAQE=",
+      "source": "user-fixture:2026-10-13-clean-tarkov-3-ammo-windows.png#1-2-6; explicitly designated font training"
+    },
+    {
+      "character": "P",
+      "width": 6,
+      "height": 8,
+      "ink": "AQEBAQEAAQAAAAABAQAAAAABAQAAAAEBAQEBAQEAAQAAAAAAAQAAAAAAAQAAAAAA",
+      "source": "user-fixture:2026-10-13-clean-tarkov-3-ammo-windows.png#1-2-6; explicitly designated font training"
+    },
+    {
+      "character": "S",
+      "width": 5,
+      "height": 8,
+      "ink": "AQEBAQEBAAAAAAEBAAAAAAEBAQAAAAABAQAAAAABAQAAAAEBAQEBAA==",
+      "source": "user-fixture:2026-10-13-clean-tarkov-3-ammo-windows.png#1-2-6; explicitly designated font training"
+    },
+    {
+      "character": "X",
+      "width": 6,
+      "height": 8,
+      "ink": "AQEAAAEBAAEAAAEAAAEBAQEAAAABAQAAAAABAQAAAAEBAQEAAQEAAAEBAQAAAAAB",
+      "source": "user-fixture:2026-10-13-clean-tarkov-3-ammo-windows.png#1-2-6; explicitly designated font training"
+    },
+    {
+      "character": "A",
+      "width": 6,
+      "height": 8,
+      "ink": "AAAAAQAAAAABAQEAAAABAAEAAAABAAEAAAEBAQEBAAEBAQEBAAEAAAABAQAAAAAB",
+      "source": "user-fixture:2026-10-13-clean-tarkov-3-ammo-windows.png#1-2-6; explicitly designated font training"
+    },
+    {
+      "character": "X",
+      "width": 6,
+      "height": 8,
+      "ink": "AQEAAAABAAEAAAEAAAABAQEAAAABAQAAAAABAQAAAAEBAAEAAAEAAAEBAQAAAAAB",
+      "source": "user-fixture:2026-10-13-clean-tarkov-3-ammo-windows.png#1-2-6; explicitly designated font training"
+    },
+    {
+      "character": "A",
+      "width": 5,
+      "height": 8,
+      "ink": "AAABAAAAAQABAAABAAEAAAEAAQABAQEBAQEAAAABAQAAAAEAAAAAAA==",
+      "source": "user-fixture:2026-10-13-clean-tarkov-3-ammo-windows.png#1-2-6; explicitly designated font training"
+    },
+    {
+      "character": "S",
+      "width": 5,
+      "height": 8,
+      "ink": "AQEBAQEBAAAAAAEAAAAAAAEBAAAAAAABAQAAAAABAAAAAAEBAQEBAA==",
+      "source": "user-fixture:2026-10-13-clean-tarkov-3-ammo-windows.png#1-2-6; explicitly designated font training"
+    },
+    {
+      "character": "X",
+      "width": 6,
+      "height": 8,
+      "ink": "AQAAAAABAAEAAAEAAAABAQAAAAABAQAAAAABAQAAAAEAAAEAAAEAAAEAAQAAAAAB",
+      "source": "user-fixture:2026-10-13-clean-tarkov-3-ammo-windows.png#1-2-6; explicitly designated font training"
+    },
+    {
+      "character": "B",
+      "width": 6,
+      "height": 8,
+      "ink": "AQEBAQEAAQAAAAEBAQAAAAEBAQEBAQEAAQAAAAEBAQAAAAEBAQAAAAEBAQEBAQEA",
+      "source": "user-fixture:2026-10-13-clean-tarkov-3-ammo-windows.png#1-3-1; explicitly designated font training"
+    },
+    {
+      "character": "C",
+      "width": 6,
+      "height": 8,
+      "ink": "AAEBAQEBAQAAAAABAQAAAAABAQAAAAAAAQAAAAAAAQAAAAAAAQEAAAABAAEBAQEA",
+      "source": "user-fixture:2026-10-13-clean-tarkov-3-ammo-windows.png#1-3-1; explicitly designated font training"
+    },
+    {
+      "character": "P",
+      "width": 6,
+      "height": 8,
+      "ink": "AQEBAQEBAQEAAAABAQEAAAABAQEAAAABAQEBAQEAAQEAAAAAAQEAAAAAAQEAAAAA",
+      "source": "user-fixture:2026-10-13-clean-tarkov-3-ammo-windows.png#1-3-1; explicitly designated font training"
+    },
+    {
+      "character": "F",
+      "width": 5,
+      "height": 8,
+      "ink": "AQEBAQEBAAAAAAEAAAAAAQEBAQEBAAAAAAEAAAAAAQAAAAABAAAAAA==",
+      "source": "user-fixture:2026-10-13-clean-tarkov-3-ammo-windows.png#1-3-1; explicitly designated font training"
+    },
+    {
+      "character": "M",
+      "width": 8,
+      "height": 8,
+      "ink": "AQEAAAAAAQEBAQAAAAABAQEBAQAAAQEBAQABAQEBAAEBAAABAQAAAQEAAAEBAAABAQAAAAAAAAEBAAAAAAAAAQ==",
+      "source": "user-fixture:2026-10-13-clean-tarkov-3-ammo-windows.png#1-3-1; explicitly designated font training"
+    },
+    {
+      "character": "J",
+      "width": 6,
+      "height": 8,
+      "ink": "AAABAQEBAAAAAAEBAAAAAAEBAAAAAAEBAAAAAAEBAAAAAAEBAQEAAAEBAAEBAQEA",
+      "source": "user-fixture:2026-10-13-clean-tarkov-3-ammo-windows.png#1-3-1; explicitly designated font training"
+    },
+    {
+      "character": "B",
+      "width": 6,
+      "height": 8,
+      "ink": "AQEBAQEAAQAAAAEAAQAAAAEAAQEBAQEAAQAAAAEBAQAAAAABAQAAAAEBAQEBAQEA",
+      "source": "user-fixture:2026-10-13-clean-tarkov-3-ammo-windows.png#1-3-1; explicitly designated font training"
+    },
+    {
+      "character": "C",
+      "width": 6,
+      "height": 8,
+      "ink": "AAEBAQEBAQAAAAABAQAAAAAAAQAAAAAAAQAAAAAAAQAAAAAAAQEAAAABAAEBAQEA",
+      "source": "user-fixture:2026-10-13-clean-tarkov-3-ammo-windows.png#1-3-1; explicitly designated font training"
+    },
+    {
+      "character": "P",
+      "width": 5,
+      "height": 8,
+      "ink": "AQEBAQEBAAAAAQEAAAABAQAAAAEBAQEBAAEAAAAAAQAAAAABAAAAAA==",
+      "source": "user-fixture:2026-10-13-clean-tarkov-3-ammo-windows.png#1-3-1; explicitly designated font training"
+    },
+    {
+      "character": "F",
+      "width": 5,
+      "height": 8,
+      "ink": "AQEBAQEBAAAAAAEAAAAAAQEBAQABAAAAAAEAAAAAAQAAAAABAAAAAA==",
+      "source": "user-fixture:2026-10-13-clean-tarkov-3-ammo-windows.png#1-3-1; explicitly designated font training"
+    },
+    {
+      "character": "M",
+      "width": 8,
+      "height": 8,
+      "ink": "AQEAAAAAAQEBAQAAAAABAQEAAQAAAQABAQABAAABAAEBAAABAQAAAQEAAAEBAAABAQAAAAAAAAEBAAAAAAAAAQ==",
+      "source": "user-fixture:2026-10-13-clean-tarkov-3-ammo-windows.png#1-3-1; explicitly designated font training"
+    },
+    {
+      "character": "J",
+      "width": 6,
+      "height": 8,
+      "ink": "AAAAAQEBAAAAAAEBAAAAAAEBAAAAAAEBAAAAAAEBAAAAAAEBAQEAAAEAAAEBAQEA",
+      "source": "user-fixture:2026-10-13-clean-tarkov-3-ammo-windows.png#1-3-1; explicitly designated font training"
+    },
+    {
+      "character": "J",
+      "width": 5,
+      "height": 8,
+      "ink": "AAAAAQEAAAAAAQAAAAABAAAAAAEAAAAAAQAAAAABAQEAAAEAAQEBAA==",
+      "source": "user-fixture:2026-10-13-clean-tarkov-3-ammo-windows.png#1-3-1; explicitly designated font training"
+    },
+    {
+      "character": "M",
+      "width": 8,
+      "height": 8,
+      "ink": "AQEAAAAAAQEBAQAAAAEBAQEBAQAAAQABAQABAAEBAAEBAAEBAQAAAQEAAAEBAAABAQAAAAAAAAEBAAAAAAAAAQ==",
+      "source": "user-fixture:2026-10-13-clean-tarkov-3-ammo-windows.png#1-3-3; explicitly designated font training"
+    },
+    {
+      "character": "9",
+      "width": 6,
+      "height": 8,
+      "ink": "AAEBAQEBAQEAAAABAQEAAAABAQEAAAABAAEBAQEBAAAAAAABAAAAAAABAAEBAQEA",
+      "source": "user-fixture:2026-10-13-clean-tarkov-3-ammo-windows.png#1-3-3; explicitly designated font training"
+    },
+    {
+      "character": "9",
+      "width": 6,
+      "height": 8,
+      "ink": "AAEBAQEBAQEAAAABAQEAAAABAQEAAAABAAEBAQEBAAAAAAABAAEAAAABAAEBAQEA",
+      "source": "user-fixture:2026-10-13-clean-tarkov-3-ammo-windows.png#1-3-3; explicitly designated font training"
+    },
+    {
+      "character": "3",
+      "width": 6,
+      "height": 8,
+      "ink": "AQEBAQEBAAAAAQEAAAABAQAAAAEBAQEAAAAAAAEBAAAAAAEBAQAAAAEBAQEBAQEA",
+      "source": "user-fixture:2026-10-13-clean-tarkov-3-ammo-windows.png#1-3-3; explicitly designated font training"
+    },
+    {
+      "character": "M",
+      "width": 8,
+      "height": 8,
+      "ink": "AQEAAAAAAQEBAQAAAAABAQEBAQAAAQABAQABAAEBAAEBAAABAQAAAQEAAAEBAAABAQAAAAAAAAEBAAAAAAAAAQ==",
+      "source": "user-fixture:2026-10-13-clean-tarkov-3-ammo-windows.png#1-3-3; explicitly designated font training"
+    },
+    {
+      "character": "9",
+      "width": 6,
+      "height": 8,
+      "ink": "AAEBAQEBAQAAAAABAQAAAAABAQEAAAABAAEBAQEBAAAAAAABAAAAAAABAAEBAQEA",
+      "source": "user-fixture:2026-10-13-clean-tarkov-3-ammo-windows.png#1-3-3; explicitly designated font training"
+    },
+    {
+      "character": "3",
+      "width": 6,
+      "height": 8,
+      "ink": "AQEBAQEBAAAAAQEAAAABAQAAAAEBAQEAAAAAAAABAAAAAAABAQAAAAEBAQEBAQEA",
+      "source": "user-fixture:2026-10-13-clean-tarkov-3-ammo-windows.png#1-3-3; explicitly designated font training"
+    },
+    {
+      "character": "M",
+      "width": 8,
+      "height": 8,
+      "ink": "AQAAAAAAAQEBAQAAAAABAQEBAQAAAQABAQABAAEBAAEBAAABAQAAAQEAAAEAAAABAQAAAAAAAAEBAAAAAAAAAQ==",
+      "source": "user-fixture:2026-10-13-clean-tarkov-3-ammo-windows.png#1-3-3; explicitly designated font training"
+    },
+    {
+      "character": "9",
+      "width": 6,
+      "height": 8,
+      "ink": "AAEBAQEBAQAAAAABAQAAAAABAAEAAAABAAEBAQEBAAAAAAABAAAAAAABAAEBAQEA",
+      "source": "user-fixture:2026-10-13-clean-tarkov-3-ammo-windows.png#1-3-3; explicitly designated font training"
+    },
+    {
+      "character": "3",
+      "width": 6,
+      "height": 8,
+      "ink": "AQEBAQEBAAAAAQEAAAABAAAAAAABAQEAAAAAAAABAAAAAAABAQAAAAEBAQEBAQEA",
+      "source": "user-fixture:2026-10-13-clean-tarkov-3-ammo-windows.png#1-3-3; explicitly designated font training"
+    },
+    {
+      "character": "P",
+      "width": 6,
+      "height": 8,
+      "ink": "AQEBAQEBAQAAAAABAQAAAAABAQAAAAEBAQEBAQEAAQAAAAAAAQAAAAAAAQAAAAAA",
+      "source": "user-fixture:2026-10-13-clean-tarkov-3-ammo-windows.png#1-3-5; explicitly designated font training"
+    },
+    {
+      "character": "B",
+      "width": 6,
+      "height": 8,
+      "ink": "AQEBAQEBAQEAAAABAQEAAAABAQEBAQEBAQEAAAABAQEAAAABAQEAAAABAQEBAQEA",
+      "source": "user-fixture:2026-10-13-clean-tarkov-3-ammo-windows.png#1-3-5; explicitly designated font training"
+    },
+    {
+      "character": "B",
+      "width": 5,
+      "height": 8,
+      "ink": "AQEBAQEBAAAAAQEAAAABAQEBAQEBAAAAAQEAAAABAQAAAAEBAQEBAA==",
+      "source": "user-fixture:2026-10-13-clean-tarkov-3-ammo-windows.png#1-3-5; explicitly designated font training"
+    },
+    {
+      "character": "H",
+      "width": 6,
+      "height": 8,
+      "ink": "AQAAAAEBAQAAAAEAAQAAAAEAAQEBAQEBAQAAAAEBAQAAAAEBAQAAAAEBAAAAAAAA",
+      "source": "user-fixture:2026-10-13-clean-tarkov-3-ammo-windows.png#1-3-6; explicitly designated font training"
+    },
+    {
+      "character": "y",
+      "width": 5,
+      "height": 8,
+      "ink": "AAAAAAABAAAAAQEAAAABAQEAAAEAAQABAAABAQEAAAABAQAAAQEAAA==",
+      "source": "user-fixture:2026-10-13-clean-tarkov-3-ammo-windows.png#1-3-6; explicitly designated font training"
+    },
+    {
+      "character": "d",
+      "width": 6,
+      "height": 8,
+      "ink": "AAAAAAEAAAEBAQEAAQEBAQEAAQAAAAEAAQAAAAEAAQEAAAEAAAEBAQEBAAAAAAAA",
+      "source": "user-fixture:2026-10-13-clean-tarkov-3-ammo-windows.png#1-3-6; explicitly designated font training"
+    },
+    {
+      "character": "r",
+      "width": 4,
+      "height": 8,
+      "ink": "AAAAAAEBAQEBAQEBAQAAAAEAAAABAAAAAQAAAAAAAAA=",
+      "source": "user-fixture:2026-10-13-clean-tarkov-3-ammo-windows.png#1-3-6; explicitly designated font training"
+    },
+    {
+      "character": "a",
+      "width": 6,
+      "height": 8,
+      "ink": "AAAAAAAAAAEBAQAAAAEBAQEAAAAAAAEBAQEAAAEBAQEAAAEBAAEBAQEBAAAAAAAA",
+      "source": "user-fixture:2026-10-13-clean-tarkov-3-ammo-windows.png#1-3-6; explicitly designated font training"
+    },
+    {
+      "character": "S",
+      "width": 5,
+      "height": 8,
+      "ink": "AQEBAQEBAAAAAAEBAAAAAAEBAQAAAAAAAQEAAAABAQEBAQEAAAAAAA==",
+      "source": "user-fixture:2026-10-13-clean-tarkov-3-ammo-windows.png#1-3-6; explicitly designated font training"
+    },
+    {
+      "character": "h",
+      "width": 5,
+      "height": 8,
+      "ink": "AQAAAAABAQEBAAEBAQEBAQAAAAEBAAAAAQEAAAABAQAAAAEAAAAAAA==",
+      "source": "user-fixture:2026-10-13-clean-tarkov-3-ammo-windows.png#1-3-6; explicitly designated font training"
+    },
+    {
+      "character": "o",
+      "width": 6,
+      "height": 8,
+      "ink": "AAAAAAAAAAEBAQEAAQEBAQEBAQEAAAEBAQEAAAEBAQEAAAEBAAEBAQEAAAAAAAAA",
+      "source": "user-fixture:2026-10-13-clean-tarkov-3-ammo-windows.png#1-3-6; explicitly designated font training"
+    },
+    {
+      "character": "H",
+      "width": 5,
+      "height": 8,
+      "ink": "AQAAAAEBAAAAAQEAAAABAQEBAQEBAAAAAQEAAAABAQAAAAEBAAAAAQ==",
+      "source": "user-fixture:2026-10-13-clean-tarkov-3-ammo-windows.png#1-3-6; explicitly designated font training"
+    },
+    {
+      "character": "y",
+      "width": 5,
+      "height": 8,
+      "ink": "AAAAAAAAAAAAAQEAAAABAQEAAAEAAQABAAABAAEAAAABAQAAAAEAAA==",
+      "source": "user-fixture:2026-10-13-clean-tarkov-3-ammo-windows.png#1-3-6; explicitly designated font training"
+    },
+    {
+      "character": "d",
+      "width": 5,
+      "height": 8,
+      "ink": "AAAAAAEAAQEBAQEBAQEBAQAAAAEBAAAAAQEAAAABAQAAAAEAAQEBAQ==",
+      "source": "user-fixture:2026-10-13-clean-tarkov-3-ammo-windows.png#1-3-6; explicitly designated font training"
+    },
+    {
+      "character": "r",
+      "width": 4,
+      "height": 8,
+      "ink": "AAAAAAAAAQEBAQEBAQAAAAEAAAABAAAAAQAAAAEAAAA=",
+      "source": "user-fixture:2026-10-13-clean-tarkov-3-ammo-windows.png#1-3-6; explicitly designated font training"
+    },
+    {
+      "character": "a",
+      "width": 6,
+      "height": 8,
+      "ink": "AAAAAAAAAAABAQAAAAEBAQEAAAAAAAEAAAEBAQEAAQEAAAEAAQEAAAEBAAEBAQAB",
+      "source": "user-fixture:2026-10-13-clean-tarkov-3-ammo-windows.png#1-3-6; explicitly designated font training"
+    },
+    {
+      "character": "S",
+      "width": 5,
+      "height": 8,
+      "ink": "AQEBAQEBAAAAAAEBAAAAAAEBAQAAAAABAQAAAAABAQAAAAEBAQEBAQ==",
+      "source": "user-fixture:2026-10-13-clean-tarkov-3-ammo-windows.png#1-3-6; explicitly designated font training"
+    },
+    {
+      "character": "h",
+      "width": 5,
+      "height": 8,
+      "ink": "AQAAAAABAQEBAAEBAQEBAQAAAAEBAAAAAQEAAAABAQAAAAEBAAAAAQ==",
+      "source": "user-fixture:2026-10-13-clean-tarkov-3-ammo-windows.png#1-3-6; explicitly designated font training"
+    },
+    {
+      "character": "o",
+      "width": 6,
+      "height": 8,
+      "ink": "AAAAAAAAAAABAQEAAAEBAQEBAQEAAAEBAQEAAAEBAQEAAAEBAQEAAAEBAAEBAQEA",
+      "source": "user-fixture:2026-10-13-clean-tarkov-3-ammo-windows.png#1-3-6; explicitly designated font training"
+    },
+    {
+      "character": "y",
+      "width": 5,
+      "height": 8,
+      "ink": "AAAAAAAAAAAAAAEAAAABAQAAAAEAAQABAAABAAEAAAABAQAAAAEAAA==",
+      "source": "user-fixture:2026-10-13-clean-tarkov-3-ammo-windows.png#1-3-6; explicitly designated font training"
+    },
+    {
+      "character": "d",
+      "width": 5,
+      "height": 8,
+      "ink": "AAAAAAEAAAAAAQEBAQEBAQAAAAEBAAAAAQEAAAABAQAAAAEAAQEBAQ==",
+      "source": "user-fixture:2026-10-13-clean-tarkov-3-ammo-windows.png#1-3-6; explicitly designated font training"
+    },
+    {
+      "character": "r",
+      "width": 4,
+      "height": 8,
+      "ink": "AAAAAAAAAAABAQEBAQAAAAEAAAABAAAAAQAAAAEAAAA=",
+      "source": "user-fixture:2026-10-13-clean-tarkov-3-ammo-windows.png#1-3-6; explicitly designated font training"
+    },
+    {
+      "character": "a",
+      "width": 6,
+      "height": 8,
+      "ink": "AAAAAAAAAAAAAAAAAAEBAQEAAAAAAAEAAAEBAQEAAQAAAAEAAQEAAAEAAAEBAQAB",
+      "source": "user-fixture:2026-10-13-clean-tarkov-3-ammo-windows.png#1-3-6; explicitly designated font training"
+    },
+    {
+      "character": "h",
+      "width": 5,
+      "height": 8,
+      "ink": "AQAAAAABAAAAAAEBAQEBAQAAAAEBAAAAAQEAAAABAQAAAAEBAAAAAQ==",
+      "source": "user-fixture:2026-10-13-clean-tarkov-3-ammo-windows.png#1-3-6; explicitly designated font training"
+    },
+    {
+      "character": "o",
+      "width": 5,
+      "height": 8,
+      "ink": "AAAAAAAAAAAAAAEBAQEAAQAAAAEBAAAAAQEAAAABAQAAAQEBAQEBAA==",
+      "source": "user-fixture:2026-10-13-clean-tarkov-3-ammo-windows.png#1-3-6; explicitly designated font training"
+    },
+    {
+      "character": "A",
+      "width": 6,
+      "height": 8,
+      "ink": "AAABAQAAAAABAQAAAAEBAQEAAAEAAAEAAAEBAQEAAQEBAQEAAQAAAAABAQAAAAAB",
+      "source": "user-fixture:2026-10-13-clean-tarkov-3-ammo-windows.png#1-4-0; explicitly designated font training"
+    },
+    {
+      "character": "-",
+      "width": 5,
+      "height": 8,
+      "ink": "AAAAAAAAAAAAAAAAAAAAAQEBAQEAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+      "source": "user-fixture:2026-10-13-clean-tarkov-3-ammo-windows.png#1-4-0; explicitly designated font training"
+    },
+    {
+      "character": "M",
+      "width": 8,
+      "height": 8,
+      "ink": "AQEAAAAAAAEBAQEAAAABAQEBAQAAAAEBAQEAAQABAAEBAQABAQEAAQEBAAABAAABAQEAAAAAAAEBAQAAAAAAAQ==",
+      "source": "user-fixture:2026-10-13-clean-tarkov-3-ammo-windows.png#1-4-0; explicitly designated font training"
+    },
+    {
+      "character": "A",
+      "width": 6,
+      "height": 8,
+      "ink": "AAABAQAAAAABAQAAAAEAAQAAAAEAAAEAAAEBAQEAAQEAAAEAAQAAAAABAQAAAAAB",
+      "source": "user-fixture:2026-10-13-clean-tarkov-3-ammo-windows.png#1-4-0; explicitly designated font training"
+    },
+    {
+      "character": "M",
+      "width": 7,
+      "height": 8,
+      "ink": "AQAAAAAAAQEBAAAAAQEBAQAAAAEBAQABAAEAAQEAAQEBAAEBAAABAAABAQAAAAAAAQEAAAAAAAE=",
+      "source": "user-fixture:2026-10-13-clean-tarkov-3-ammo-windows.png#1-4-0; explicitly designated font training"
+    },
+    {
+      "character": "A",
+      "width": 6,
+      "height": 8,
+      "ink": "AAABAAAAAAEBAQAAAAEAAQAAAAEAAQAAAQEBAQEAAQEBAQEAAQAAAAEAAQAAAAAB",
+      "source": "user-fixture:2026-10-13-clean-tarkov-3-ammo-windows.png#1-4-3; explicitly designated font training"
+    },
+    {
+      "character": "S",
+      "width": 5,
+      "height": 8,
+      "ink": "AAEBAQEBAAAAAAEBAAAAAAEBAQAAAAABAQAAAAAAAAAAAAEAAQEBAQ==",
+      "source": "user-fixture:2026-10-13-clean-tarkov-3-ammo-windows.png#1-4-3; explicitly designated font training"
+    },
+    {
+      "character": "A",
+      "width": 5,
+      "height": 8,
+      "ink": "AAABAAAAAQEBAAABAAEAAAEAAQABAQEBAQEAAAABAQAAAAEAAAAAAA==",
+      "source": "user-fixture:2026-10-13-clean-tarkov-3-ammo-windows.png#1-4-3; explicitly designated font training"
+    },
+    {
+      "character": "C",
+      "width": 6,
+      "height": 8,
+      "ink": "AQEBAQEBAQAAAAABAQAAAAABAQAAAAAAAQAAAAAAAQAAAAAAAQEAAAEBAAEBAQEA",
+      "source": "user-fixture:2026-10-13-clean-tarkov-3-ammo-windows.png#1-5-5; explicitly designated font training"
+    },
+    {
+      "character": "C",
+      "width": 6,
+      "height": 8,
+      "ink": "AAEBAQEAAQAAAAABAQAAAAAAAQAAAAAAAQAAAAAAAQAAAAAAAQEAAAEBAAEBAQEA",
+      "source": "user-fixture:2026-10-13-clean-tarkov-3-ammo-windows.png#1-5-5; explicitly designated font training"
+    },
+    {
+      "character": "C",
+      "width": 6,
+      "height": 8,
+      "ink": "AAEBAQEAAQAAAAABAQAAAAAAAQAAAAAAAQAAAAAAAQAAAAAAAQEAAAABAAEBAQEA",
+      "source": "user-fixture:2026-10-13-clean-tarkov-3-ammo-windows.png#1-5-5; explicitly designated font training"
+    },
+    {
+      "character": "B",
+      "width": 6,
+      "height": 8,
+      "ink": "AQEBAQEBAQAAAAABAQAAAAABAQEBAQEAAQAAAAABAQAAAAABAQAAAAABAQEBAQEA",
+      "source": "user-fixture:2026-10-13-clean-tarkov-3-ammo-windows.png#1-5-5; explicitly designated font training"
+    },
+    {
+      "character": "M",
+      "width": 8,
+      "height": 8,
+      "ink": "AQEAAAAAAQEBAQEAAAABAQEAAQAAAQEBAQABAQABAAEBAAABAQEAAQEAAAEBAAABAQAAAAAAAAEBAAAAAAAAAQ==",
+      "source": "user-fixture:2026-10-13-clean-tarkov-3-ammo-windows.png#1-6-3; explicitly designated font training"
+    },
+    {
+      "character": "8",
+      "width": 6,
+      "height": 8,
+      "ink": "AQEBAQEAAQAAAAEBAQAAAAEBAQEBAQEAAQAAAAEBAQAAAAEBAQAAAAEBAAEBAQEA",
+      "source": "user-fixture:2026-10-13-clean-tarkov-3-ammo-windows.png#1-6-3; explicitly designated font training"
+    },
+    {
+      "character": "0",
+      "width": 6,
+      "height": 8,
+      "ink": "AQEBAQEBAQAAAAEBAQAAAQEBAQABAQABAQABAAABAQEBAAABAQEAAAEBAAEBAQEA",
+      "source": "user-fixture:2026-10-13-clean-tarkov-3-ammo-windows.png#1-6-3; explicitly designated font training"
+    },
+    {
+      "character": "A",
+      "width": 6,
+      "height": 8,
+      "ink": "AAABAQAAAAABAQEAAAABAQEAAAEBAAEAAAEBAQEBAAEBAQEBAQEAAAABAQAAAQAB",
+      "source": "user-fixture:2026-10-13-clean-tarkov-3-ammo-windows.png#1-6-3; explicitly designated font training"
+    },
+    {
+      "character": "M",
+      "width": 8,
+      "height": 8,
+      "ink": "AQEAAAAAAQEBAQAAAAABAQEAAQAAAQEBAQABAQABAAEBAAABAQAAAQEAAAEBAAABAQAAAAAAAAEBAAAAAAAAAQ==",
+      "source": "user-fixture:2026-10-13-clean-tarkov-3-ammo-windows.png#1-6-3; explicitly designated font training"
+    },
+    {
+      "character": "0",
+      "width": 6,
+      "height": 8,
+      "ink": "AAEBAQEBAQAAAAEBAQAAAQABAQAAAQABAQABAAABAQEBAAABAQEAAAEBAAEBAQEA",
+      "source": "user-fixture:2026-10-13-clean-tarkov-3-ammo-windows.png#1-6-3; explicitly designated font training"
+    },
+    {
+      "character": "A",
+      "width": 6,
+      "height": 8,
+      "ink": "AAABAQAAAAABAQAAAAABAAEAAAEBAAEAAAEBAQEAAAEBAQEBAQEAAAABAQAAAQAB",
+      "source": "user-fixture:2026-10-13-clean-tarkov-3-ammo-windows.png#1-6-3; explicitly designated font training"
+    },
+    {
+      "character": "M",
+      "width": 8,
+      "height": 8,
+      "ink": "AQEAAAAAAAEBAQAAAAABAQEAAQAAAQEBAQABAQABAAEBAAABAQAAAQEAAAABAAABAQAAAAAAAAEBAAAAAAAAAQ==",
+      "source": "user-fixture:2026-10-13-clean-tarkov-3-ammo-windows.png#1-6-3; explicitly designated font training"
+    },
+    {
+      "character": "8",
+      "width": 6,
+      "height": 8,
+      "ink": "AQEBAQEAAQAAAAEAAQAAAAEAAAEBAQEAAQAAAAEBAQAAAAABAQAAAAEBAAEBAQEA",
+      "source": "user-fixture:2026-10-13-clean-tarkov-3-ammo-windows.png#1-6-3; explicitly designated font training"
+    },
+    {
+      "character": "0",
+      "width": 6,
+      "height": 8,
+      "ink": "AAEBAQEAAQAAAAEBAQAAAQABAQAAAQABAQABAAABAQEBAAABAQEAAAEBAAEBAQEA",
+      "source": "user-fixture:2026-10-13-clean-tarkov-3-ammo-windows.png#1-6-3; explicitly designated font training"
+    },
+    {
+      "character": "A",
+      "width": 6,
+      "height": 8,
+      "ink": "AAABAQAAAAABAQAAAAABAAEAAAEAAAEAAAEBAQEAAAEAAAABAQAAAAABAQAAAAAB",
+      "source": "user-fixture:2026-10-13-clean-tarkov-3-ammo-windows.png#1-6-3; explicitly designated font training"
+    },
+    {
+      "character": "1",
+      "width": 4,
+      "height": 8,
+      "ink": "AAEBAAEAAQAAAAEAAAABAAAAAQAAAAEAAAABAAEBAQE=",
+      "source": "user-fixture:2026-10-13-clean-tarkov-3-ammo-windows.png#1-6-3; explicitly designated font training"
+    },
+    {
+      "character": "M",
+      "width": 8,
+      "height": 8,
+      "ink": "AQAAAAAAAQEBAQAAAAABAQEBAQAAAQEBAQABAAABAAEBAAEBAQEAAQEAAAEBAAABAQAAAAAAAAEBAAAAAAAAAQ==",
+      "source": "user-fixture:2026-10-13-clean-tarkov-3-ammo-windows.png#2-0-0; explicitly designated font training"
+    },
+    {
+      "character": "8",
+      "width": 6,
+      "height": 8,
+      "ink": "AAEBAQEBAAEAAAABAAEAAAABAAEAAQEBAAEBAQEBAQEAAAABAQEAAAABAAEBAQEB",
+      "source": "user-fixture:2026-10-13-clean-tarkov-3-ammo-windows.png#2-0-0; explicitly designated font training"
+    },
+    {
+      "character": "5",
+      "width": 5,
+      "height": 8,
+      "ink": "AQEBAQEBAAAAAAEAAAAAAQEBAQABAQEAAQAAAAABAAAAAAEBAQEBAQ==",
+      "source": "user-fixture:2026-10-13-clean-tarkov-3-ammo-windows.png#2-0-0; explicitly designated font training"
+    },
+    {
+      "character": "5",
+      "width": 5,
+      "height": 8,
+      "ink": "AQEBAQEBAAAAAAEAAAAAAQEBAQABAQEBAQAAAAABAAAAAAEBAQEBAQ==",
+      "source": "user-fixture:2026-10-13-clean-tarkov-3-ammo-windows.png#2-0-0; explicitly designated font training"
+    },
+    {
+      "character": "5",
+      "width": 5,
+      "height": 8,
+      "ink": "AQEBAQEBAAAAAAEAAAAAAQEBAQAAAAAAAQAAAAABAAAAAAEBAQEBAQ==",
+      "source": "user-fixture:2026-10-13-clean-tarkov-3-ammo-windows.png#2-0-0; explicitly designated font training"
+    },
+    {
+      "character": "M",
+      "width": 8,
+      "height": 8,
+      "ink": "AQAAAAAAAAEBAQAAAAABAQEBAAAAAQEBAQABAAABAAEBAAEBAQAAAQEAAAEBAAABAQAAAAAAAAEBAAAAAAAAAQ==",
+      "source": "user-fixture:2026-10-13-clean-tarkov-3-ammo-windows.png#2-0-0; explicitly designated font training"
+    },
+    {
+      "character": "L",
+      "width": 5,
+      "height": 8,
+      "ink": "AQAAAAABAAAAAAEAAAAAAQAAAAABAAAAAAEAAAAAAQAAAAABAQEBAQ==",
+      "source": "user-fixture:2026-10-13-clean-tarkov-3-ammo-windows.png#2-2-0; explicitly designated font training"
+    },
+    {
+      "character": "P",
+      "width": 6,
+      "height": 8,
+      "ink": "AQEBAQEAAQEAAAABAQEAAAABAQEAAAABAQEBAQEBAQEAAAAAAQEAAAAAAQEAAAAA",
+      "source": "user-fixture:2026-10-13-clean-tarkov-3-ammo-windows.png#2-2-0; explicitly designated font training"
+    },
+    {
+      "character": "P",
+      "width": 6,
+      "height": 8,
+      "ink": "AQEBAQEAAQAAAAABAQAAAAABAQAAAAABAQEBAQEBAQAAAAAAAQAAAAAAAQAAAAAA",
+      "source": "user-fixture:2026-10-13-clean-tarkov-3-ammo-windows.png#2-2-0; explicitly designated font training"
+    },
+    {
+      "character": "6",
+      "width": 6,
+      "height": 8,
+      "ink": "AAEBAQEBAAEAAAABAQEAAAAAAQEBAQEAAQEAAAABAQEAAAABAQEAAAABAAEBAQEB",
+      "source": "user-fixture:2026-10-13-clean-tarkov-3-ammo-windows.png#2-4-0; explicitly designated font training"
+    },
+    {
+      "character": "6",
+      "width": 5,
+      "height": 8,
+      "ink": "AQEBAQEBAAAAAAEAAAAAAQEBAQABAAAAAQEAAAABAQAAAAEBAQEBAQ==",
+      "source": "user-fixture:2026-10-13-clean-tarkov-3-ammo-windows.png#2-4-0; explicitly designated font training"
+    },
+    {
+      "character": "A",
+      "width": 6,
+      "height": 8,
+      "ink": "AAABAAAAAAEBAQAAAAEBAQAAAAEAAQAAAQEAAQEAAQEBAQEAAQAAAAEAAQAAAAEB",
+      "source": "user-fixture:2026-10-13-clean-tarkov-3-ammo-windows.png#2-4-3; explicitly designated font training"
+    },
+    {
+      "character": "P",
+      "width": 6,
+      "height": 8,
+      "ink": "AQEBAQEAAQAAAAEBAQAAAAABAQAAAAABAQEBAQEBAQAAAAAAAQAAAAAAAQAAAAAA",
+      "source": "user-fixture:2026-10-13-clean-tarkov-3-ammo-windows.png#2-4-3; explicitly designated font training"
+    },
+    {
+      "character": "6",
+      "width": 6,
+      "height": 8,
+      "ink": "AAEBAQEBAQEAAAABAQAAAAAAAQEBAQEAAQEBAQEBAQAAAAABAQAAAAABAAEBAQEA",
+      "source": "user-fixture:2026-10-13-clean-tarkov-3-ammo-windows.png#2-4-3; explicitly designated font training"
+    },
+    {
+      "character": ".",
+      "width": 1,
+      "height": 8,
+      "ink": "AAAAAAAAAAE=",
+      "source": "user-fixture:2026-10-13-clean-tarkov-3-ammo-windows.png#2-4-3; explicitly designated font training"
+    },
+    {
+      "character": "3",
+      "width": 6,
+      "height": 8,
+      "ink": "AQEBAQEBAAAAAQEAAAABAQAAAAEBAQEAAAABAQEBAAAAAAEBAAAAAAEBAQEBAQEA",
+      "source": "user-fixture:2026-10-13-clean-tarkov-3-ammo-windows.png#2-4-3; explicitly designated font training"
+    },
+    {
+      "character": "A",
+      "width": 6,
+      "height": 8,
+      "ink": "AAABAAAAAAABAQAAAAEAAQAAAAEAAQAAAAEAAQEAAQEBAQEAAQAAAAEAAQAAAAEB",
+      "source": "user-fixture:2026-10-13-clean-tarkov-3-ammo-windows.png#2-4-3; explicitly designated font training"
+    },
+    {
+      "character": "6",
+      "width": 6,
+      "height": 8,
+      "ink": "AAEBAQEBAQEAAAAAAQAAAAAAAQEBAQEAAQAAAAEBAQAAAAABAQAAAAABAAEBAQEA",
+      "source": "user-fixture:2026-10-13-clean-tarkov-3-ammo-windows.png#2-4-3; explicitly designated font training"
+    },
+    {
+      "character": "3",
+      "width": 6,
+      "height": 8,
+      "ink": "AQEBAQEBAAAAAAEAAAAAAQAAAAABAQEAAAAAAAEBAAAAAAABAAAAAAABAQEBAQEA",
+      "source": "user-fixture:2026-10-13-clean-tarkov-3-ammo-windows.png#2-4-3; explicitly designated font training"
+    },
+    {
+      "character": "A",
+      "width": 6,
+      "height": 8,
+      "ink": "AAABAAAAAAABAQAAAAEAAQAAAAEAAQAAAAEAAAEAAQEBAQEAAQAAAAEAAQAAAAAB",
+      "source": "user-fixture:2026-10-13-clean-tarkov-3-ammo-windows.png#2-4-3; explicitly designated font training"
+    },
+    {
+      "character": "3",
+      "width": 6,
+      "height": 8,
+      "ink": "AQEBAQEBAAAAAAEAAAAAAQAAAAABAQAAAAAAAAEAAAAAAAABAAAAAAABAQEBAQEA",
+      "source": "user-fixture:2026-10-13-clean-tarkov-3-ammo-windows.png#2-4-3; explicitly designated font training"
+    },
+    {
+      "character": "S",
+      "width": 6,
+      "height": 8,
+      "ink": "AAEBAQEBAQEAAAABAQEAAAAAAAEBAQAAAAAAAQEBAAAAAAABAAAAAAABAAEBAQEB",
+      "source": "user-fixture:2026-10-13-clean-tarkov-3-ammo-windows.png#2-4-4; explicitly designated font training"
+    },
+    {
+      "character": "1",
+      "width": 3,
+      "height": 8,
+      "ink": "AAEBAQEBAQEBAAEBAAEBAAEBAAEBAQEB",
+      "source": "user-fixture:2026-10-13-clean-tarkov-3-ammo-windows.png#2-4-4; explicitly designated font training"
+    },
+    {
+      "character": "2",
+      "width": 6,
+      "height": 8,
+      "ink": "AAEBAQEAAAAAAAABAAAAAAABAAAAAAABAAAAAQEAAAABAQAAAAEBAAAAAQEBAQEB",
+      "source": "user-fixture:2026-10-13-clean-tarkov-3-ammo-windows.png#2-4-4; explicitly designated font training"
+    },
+    {
+      "character": "B",
+      "width": 6,
+      "height": 8,
+      "ink": "AQEBAQEAAQAAAAEAAQAAAAEAAQEBAQEAAQEBAQEAAQAAAAEBAQAAAAEBAQEBAQEA",
+      "source": "user-fixture:2026-10-13-clean-tarkov-3-ammo-windows.png#2-4-4; explicitly designated font training"
+    },
+    {
+      "character": "S",
+      "width": 5,
+      "height": 8,
+      "ink": "AQEBAQEBAAAAAQEAAAAAAQEAAAAAAAEBAAAAAAABAAAAAAEBAQEBAQ==",
+      "source": "user-fixture:2026-10-13-clean-tarkov-3-ammo-windows.png#2-4-4; explicitly designated font training"
+    },
+    {
+      "character": "1",
+      "width": 3,
+      "height": 8,
+      "ink": "AAEBAQEBAAEBAAEBAAEBAAEBAAEBAQEB",
+      "source": "user-fixture:2026-10-13-clean-tarkov-3-ammo-windows.png#2-4-4; explicitly designated font training"
+    },
+    {
+      "character": "2",
+      "width": 5,
+      "height": 8,
+      "ink": "AQEBAQAAAAAAAQAAAAABAAAAAAEAAAEBAAABAQAAAQAAAAABAQEBAQ==",
+      "source": "user-fixture:2026-10-13-clean-tarkov-3-ammo-windows.png#2-4-4; explicitly designated font training"
+    },
+    {
+      "character": "B",
+      "width": 6,
+      "height": 8,
+      "ink": "AQEBAQEAAQAAAAEAAQAAAAEAAQAAAAEAAQEBAQEAAQAAAAEBAQAAAAEBAQEBAQEA",
+      "source": "user-fixture:2026-10-13-clean-tarkov-3-ammo-windows.png#2-4-4; explicitly designated font training"
+    },
+    {
+      "character": "1",
+      "width": 3,
+      "height": 8,
+      "ink": "AAEBAQEBAAABAAABAAABAAABAAABAQEB",
+      "source": "user-fixture:2026-10-13-clean-tarkov-3-ammo-windows.png#2-4-4; explicitly designated font training"
+    },
+    {
+      "character": "2",
+      "width": 5,
+      "height": 8,
+      "ink": "AQEBAQAAAAAAAQAAAAABAAAAAAEAAAABAAABAQAAAQAAAAABAQEBAQ==",
+      "source": "user-fixture:2026-10-13-clean-tarkov-3-ammo-windows.png#2-4-4; explicitly designated font training"
+    },
+    {
+      "character": "B",
+      "width": 5,
+      "height": 8,
+      "ink": "AQEBAQEBAAAAAQEAAAABAQAAAAEBAQEBAQEAAAABAQAAAAEBAQEBAQ==",
+      "source": "user-fixture:2026-10-13-clean-tarkov-3-ammo-windows.png#2-4-4; explicitly designated font training"
+    },
+    {
+      "character": "A",
+      "width": 6,
+      "height": 8,
+      "ink": "AAAAAQAAAAABAQAAAAABAAEAAAABAAEAAAEAAAEAAAEBAQEBAAEAAAABAQAAAAAB",
+      "source": "user-fixture:2026-10-13-clean-tarkov-3-ammo-windows.png#2-5-0; explicitly designated font training"
+    },
+    {
+      "character": "P",
+      "width": 6,
+      "height": 8,
+      "ink": "AQEBAQEAAQAAAAEBAQAAAAABAQAAAAAAAQEBAQEAAQAAAAAAAQAAAAAAAQAAAAAA",
+      "source": "user-fixture:2026-10-13-clean-tarkov-3-ammo-windows.png#2-5-0; explicitly designated font training"
+    },
+    {
+      "character": "-",
+      "width": 4,
+      "height": 8,
+      "ink": "AAAAAAAAAAAAAAAAAAAAAAEBAQEAAAAAAAAAAAAAAAA=",
+      "source": "user-fixture:2026-10-13-clean-tarkov-3-ammo-windows.png#2-5-0; explicitly designated font training"
+    },
+    {
+      "character": "2",
+      "width": 5,
+      "height": 8,
+      "ink": "AQEBAQEAAAAAAQAAAAABAAAAAAEAAAABAAABAQAAAQEAAAABAQEBAQ==",
+      "source": "user-fixture:2026-10-13-clean-tarkov-3-ammo-windows.png#2-5-0; explicitly designated font training"
+    },
+    {
+      "character": "M",
+      "width": 8,
+      "height": 8,
+      "ink": "AQAAAAAAAQEBAQAAAAEBAQEBAAAAAQEBAQEBAAEBAQEBAAEAAQABAQEAAQEBAAEBAQAAAQAAAQEBAAAAAAABAA==",
+      "source": "user-fixture:2026-10-13-clean-tarkov-3-ammo-windows.png#2-5-5; explicitly designated font training"
+    },
+    {
+      "character": "A",
+      "width": 6,
+      "height": 8,
+      "ink": "AAABAQAAAAABAQAAAAEBAQAAAAEBAQEAAAEAAAEAAQEBAQEAAQEAAAEBAQAAAAAB",
+      "source": "user-fixture:2026-10-13-clean-tarkov-3-ammo-windows.png#2-5-5; explicitly designated font training"
+    },
+    {
+      "character": "I",
+      "width": 4,
+      "height": 8,
+      "ink": "AQEBAQABAAAAAQAAAAEAAAABAAAAAQAAAAEAAAEBAQE=",
+      "source": "user-fixture:2026-10-13-clean-tarkov-3-ammo-windows.png#2-5-5; explicitly designated font training"
+    },
+    {
+      "character": "A",
+      "width": 7,
+      "height": 8,
+      "ink": "AAAAAQAAAAAAAQEBAAAAAAEAAQAAAAABAAEAAAABAQABAQAAAQEBAQEAAAEAAAABAAEBAAAAAQE=",
+      "source": "user-fixture:2026-10-13-clean-tarkov-3-ammo-windows.png#2-5-5; explicitly designated font training"
+    },
+    {
+      "character": "A",
+      "width": 6,
+      "height": 8,
+      "ink": "AAABAQAAAAABAQAAAAABAQAAAAEAAQEAAAEAAAEAAAEBAQEAAQAAAAEBAQAAAAAB",
+      "source": "user-fixture:2026-10-13-clean-tarkov-3-ammo-windows.png#2-5-5; explicitly designated font training"
+    },
+    {
+      "character": "A",
+      "width": 6,
+      "height": 8,
+      "ink": "AAAAAQAAAAABAQEAAAABAAEAAAABAAEAAAEBAAEBAAEBAQEBAAEAAAABAQEAAAAB",
+      "source": "user-fixture:2026-10-13-clean-tarkov-3-ammo-windows.png#2-5-5; explicitly designated font training"
+    },
+    {
+      "character": "A",
+      "width": 6,
+      "height": 8,
+      "ink": "AAABAQAAAAABAQAAAAABAQAAAAEAAAEAAAEAAAEAAAEBAQEAAQAAAAABAQAAAAAB",
+      "source": "user-fixture:2026-10-13-clean-tarkov-3-ammo-windows.png#2-5-5; explicitly designated font training"
+    },
+    {
+      "character": "A",
+      "width": 6,
+      "height": 8,
+      "ink": "AAAAAQAAAAABAQAAAAABAAEAAAABAAEAAAEBAAEAAAEBAQEBAAEAAAABAQEAAAAB",
+      "source": "user-fixture:2026-10-13-clean-tarkov-3-ammo-windows.png#2-5-5; explicitly designated font training"
+    },
+    {
+      "character": "H",
+      "width": 6,
+      "height": 8,
+      "ink": "AQAAAAABAQAAAAABAQAAAAABAQAAAAABAQEBAQEBAQAAAAABAQAAAAABAQAAAAAB",
+      "source": "user-fixture:2026-10-13-clean-tarkov-3-ammo-windows.png#2-6-3; explicitly designated font training"
+    },
+    {
+      "character": "y",
+      "width": 5,
+      "height": 8,
+      "ink": "AAAAAAAAAAAAAAEAAAAAAAEAAAEAAQAAAQABAAABAAABAQAAAAEBAA==",
+      "source": "user-fixture:2026-10-13-clean-tarkov-3-ammo-windows.png#2-6-3; explicitly designated font training"
+    },
+    {
+      "character": "b",
+      "width": 5,
+      "height": 8,
+      "ink": "AQAAAAABAAAAAAEBAQEAAQAAAAEBAAAAAQEAAAABAQAAAAEBAQEBAQ==",
+      "source": "user-fixture:2026-10-13-clean-tarkov-3-ammo-windows.png#2-6-3; explicitly designated font training"
+    },
+    {
+      "character": "r",
+      "width": 4,
+      "height": 8,
+      "ink": "AAAAAAAAAAABAQEBAQAAAQEAAAABAAAAAQAAAAEAAAA=",
+      "source": "user-fixture:2026-10-13-clean-tarkov-3-ammo-windows.png#2-6-3; explicitly designated font training"
+    },
+    {
+      "character": "i",
+      "width": 2,
+      "height": 8,
+      "ink": "AAAAAQEAAAEAAQABAAEAAQ==",
+      "source": "user-fixture:2026-10-13-clean-tarkov-3-ammo-windows.png#2-6-3; explicitly designated font training"
+    },
+    {
+      "character": "d",
+      "width": 5,
+      "height": 8,
+      "ink": "AAAAAAEAAAAAAQABAQEBAQAAAAEBAAAAAQEAAAABAQAAAAEAAQEBAQ==",
+      "source": "user-fixture:2026-10-13-clean-tarkov-3-ammo-windows.png#2-6-3; explicitly designated font training"
+    },
+    {
+      "character": "7",
+      "width": 6,
+      "height": 8,
+      "ink": "AQEBAQEBAAAAAAABAAAAAAEAAAAAAQEAAAAAAQAAAAABAQAAAAABAAAAAAABAAAA",
+      "source": "user-fixture:2026-10-13-clean-tarkov-3-ammo-windows.png#2-6-5; explicitly designated font training"
+    },
+    {
+      "character": "N",
+      "width": 6,
+      "height": 8,
+      "ink": "AQEAAAABAQEAAAABAQEBAAABAQABAAABAQABAQABAQAAAQABAQAAAAEBAQAAAAEB",
+      "source": "user-fixture:2026-10-13-clean-tarkov-3-ammo-windows.png#2-6-5; explicitly designated font training"
+    },
+    {
+      "character": "4",
+      "width": 6,
+      "height": 8,
+      "ink": "AAAAAAEBAAAAAQEBAAABAQEBAAABAAEBAAEAAAEBAQEBAQEBAQEBAQEBAAAAAAEB",
+      "source": "user-fixture:2026-10-13-clean-tarkov-3-ammo-windows.png#2-6-5; explicitly designated font training"
+    },
+    {
+      "character": "2",
+      "width": 6,
+      "height": 8,
+      "ink": "AQEBAQEAAQAAAAEBAAAAAAABAAAAAAEBAAAAAQEAAAEBAQAAAQEAAAAAAQEBAQEB",
+      "source": "user-fixture:2026-10-13-clean-tarkov-3-ammo-windows.png#2-6-5; explicitly designated font training"
+    },
+    {
+      "character": "7",
+      "width": 6,
+      "height": 8,
+      "ink": "AQEBAQEBAAAAAAABAAAAAAEAAAAAAAEAAAAAAQAAAAABAQAAAAABAAAAAAABAAAA",
+      "source": "user-fixture:2026-10-13-clean-tarkov-3-ammo-windows.png#2-6-5; explicitly designated font training"
+    },
+    {
+      "character": "N",
+      "width": 6,
+      "height": 8,
+      "ink": "AQAAAAABAQEAAAABAQEBAAABAQABAAABAQAAAQABAQAAAQABAQAAAAEBAQAAAAEB",
+      "source": "user-fixture:2026-10-13-clean-tarkov-3-ammo-windows.png#2-6-5; explicitly designated font training"
+    },
+    {
+      "character": "4",
+      "width": 6,
+      "height": 8,
+      "ink": "AAAAAAEBAAAAAQEBAAAAAQEBAAABAAEBAAEAAAEBAQEBAQEBAAEBAQEBAAAAAAEB",
+      "source": "user-fixture:2026-10-13-clean-tarkov-3-ammo-windows.png#2-6-5; explicitly designated font training"
+    },
+    {
+      "character": "2",
+      "width": 6,
+      "height": 8,
+      "ink": "AQEBAQEAAQAAAAEBAAAAAAABAAAAAAEBAAAAAQEAAAEBAAAAAQEAAAAAAQEBAQEB",
+      "source": "user-fixture:2026-10-13-clean-tarkov-3-ammo-windows.png#2-6-5; explicitly designated font training"
+    },
+    {
+      "character": "4",
+      "width": 6,
+      "height": 8,
+      "ink": "AAAAAAEBAAAAAQEBAAAAAQABAAABAAABAAEAAAABAQEBAQEBAAAAAAEBAAAAAAAA",
+      "source": "user-fixture:2026-10-13-clean-tarkov-3-ammo-windows.png#2-6-5; explicitly designated font training"
+    },
+    {
+      "character": "2",
+      "width": 6,
+      "height": 8,
+      "ink": "AQEBAQEAAAAAAAEBAAAAAAABAAAAAAEBAAAAAQEAAAABAAAAAQEAAAAAAQEBAQEB",
+      "source": "user-fixture:2026-10-13-clean-tarkov-3-ammo-windows.png#2-6-5; explicitly designated font training"
+    },
+    {
+      "character": "T",
+      "width": 5,
+      "height": 8,
+      "ink": "AQEBAQEAAAEBAAAAAQEAAAABAQAAAAEBAAAAAQEAAAABAQAAAAEBAA==",
+      "source": "user-fixture:2026-10-13-clean-tarkov-3-ammo-windows.png#2-6-6; explicitly designated font training"
+    },
+    {
+      "character": "T",
+      "width": 6,
+      "height": 8,
+      "ink": "AQEBAQEBAAAAAQAAAAAAAQAAAAAAAQAAAAAAAQAAAAAAAQAAAAAAAQAAAAAAAQAA",
+      "source": "user-fixture:2026-10-13-clean-tarkov-3-ammo-windows.png#2-6-6; explicitly designated font training"
+    },
+    {
+      "character": "9",
+      "width": 6,
+      "height": 8,
+      "ink": "AAEBAQEAAQAAAAEBAQAAAAEBAQAAAAEBAQEBAQEBAAAAAAEBAAAAAAEBAQEBAQEA",
+      "source": "user-fixture:2026-10-13-clean-tarkov-3-ammo-windows.png#2-6-6; explicitly designated font training"
+    },
+    {
+      "character": "9",
+      "width": 6,
+      "height": 8,
+      "ink": "AAEBAQEAAQEAAAEBAQAAAAEBAQAAAAEBAQEBAQEBAAAAAAEBAAAAAAEBAQEBAQEA",
+      "source": "user-fixture:2026-10-13-clean-tarkov-3-ammo-windows.png#2-6-6; explicitly designated font training"
+    },
+    {
+      "character": "5",
+      "width": 6,
+      "height": 8,
+      "ink": "AQEBAQEBAQAAAAAAAQAAAAAAAQEBAQEAAQEBAQEBAAAAAAEBAAAAAAEBAQEBAQEA",
+      "source": "user-fixture:2026-10-13-clean-tarkov-3-ammo-windows.png#2-6-6; explicitly designated font training"
+    },
+    {
+      "character": "T",
+      "width": 5,
+      "height": 8,
+      "ink": "AQEBAQEAAAABAAAAAAEAAAAAAQAAAAABAAAAAAEAAAAAAQAAAAABAA==",
+      "source": "user-fixture:2026-10-13-clean-tarkov-3-ammo-windows.png#2-6-6; explicitly designated font training"
+    },
+    {
+      "character": "9",
+      "width": 6,
+      "height": 8,
+      "ink": "AAEBAQEAAQAAAAEBAQAAAAABAQAAAAABAQEBAQEBAAAAAAABAAAAAAABAQEBAQEA",
+      "source": "user-fixture:2026-10-13-clean-tarkov-3-ammo-windows.png#2-6-6; explicitly designated font training"
+    },
+    {
+      "character": "5",
+      "width": 6,
+      "height": 8,
+      "ink": "AQEBAQEBAQAAAAAAAQAAAAAAAQEBAQEAAAAAAAEBAAAAAAABAAAAAAABAQEBAQEA",
+      "source": "user-fixture:2026-10-13-clean-tarkov-3-ammo-windows.png#2-6-6; explicitly designated font training"
+    },
+    {
+      "character": "9",
+      "width": 6,
+      "height": 8,
+      "ink": "AAEBAQEAAQAAAAEAAQAAAAAAAQAAAAAAAQEBAQEBAAAAAAABAAAAAAABAQEBAQEA",
+      "source": "user-fixture:2026-10-13-clean-tarkov-3-ammo-windows.png#2-6-6; explicitly designated font training"
+    },
+    {
+      "character": "9",
+      "width": 6,
+      "height": 8,
+      "ink": "AAEBAQEAAQAAAAEBAQAAAAABAQAAAAABAAEBAQEBAAAAAAABAAAAAAABAQEBAQEA",
+      "source": "user-fixture:2026-10-13-clean-tarkov-3-ammo-windows.png#2-6-6; explicitly designated font training"
+    }
+  ]
+}

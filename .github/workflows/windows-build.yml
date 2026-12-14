@@ -1,0 +1,26 @@
+name: Windows build
+on:
+  push:
+  pull_request:
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  windows:
+    runs-on: windows-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-dotnet@v4
+        with:
+          dotnet-version: '10.0.401'
+      - name: Restore and publish
+        shell: pwsh
+        run: |
+          dotnet restore .\StashLens\StashLens.csproj -r win-x64 --locked-mode
+          if ($LASTEXITCODE -ne 0) { exit $LASTEXITCODE }
+          dotnet publish .\StashLens\StashLens.csproj -c Release -r win-x64 --self-contained false --no-restore -o .\dist\StashScanner
+      - name: Verify Windows startup
+        shell: pwsh
+        run: .\scripts\test-windows-startup.ps1 -PackagePath .\dist\StashScanner

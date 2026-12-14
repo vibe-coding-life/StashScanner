@@ -1,0 +1,900 @@
+[
+  {
+    "code": "M855",
+    "calibre": "5.56x45",
+    "penetration": 31
+  },
+  {
+    "code": "M856",
+    "calibre": "5.56x45",
+    "penetration": 18,
+    "numericalSource": "https://github.com/TarkovLab/TarkovData/blob/d7a9d4167fc48d5477fa23af06792ecb74b9ee32/jobs/raw/pve_items.json (dated PvE capture 2026-07-31, agrees with secondary chart claiming 2026-10-08; not current PvP verification)"
+  },
+  {
+    "code": "M856A1",
+    "calibre": "5.56x45",
+    "penetration": 38
+  },
+  {
+    "code": "M855A1",
+    "calibre": "5.56x45",
+    "penetration": 44
+  },
+  {
+    "code": "M995",
+    "calibre": "5.56x45",
+    "penetration": 53
+  },
+  {
+    "code": "SSA AP",
+    "calibre": "5.56x45",
+    "penetration": 57
+  },
+  {
+    "code": "SOST",
+    "calibre": "5.56x45",
+    "penetration": 33
+  },
+  {
+    "code": "M80",
+    "calibre": "7.62x51",
+    "penetration": 43
+  },
+  {
+    "code": "M61",
+    "calibre": "7.62x51",
+    "penetration": 60
+  },
+  {
+    "code": "M62",
+    "calibre": "7.62x51",
+    "penetration": 42
+  },
+  {
+    "code": "M993",
+    "calibre": "7.62x51",
+    "penetration": 65
+  },
+  {
+    "code": "BCP FMJ",
+    "calibre": "7.62x51",
+    "penetration": 37
+  },
+  {
+    "code": "FMJ",
+    "calibre": "7.62x51",
+    "penetration": 36,
+    "penetrationDisputed": true
+  },
+  {
+    "code": "BP",
+    "calibre": "7.62x39",
+    "penetration": 47
+  },
+  {
+    "code": "MAI AP",
+    "calibre": "7.62x39",
+    "penetration": 58
+  },
+  {
+    "code": "PP",
+    "calibre": "7.62x39",
+    "penetration": 41
+  },
+  {
+    "code": "PS",
+    "calibre": "7.62x39",
+    "penetration": 35
+  },
+  {
+    "code": "T-45M1",
+    "calibre": "7.62x39",
+    "penetration": 30
+  },
+  {
+    "code": "BP",
+    "calibre": "5.45x39",
+    "penetration": 45
+  },
+  {
+    "code": "7N40",
+    "calibre": "5.45x39",
+    "penetration": 42
+  },
+  {
+    "code": "BT",
+    "calibre": "5.45x39",
+    "penetration": 37
+  },
+  {
+    "code": "PP",
+    "calibre": "5.45x39",
+    "penetration": 34
+  },
+  {
+    "code": "PS",
+    "calibre": "5.45x39",
+    "penetration": 28
+  },
+  {
+    "code": "FMJ",
+    "calibre": "5.45x39",
+    "penetration": 24
+  },
+  {
+    "code": "T",
+    "calibre": "5.45x39",
+    "penetration": 20
+  },
+  {
+    "code": "BS",
+    "calibre": "5.45x39",
+    "penetration": 54
+  },
+  {
+    "code": "PPBS",
+    "calibre": "5.45x39",
+    "penetration": 62
+  },
+  {
+    "code": "M80A1",
+    "calibre": "7.62x51",
+    "penetration": 55
+  },
+  {
+    "code": "BS",
+    "calibre": "7.62x54R",
+    "penetration": 70,
+    "numericalSource": "https://github.com/TarkovLab/TarkovData/blob/d7a9d4167fc48d5477fa23af06792ecb74b9ee32/jobs/raw/pve_items.json (dated PvE capture 2026-07-31, agrees with secondary chart claiming 2026-10-08; not current PvP verification)"
+  },
+  {
+    "code": "PS",
+    "calibre": "7.62x54R",
+    "penetration": 45
+  },
+  {
+    "code": "LPS",
+    "calibre": "7.62x54R",
+    "penetration": 42
+  },
+  {
+    "code": "BT",
+    "calibre": "7.62x54R",
+    "penetration": 55
+  },
+  {
+    "code": "BT",
+    "calibre": "9x21",
+    "penetration": 32,
+    "numericalSource": "https://github.com/TarkovLab/TarkovData/blob/d7a9d4167fc48d5477fa23af06792ecb74b9ee32/jobs/raw/pve_items.json (ID-bound dated PvE capture 2026-07-31; not current PvP verification)"
+  },
+  {
+    "code": "SNB",
+    "calibre": "7.62x54R",
+    "penetration": 62
+  },
+  {
+    "code": "M62",
+    "calibre": ".300 Blackout",
+    "penetration": 36
+  },
+  {
+    "code": "CBJ",
+    "calibre": ".300 Blackout",
+    "penetration": 43
+  },
+  {
+    "code": "AP",
+    "calibre": ".300 Blackout",
+    "penetration": 48
+  },
+  {
+    "code": "AP",
+    "calibre": ".338 Lapua",
+    "penetration": 79
+  },
+  {
+    "code": "AP",
+    "calibre": ".45 ACP",
+    "penetration": 38
+  },
+  {
+    "code": "FMJ SX",
+    "calibre": "4.6x30",
+    "penetration": 40
+  },
+  {
+    "code": "AP SX",
+    "calibre": "4.6x30",
+    "penetration": 53
+  },
+  {
+    "code": "JSP SX",
+    "calibre": "4.6x30",
+    "penetration": 32
+  },
+  {
+    "code": "PAB-9",
+    "calibre": "9x39",
+    "penetration": 43,
+    "numericalSource": "https://github.com/TarkovLab/TarkovData/blob/d7a9d4167fc48d5477fa23af06792ecb74b9ee32/jobs/raw/pve_items.json (dated PvE capture 2026-07-31, agrees with secondary chart claiming 2026-10-08; not current PvP verification)"
+  },
+  {
+    "code": "SP-6",
+    "calibre": "9x39",
+    "penetration": 48
+  },
+  {
+    "code": "BP",
+    "calibre": "9x39",
+    "penetration": 54
+  },
+  {
+    "code": "FMJ",
+    "calibre": "9x39",
+    "penetration": 17
+  },
+  {
+    "code": "PBP",
+    "calibre": "9x19",
+    "penetration": 39
+  },
+  {
+    "code": "AP 6.3",
+    "calibre": "9x19",
+    "penetration": 30,
+    "penetrationDisputed": true
+  },
+  {
+    "code": "Luger CCI",
+    "calibre": "9x19",
+    "penetration": 10
+  },
+  {
+    "code": "PSO",
+    "calibre": "9x19",
+    "penetration": 10
+  },
+  {
+    "code": "AP-M",
+    "calibre": ".366 TKM",
+    "penetration": 42
+  },
+  {
+    "code": "EKO",
+    "calibre": ".366 TKM",
+    "penetration": 30
+  },
+  {
+    "code": "PS12B",
+    "calibre": "12.7x55",
+    "penetration": 46
+  },
+  {
+    "code": "PS12A",
+    "calibre": "12.7x55",
+    "penetration": 10
+  },
+  {
+    "code": "PS12",
+    "calibre": "12.7x55",
+    "penetration": 28
+  },
+  {
+    "code": "AP-20",
+    "calibre": "12 Gauge",
+    "penetration": 37
+  },
+  {
+    "code": "7N42",
+    "calibre": "9x21",
+    "penetration": 38
+  },
+  {
+    "code": "TT 995",
+    "calibre": "7.62x25",
+    "penetration": 37
+  },
+  {
+    "code": "Hybrid",
+    "calibre": "6.8x51",
+    "penetration": 47
+  },
+  {
+    "code": "FMJ",
+    "calibre": "6.8x51",
+    "penetration": 36
+  },
+  {
+    "code": "M61",
+    "calibre": "7.62x51",
+    "penetration": 60
+  },
+  {
+    "code": "Piranha",
+    "calibre": "12 Gauge",
+    "penetration": 24
+  },
+  {
+    "code": "V-Max",
+    "calibre": ".300 Blackout",
+    "penetration": 20
+  },
+  {
+    "code": "SPP",
+    "calibre": "9x39",
+    "penetration": 35
+  },
+  {
+    "code": "Subsonic",
+    "calibre": ".300 Blackout",
+    "penetration": 14
+  },
+  {
+    "code": "M882",
+    "calibre": "9x19",
+    "penetration": 18
+  },
+  {
+    "code": "ME",
+    "calibre": "7.84x49",
+    "penetration": 42
+  },
+  {
+    "code": "LOKT",
+    "calibre": "7.84x49",
+    "penetration": 24
+  },
+  {
+    "code": "GT",
+    "calibre": "9x19",
+    "penetration": 14
+  },
+  {
+    "code": "HydraShok",
+    "calibre": ".45 ACP",
+    "penetration": 13
+  },
+  {
+    "code": "Lasermatch",
+    "calibre": ".45 ACP",
+    "penetration": 19
+  },
+  {
+    "code": "SP8",
+    "calibre": "9x18",
+    "penetration": 1
+  },
+  {
+    "code": "L191",
+    "calibre": "5.7x28",
+    "penetration": 33,
+    "numericalSource": "ID-bound dated PvE capture2026-07-31, corroborated Oct8 community chart; not live PvP"
+  },
+  {
+    "code": "SB193",
+    "calibre": "5.7x28",
+    "penetration": 27,
+    "numericalSource": "ID-bound dated PvE capture2026-07-31, corroborated Oct8 community chart; not live PvP"
+  },
+  {
+    "code": "SS190",
+    "calibre": "5.7x28",
+    "penetration": 37
+  },
+  {
+    "code": "T-46M",
+    "calibre": "7.62x54R",
+    "penetration": 41
+  },
+  {
+    "code": "BCP FMJ",
+    "calibre": ".300 Blackout",
+    "penetration": 30
+  },
+  {
+    "code": "SP BT",
+    "calibre": "7.62x54R",
+    "penetration": 31
+  },
+  {
+    "code": "7mm",
+    "calibre": "12 Gauge",
+    "penetration": 3
+  },
+  {
+    "code": "Pst",
+    "calibre": "9x19",
+    "penetration": 20
+  },
+  {
+    "code": "HP",
+    "calibre": "5.45x39",
+    "penetration": 9
+  },
+  {
+    "code": "PRS",
+    "calibre": "5.45x39",
+    "penetration": 13
+  },
+  {
+    "code": "SP",
+    "calibre": "5.45x39",
+    "penetration": 15
+  },
+  {
+    "code": "US",
+    "calibre": "5.45x39",
+    "penetration": 17
+  },
+  {
+    "code": "AKBS",
+    "calibre": "7.62x25",
+    "penetration": 12
+  },
+  {
+    "code": "FMJ43",
+    "calibre": "7.62x25",
+    "penetration": 11
+  },
+  {
+    "code": "LRN",
+    "calibre": "7.62x25",
+    "penetration": 8
+  },
+  {
+    "code": "LRNPC",
+    "calibre": "7.62x25",
+    "penetration": 7
+  },
+  {
+    "code": "P",
+    "calibre": "7.62x25",
+    "penetration": 14
+  },
+  {
+    "code": "Pst",
+    "calibre": "7.62x25",
+    "penetration": 25
+  },
+  {
+    "code": "PT",
+    "calibre": "7.62x25",
+    "penetration": 18
+  },
+  {
+    "code": "BZhT",
+    "calibre": "9x18",
+    "penetration": 18
+  },
+  {
+    "code": "P",
+    "calibre": "9x18",
+    "penetration": 5
+  },
+  {
+    "code": "PBM",
+    "calibre": "9x18",
+    "penetration": 28
+  },
+  {
+    "code": "PstM",
+    "calibre": "9x18",
+    "penetration": 24
+  },
+  {
+    "code": "PPe",
+    "calibre": "9x18",
+    "penetration": 7
+  },
+  {
+    "code": "PPT",
+    "calibre": "9x18",
+    "penetration": 8
+  },
+  {
+    "code": "PRS",
+    "calibre": "9x18",
+    "penetration": 6
+  },
+  {
+    "code": "PS PPO",
+    "calibre": "9x18",
+    "penetration": 6
+  },
+  {
+    "code": "PSO",
+    "calibre": "9x18",
+    "penetration": 5
+  },
+  {
+    "code": "Pst",
+    "calibre": "9x18",
+    "penetration": 12
+  },
+  {
+    "code": "PSV",
+    "calibre": "9x18",
+    "penetration": 3
+  },
+  {
+    "code": "RG028",
+    "calibre": "9x18",
+    "penetration": 13
+  },
+  {
+    "code": "SP7",
+    "calibre": "9x18",
+    "penetration": 2
+  },
+  {
+    "code": "SP-5",
+    "calibre": "9x39",
+    "penetration": 28
+  },
+  {
+    "code": "Slug",
+    "calibre": "12 Gauge",
+    "penetration": 15
+  },
+  {
+    "code": "US",
+    "calibre": "7.62x39",
+    "penetration": 29
+  },
+  {
+    "code": "HP",
+    "calibre": "7.62x39",
+    "penetration": 15
+  },
+  {
+    "code": "FMJ",
+    "calibre": ".366 TKM",
+    "penetration": 23
+  },
+  {
+    "code": "Geksa",
+    "calibre": ".366 TKM",
+    "penetration": 14
+  },
+  {
+    "code": "RRLP",
+    "calibre": "5.56x45",
+    "penetration": 11
+  },
+  {
+    "code": "FMJ",
+    "calibre": "5.56x45",
+    "penetration": 23
+  },
+  {
+    "code": "HP",
+    "calibre": "5.56x45",
+    "penetration": 7
+  },
+  {
+    "code": "PS",
+    "calibre": "9x21",
+    "penetration": 22
+  },
+  {
+    "code": "P",
+    "calibre": "9x21",
+    "penetration": 18
+  },
+  {
+    "code": "PE",
+    "calibre": "9x21",
+    "penetration": 15
+  },
+  {
+    "code": "7.5mm",
+    "calibre": "20 Gauge",
+    "penetration": 3
+  },
+  {
+    "code": "Action SX",
+    "calibre": "4.6x30",
+    "penetration": 18
+  },
+  {
+    "code": "Subsonic SX",
+    "calibre": "4.6x30",
+    "penetration": 23
+  },
+  {
+    "code": "RIP",
+    "calibre": "9x19",
+    "penetration": 2
+  },
+  {
+    "code": "RIP",
+    "calibre": "12 Gauge",
+    "penetration": 2
+  },
+  {
+    "code": "Warmage",
+    "calibre": "5.56x45",
+    "penetration": 3
+  },
+  {
+    "code": "SS198LF",
+    "calibre": "5.7x28",
+    "penetration": 17
+  },
+  {
+    "code": "SS197SR",
+    "calibre": "5.7x28",
+    "penetration": 25
+  },
+  {
+    "code": "R37.F",
+    "calibre": "5.7x28",
+    "penetration": 8
+  },
+  {
+    "code": "R37.X",
+    "calibre": "5.7x28",
+    "penetration": 11
+  },
+  {
+    "code": "5.25mm",
+    "calibre": "12 Gauge",
+    "penetration": 1
+  },
+  {
+    "code": "Express",
+    "calibre": "12 Gauge",
+    "penetration": 3
+  },
+  {
+    "code": "Magnum",
+    "calibre": "12 Gauge",
+    "penetration": 2
+  },
+  {
+    "code": "Grizzly 40",
+    "calibre": "12 Gauge",
+    "penetration": 12
+  },
+  {
+    "code": "Poleva-3",
+    "calibre": "12 Gauge",
+    "penetration": 17
+  },
+  {
+    "code": "Poleva-6u",
+    "calibre": "12 Gauge",
+    "penetration": 20
+  },
+  {
+    "code": "CSP",
+    "calibre": "12 Gauge",
+    "penetration": 14
+  },
+  {
+    "code": ".50 BMG",
+    "calibre": "12 Gauge",
+    "penetration": 26
+  },
+  {
+    "code": "SFormance",
+    "calibre": "12 Gauge",
+    "penetration": 5
+  },
+  {
+    "code": "DualSabot",
+    "calibre": "12 Gauge",
+    "penetration": 17
+  },
+  {
+    "code": "FTX",
+    "calibre": "12 Gauge",
+    "penetration": 20
+  },
+  {
+    "code": "Flechette",
+    "calibre": "12 Gauge",
+    "penetration": 31
+  },
+  {
+    "code": "5.6mm",
+    "calibre": "20 Gauge",
+    "penetration": 1
+  },
+  {
+    "code": "6.2mm",
+    "calibre": "20 Gauge",
+    "penetration": 2
+  },
+  {
+    "code": "7.3mm",
+    "calibre": "20 Gauge",
+    "penetration": 3
+  },
+  {
+    "code": "Star",
+    "calibre": "20 Gauge",
+    "penetration": 16
+  },
+  {
+    "code": "Poleva-6u",
+    "calibre": "20 Gauge",
+    "penetration": 17
+  },
+  {
+    "code": "Poleva-3",
+    "calibre": "20 Gauge",
+    "penetration": 14
+  },
+  {
+    "code": "Devastator",
+    "calibre": "20 Gauge",
+    "penetration": 5
+  },
+  {
+    "code": "TCW SP",
+    "calibre": "7.62x51",
+    "penetration": 30
+  },
+  {
+    "code": "Ultra Nosler",
+    "calibre": "7.62x51",
+    "penetration": 15
+  },
+  {
+    "code": "FMJ",
+    "calibre": ".45 ACP",
+    "penetration": 25
+  },
+  {
+    "code": "Shrap-10",
+    "calibre": "23x75",
+    "penetration": 11
+  },
+  {
+    "code": "Zvezda",
+    "calibre": "23x75",
+    "penetration": 0
+  },
+  {
+    "code": "Barrikada",
+    "calibre": "23x75",
+    "penetration": 39
+  },
+  {
+    "code": "RIP",
+    "calibre": ".45 ACP",
+    "penetration": 3
+  },
+  {
+    "code": "QuakeMaker",
+    "calibre": "9x19",
+    "penetration": 8
+  },
+  {
+    "code": "Shrap-25",
+    "calibre": "23x75",
+    "penetration": 10
+  },
+  {
+    "code": "FMJ",
+    "calibre": ".338 Lapua",
+    "penetration": 47
+  },
+  {
+    "code": "TAC-X",
+    "calibre": ".338 Lapua",
+    "penetration": 18
+  },
+  {
+    "code": "UCW",
+    "calibre": ".338 Lapua",
+    "penetration": 32
+  },
+  {
+    "code": "Whisper",
+    "calibre": ".300 Blackout",
+    "penetration": 14
+  },
+  {
+    "code": "FMJ",
+    "calibre": ".357 Magnum",
+    "penetration": 35
+  },
+  {
+    "code": "HP",
+    "calibre": ".357 Magnum",
+    "penetration": 18
+  },
+  {
+    "code": "JHP",
+    "calibre": ".357 Magnum",
+    "penetration": 24
+  },
+  {
+    "code": "SP",
+    "calibre": ".357 Magnum",
+    "penetration": 12
+  },
+  {
+    "code": "FMJ",
+    "calibre": "7.62x39",
+    "penetration": 26
+  },
+  {
+    "code": "SP",
+    "calibre": "7.62x39",
+    "penetration": 20
+  },
+  {
+    "code": "FMJ",
+    "calibre": "7.62x54R",
+    "penetration": 36
+  },
+  {
+    "code": "HP BT",
+    "calibre": "7.62x54R",
+    "penetration": 26
+  },
+  {
+    "code": "7U4",
+    "calibre": "9x21",
+    "penetration": 27
+  },
+  {
+    "code": "TSS AP",
+    "calibre": "20 Gauge",
+    "penetration": 30
+  },
+  {
+    "code": "DGS",
+    "calibre": "20 Gauge",
+    "penetration": 25
+  },
+  {
+    "code": "Flechette",
+    "calibre": "20 Gauge",
+    "penetration": 24
+  },
+  {
+    "code": "FMJ",
+    "calibre": ".50 AE",
+    "penetration": 40
+  },
+  {
+    "code": "JHP",
+    "calibre": ".50 AE",
+    "penetration": 12
+  },
+  {
+    "code": "Copper",
+    "calibre": ".50 AE",
+    "penetration": 33
+  },
+  {
+    "code": "Hawk JSP",
+    "calibre": ".50 AE",
+    "penetration": 26
+  },
+  {
+    "code": "HP",
+    "calibre": ".50 BMG",
+    "penetration": 34
+  },
+  {
+    "code": "M21",
+    "calibre": ".50 BMG",
+    "penetration": 45
+  },
+  {
+    "code": "M33",
+    "calibre": ".50 BMG",
+    "penetration": 56
+  },
+  {
+    "code": "M903",
+    "calibre": ".50 BMG",
+    "penetration": 115
+  }
+]

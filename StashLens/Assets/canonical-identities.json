@@ -1,0 +1,4520 @@
+{
+  "scope": "Independent dated identity facts only. Fixed full-name calibre prefix conversion covers loose rounds and ammo packs across the listed calibres, rather than only names in the starter catalog. Not proof of current PvP values, item type, icon identity or complete current name uniqueness. No model verification flags.",
+  "source": "https://github.com/SP-Tushonka/server-csharp/blob/4709ad00b68c8869918068d89b71cff183b43e90/Libraries/SPTushonka.Server.Assets/SPT_Data/database/locales/global/en.json",
+  "sourceRepositoryCommit": "4709ad00b68c8869918068d89b71cff183b43e90",
+  "sourceRepositoryDate": "2026-09-11T01:51:45+02:00",
+  "sourceLocaleLastChange": "dca345e77563acfddfee0c2ed5db18f5ce053d62",
+  "sourceLocaleLastChangeDate": "2026-08-09T19:04:32+02:00",
+  "sourceCompatibleGameVersion": "0.16.9.40743",
+  "sourceProjectVersion": "4.1.5",
+  "sourceLicense": "CC BY-NC-SA 4.0",
+  "records": [
+    {
+      "itemId": "5447ac644bdc2d6c208b4567",
+      "code": "M855",
+      "normalizedCode": "M855",
+      "fullName": "5.56x45mm M855 ammo pack (50 pcs)",
+      "calibreFromFullName": "5.56x45",
+      "nameMentionsAmmoPack": true
+    },
+    {
+      "itemId": "54527a984bdc2d4e668b4567",
+      "code": "M855",
+      "normalizedCode": "M855",
+      "fullName": "5.56x45mm M855",
+      "calibreFromFullName": "5.56x45",
+      "nameMentionsAmmoPack": false
+    },
+    {
+      "itemId": "54527ac44bdc2d36668b4567",
+      "code": "M855A1",
+      "normalizedCode": "M855A1",
+      "fullName": "5.56x45mm M855A1",
+      "calibreFromFullName": "5.56x45",
+      "nameMentionsAmmoPack": false
+    },
+    {
+      "itemId": "560d5e524bdc2d25448b4571",
+      "code": "7mm",
+      "normalizedCode": "7MM",
+      "fullName": "12/70 7mm buckshot",
+      "calibreFromFullName": "12 Gauge",
+      "nameMentionsAmmoPack": false
+    },
+    {
+      "itemId": "560d61e84bdc2da74d8b4571",
+      "code": "SNB",
+      "normalizedCode": "SNB",
+      "fullName": "7.62x54mm R SNB gzh",
+      "calibreFromFullName": "7.62x54R",
+      "nameMentionsAmmoPack": false
+    },
+    {
+      "itemId": "560d75f54bdc2da74d8b4573",
+      "code": "SNB",
+      "normalizedCode": "SNB",
+      "fullName": "7.62x54mm R SNB gzh ammo pack (20 pcs)",
+      "calibreFromFullName": "7.62x54R",
+      "nameMentionsAmmoPack": true
+    },
+    {
+      "itemId": "5649ed104bdc2d3d1c8b458b",
+      "code": "PS",
+      "normalizedCode": "PS",
+      "fullName": "7.62x39mm PS gzh ammo pack (20 pcs)",
+      "calibreFromFullName": "7.62x39",
+      "nameMentionsAmmoPack": true
+    },
+    {
+      "itemId": "5656d7c34bdc2d9d198b4587",
+      "code": "PS",
+      "normalizedCode": "PS",
+      "fullName": "7.62x39mm PS gzh",
+      "calibreFromFullName": "7.62x39",
+      "nameMentionsAmmoPack": false
+    },
+    {
+      "itemId": "56d59d3ad2720bdb418b4577",
+      "code": "Pst",
+      "normalizedCode": "PST",
+      "fullName": "9x19mm Pst gzh",
+      "calibreFromFullName": "9x19",
+      "nameMentionsAmmoPack": false
+    },
+    {
+      "itemId": "56dfef82d2720bbd668b4567",
+      "code": "BP",
+      "normalizedCode": "BP",
+      "fullName": "5.45x39mm BP gs",
+      "calibreFromFullName": "5.45x39",
+      "nameMentionsAmmoPack": false
+    },
+    {
+      "itemId": "56dff026d2720bb8668b4567",
+      "code": "BS",
+      "normalizedCode": "BS",
+      "fullName": "5.45x39mm BS gs",
+      "calibreFromFullName": "5.45x39",
+      "nameMentionsAmmoPack": false
+    },
+    {
+      "itemId": "56dff061d2720bb5668b4567",
+      "code": "BT",
+      "normalizedCode": "BT",
+      "fullName": "5.45x39mm BT gs",
+      "calibreFromFullName": "5.45x39",
+      "nameMentionsAmmoPack": false
+    },
+    {
+      "itemId": "56dff0bed2720bb0668b4567",
+      "code": "FMJ",
+      "normalizedCode": "FMJ",
+      "fullName": "5.45x39mm FMJ",
+      "calibreFromFullName": "5.45x39",
+      "nameMentionsAmmoPack": false
+    },
+    {
+      "itemId": "56dff216d2720bbd668b4568",
+      "code": "HP",
+      "normalizedCode": "HP",
+      "fullName": "5.45x39mm HP",
+      "calibreFromFullName": "5.45x39",
+      "nameMentionsAmmoPack": false
+    },
+    {
+      "itemId": "56dff2ced2720bb4668b4567",
+      "code": "PP",
+      "normalizedCode": "PP",
+      "fullName": "5.45x39mm PP gs",
+      "calibreFromFullName": "5.45x39",
+      "nameMentionsAmmoPack": false
+    },
+    {
+      "itemId": "56dff338d2720bbd668b4569",
+      "code": "PRS",
+      "normalizedCode": "PRS",
+      "fullName": "5.45x39mm PRS gs",
+      "calibreFromFullName": "5.45x39",
+      "nameMentionsAmmoPack": false
+    },
+    {
+      "itemId": "56dff3afd2720bba668b4567",
+      "code": "PS",
+      "normalizedCode": "PS",
+      "fullName": "5.45x39mm PS gs",
+      "calibreFromFullName": "5.45x39",
+      "nameMentionsAmmoPack": false
+    },
+    {
+      "itemId": "56dff421d2720b5f5a8b4567",
+      "code": "SP",
+      "normalizedCode": "SP",
+      "fullName": "5.45x39mm SP",
+      "calibreFromFullName": "5.45x39",
+      "nameMentionsAmmoPack": false
+    },
+    {
+      "itemId": "56dff4a2d2720bbd668b456a",
+      "code": "T",
+      "normalizedCode": "T",
+      "fullName": "5.45x39mm T gs",
+      "calibreFromFullName": "5.45x39",
+      "nameMentionsAmmoPack": false
+    },
+    {
+      "itemId": "56dff4ecd2720b5f5a8b4568",
+      "code": "US",
+      "normalizedCode": "US",
+      "fullName": "5.45x39mm US gs",
+      "calibreFromFullName": "5.45x39",
+      "nameMentionsAmmoPack": false
+    },
+    {
+      "itemId": "5735fdcd2459776445391d61",
+      "code": "AKBS",
+      "normalizedCode": "AKBS",
+      "fullName": "7.62x25mm TT AKBS",
+      "calibreFromFullName": "7.62x25",
+      "nameMentionsAmmoPack": false
+    },
+    {
+      "itemId": "5735ff5c245977640e39ba7e",
+      "code": "FMJ43",
+      "normalizedCode": "FMJ43",
+      "fullName": "7.62x25mm TT FMJ43",
+      "calibreFromFullName": "7.62x25",
+      "nameMentionsAmmoPack": false
+    },
+    {
+      "itemId": "573601b42459776410737435",
+      "code": "LRN",
+      "normalizedCode": "LRN",
+      "fullName": "7.62x25mm TT LRN",
+      "calibreFromFullName": "7.62x25",
+      "nameMentionsAmmoPack": false
+    },
+    {
+      "itemId": "573602322459776445391df1",
+      "code": "LRNPC",
+      "normalizedCode": "LRNPC",
+      "fullName": "7.62x25mm TT LRNPC",
+      "calibreFromFullName": "7.62x25",
+      "nameMentionsAmmoPack": false
+    },
+    {
+      "itemId": "5736026a245977644601dc61",
+      "code": "P",
+      "normalizedCode": "P",
+      "fullName": "7.62x25mm TT P gl",
+      "calibreFromFullName": "7.62x25",
+      "nameMentionsAmmoPack": false
+    },
+    {
+      "itemId": "573603562459776430731618",
+      "code": "Pst",
+      "normalizedCode": "PST",
+      "fullName": "7.62x25mm TT Pst gzh",
+      "calibreFromFullName": "7.62x25",
+      "nameMentionsAmmoPack": false
+    },
+    {
+      "itemId": "573603c924597764442bd9cb",
+      "code": "PT",
+      "normalizedCode": "PT",
+      "fullName": "7.62x25mm TT PT gzh",
+      "calibreFromFullName": "7.62x25",
+      "nameMentionsAmmoPack": false
+    },
+    {
+      "itemId": "573718ba2459775a75491131",
+      "code": "BZhT",
+      "normalizedCode": "BZHT",
+      "fullName": "9x18mm PM BZhT gzh",
+      "calibreFromFullName": "9x18",
+      "nameMentionsAmmoPack": false
+    },
+    {
+      "itemId": "573719762459775a626ccbc1",
+      "code": "P",
+      "normalizedCode": "P",
+      "fullName": "9x18mm PM P gzh",
+      "calibreFromFullName": "9x18",
+      "nameMentionsAmmoPack": false
+    },
+    {
+      "itemId": "573719df2459775a626ccbc2",
+      "code": "PBM",
+      "normalizedCode": "PBM",
+      "fullName": "9x18mm PM PBM gzh",
+      "calibreFromFullName": "9x18",
+      "nameMentionsAmmoPack": false
+    },
+    {
+      "itemId": "57371aab2459775a77142f22",
+      "code": "PstM",
+      "normalizedCode": "PSTM",
+      "fullName": "9x18mm PMM PstM gzh",
+      "calibreFromFullName": "9x18",
+      "nameMentionsAmmoPack": false
+    },
+    {
+      "itemId": "57371b192459775a9f58a5e0",
+      "code": "PPe",
+      "normalizedCode": "PPE",
+      "fullName": "9x18mm PM PPe gzh",
+      "calibreFromFullName": "9x18",
+      "nameMentionsAmmoPack": false
+    },
+    {
+      "itemId": "57371e4124597760ff7b25f1",
+      "code": "PPT",
+      "normalizedCode": "PPT",
+      "fullName": "9x18mm PM PPT gzh",
+      "calibreFromFullName": "9x18",
+      "nameMentionsAmmoPack": false
+    },
+    {
+      "itemId": "57371eb62459776125652ac1",
+      "code": "PRS",
+      "normalizedCode": "PRS",
+      "fullName": "9x18mm PM PRS gs",
+      "calibreFromFullName": "9x18",
+      "nameMentionsAmmoPack": false
+    },
+    {
+      "itemId": "57371f2b24597761224311f1",
+      "code": "PS PPO",
+      "normalizedCode": "PSPPO",
+      "fullName": "9x18mm PM PS gs PPO",
+      "calibreFromFullName": "9x18",
+      "nameMentionsAmmoPack": false
+    },
+    {
+      "itemId": "57371f8d24597761006c6a81",
+      "code": "PSO",
+      "normalizedCode": "PSO",
+      "fullName": "9x18mm PM PSO gzh",
+      "calibreFromFullName": "9x18",
+      "nameMentionsAmmoPack": false
+    },
+    {
+      "itemId": "5737201124597760fc4431f1",
+      "code": "Pst",
+      "normalizedCode": "PST",
+      "fullName": "9x18mm PM Pst gzh",
+      "calibreFromFullName": "9x18",
+      "nameMentionsAmmoPack": false
+    },
+    {
+      "itemId": "5737207f24597760ff7b25f2",
+      "code": "PSV",
+      "normalizedCode": "PSV",
+      "fullName": "9x18mm PM PSV",
+      "calibreFromFullName": "9x18",
+      "nameMentionsAmmoPack": false
+    },
+    {
+      "itemId": "573720e02459776143012541",
+      "code": "RG028",
+      "normalizedCode": "RG028",
+      "fullName": "9x18mm PM RG028 gzh",
+      "calibreFromFullName": "9x18",
+      "nameMentionsAmmoPack": false
+    },
+    {
+      "itemId": "57372140245977611f70ee91",
+      "code": "SP7",
+      "normalizedCode": "SP7",
+      "fullName": "9x18mm PM SP7 gzh",
+      "calibreFromFullName": "9x18",
+      "nameMentionsAmmoPack": false
+    },
+    {
+      "itemId": "5737218f245977612125ba51",
+      "code": "SP8",
+      "normalizedCode": "SP8",
+      "fullName": "9x18mm PM SP8 gzh",
+      "calibreFromFullName": "9x18",
+      "nameMentionsAmmoPack": false
+    },
+    {
+      "itemId": "573722e82459776104581c21",
+      "code": "BZhT",
+      "normalizedCode": "BZHT",
+      "fullName": "9x18mm PM BZhT gzh ammo pack (16 pcs)",
+      "calibreFromFullName": "9x18",
+      "nameMentionsAmmoPack": true
+    },
+    {
+      "itemId": "573724b42459776125652ac2",
+      "code": "P",
+      "normalizedCode": "P",
+      "fullName": "9x18mm PM P gzh ammo pack (16 pcs)",
+      "calibreFromFullName": "9x18",
+      "nameMentionsAmmoPack": true
+    },
+    {
+      "itemId": "5737250c2459776125652acc",
+      "code": "PBM",
+      "normalizedCode": "PBM",
+      "fullName": "9x18mm PM PBM gzh ammo pack (16 pcs)",
+      "calibreFromFullName": "9x18",
+      "nameMentionsAmmoPack": true
+    },
+    {
+      "itemId": "5737256c2459776125652acd",
+      "code": "PstM",
+      "normalizedCode": "PSTM",
+      "fullName": "9x18mm PMM PstM gzh ammo pack (16 pcs)",
+      "calibreFromFullName": "9x18",
+      "nameMentionsAmmoPack": true
+    },
+    {
+      "itemId": "573725b0245977612125bae2",
+      "code": "PPe",
+      "normalizedCode": "PPE",
+      "fullName": "9x18mm PM PPe gzh ammo pack (16 pcs)",
+      "calibreFromFullName": "9x18",
+      "nameMentionsAmmoPack": true
+    },
+    {
+      "itemId": "5737260b24597761224311f2",
+      "code": "PPT",
+      "normalizedCode": "PPT",
+      "fullName": "9x18mm PM PPT gzh ammo pack (16 pcs)",
+      "calibreFromFullName": "9x18",
+      "nameMentionsAmmoPack": true
+    },
+    {
+      "itemId": "5737266524597761006c6a8c",
+      "code": "PRS",
+      "normalizedCode": "PRS",
+      "fullName": "9x18mm PM PRS gs ammo pack (16 pcs)",
+      "calibreFromFullName": "9x18",
+      "nameMentionsAmmoPack": true
+    },
+    {
+      "itemId": "573726d824597765d96be361",
+      "code": "PS PPO",
+      "normalizedCode": "PSPPO",
+      "fullName": "9x18mm PM PS gs PPO ammo pack (16 pcs)",
+      "calibreFromFullName": "9x18",
+      "nameMentionsAmmoPack": true
+    },
+    {
+      "itemId": "5737273924597765dd374461",
+      "code": "PSO",
+      "normalizedCode": "PSO",
+      "fullName": "9x18mm PM PSO gzh ammo pack (16 pcs)",
+      "calibreFromFullName": "9x18",
+      "nameMentionsAmmoPack": true
+    },
+    {
+      "itemId": "573727c624597765cc785b5b",
+      "code": "Pst",
+      "normalizedCode": "PST",
+      "fullName": "9x18mm PM Pst gzh ammo pack (16 pcs)",
+      "calibreFromFullName": "9x18",
+      "nameMentionsAmmoPack": true
+    },
+    {
+      "itemId": "5737280e24597765cc785b5c",
+      "code": "PSV",
+      "normalizedCode": "PSV",
+      "fullName": "9x18mm PM PSV ammo pack (16 pcs)",
+      "calibreFromFullName": "9x18",
+      "nameMentionsAmmoPack": true
+    },
+    {
+      "itemId": "5737287724597765e1625ae2",
+      "code": "RG028",
+      "normalizedCode": "RG028",
+      "fullName": "9x18mm PM RG028 gzh ammo pack (16 pcs)",
+      "calibreFromFullName": "9x18",
+      "nameMentionsAmmoPack": true
+    },
+    {
+      "itemId": "573728cc24597765cc785b5d",
+      "code": "SP7",
+      "normalizedCode": "SP7",
+      "fullName": "9x18mm PM SP7 gzh ammo pack (16 pcs)",
+      "calibreFromFullName": "9x18",
+      "nameMentionsAmmoPack": true
+    },
+    {
+      "itemId": "573728f324597765e5728561",
+      "code": "SP8",
+      "normalizedCode": "SP8",
+      "fullName": "9x18mm PM SP8 gzh ammo pack (16 pcs)",
+      "calibreFromFullName": "9x18",
+      "nameMentionsAmmoPack": true
+    },
+    {
+      "itemId": "5737292724597765e5728562",
+      "code": "BP",
+      "normalizedCode": "BP",
+      "fullName": "5.45x39mm BP gs ammo pack (120 pcs)",
+      "calibreFromFullName": "5.45x39",
+      "nameMentionsAmmoPack": true
+    },
+    {
+      "itemId": "57372a7f24597766fe0de0c1",
+      "code": "BP",
+      "normalizedCode": "BP",
+      "fullName": "5.45x39mm BP gs ammo pack (120 pcs)",
+      "calibreFromFullName": "5.45x39",
+      "nameMentionsAmmoPack": true
+    },
+    {
+      "itemId": "57372ac324597767001bc261",
+      "code": "BP",
+      "normalizedCode": "BP",
+      "fullName": "5.45x39mm BP gs ammo pack (30 pcs)",
+      "calibreFromFullName": "5.45x39",
+      "nameMentionsAmmoPack": true
+    },
+    {
+      "itemId": "57372b832459776701014e41",
+      "code": "BS",
+      "normalizedCode": "BS",
+      "fullName": "5.45x39mm BS gs ammo pack (120 pcs)",
+      "calibreFromFullName": "5.45x39",
+      "nameMentionsAmmoPack": true
+    },
+    {
+      "itemId": "57372bad245977670b7cd242",
+      "code": "BS",
+      "normalizedCode": "BS",
+      "fullName": "5.45x39mm BS gs ammo pack (120 pcs)",
+      "calibreFromFullName": "5.45x39",
+      "nameMentionsAmmoPack": true
+    },
+    {
+      "itemId": "57372bd3245977670b7cd243",
+      "code": "BS",
+      "normalizedCode": "BS",
+      "fullName": "5.45x39mm BS gs ammo pack (30 pcs)",
+      "calibreFromFullName": "5.45x39",
+      "nameMentionsAmmoPack": true
+    },
+    {
+      "itemId": "57372c21245977670937c6c2",
+      "code": "BT",
+      "normalizedCode": "BT",
+      "fullName": "5.45x39mm BT gs ammo pack (120 pcs)",
+      "calibreFromFullName": "5.45x39",
+      "nameMentionsAmmoPack": true
+    },
+    {
+      "itemId": "57372c56245977685e584582",
+      "code": "BT",
+      "normalizedCode": "BT",
+      "fullName": "5.45x39mm BT gs ammo pack (120 pcs)",
+      "calibreFromFullName": "5.45x39",
+      "nameMentionsAmmoPack": true
+    },
+    {
+      "itemId": "57372c89245977685d4159b1",
+      "code": "BT",
+      "normalizedCode": "BT",
+      "fullName": "5.45x39mm BT gs ammo pack (30 pcs)",
+      "calibreFromFullName": "5.45x39",
+      "nameMentionsAmmoPack": true
+    },
+    {
+      "itemId": "57372d1b2459776862260581",
+      "code": "PP",
+      "normalizedCode": "PP",
+      "fullName": "5.45x39mm PP gs ammo pack (120 pcs)",
+      "calibreFromFullName": "5.45x39",
+      "nameMentionsAmmoPack": true
+    },
+    {
+      "itemId": "57372d4c245977685a3da2a1",
+      "code": "PP",
+      "normalizedCode": "PP",
+      "fullName": "5.45x39mm PP gs ammo pack (120 pcs)",
+      "calibreFromFullName": "5.45x39",
+      "nameMentionsAmmoPack": true
+    },
+    {
+      "itemId": "57372db0245977685d4159b2",
+      "code": "PP",
+      "normalizedCode": "PP",
+      "fullName": "5.45x39mm PP gs ammo pack (30 pcs)",
+      "calibreFromFullName": "5.45x39",
+      "nameMentionsAmmoPack": true
+    },
+    {
+      "itemId": "57372deb245977685d4159b3",
+      "code": "PRS",
+      "normalizedCode": "PRS",
+      "fullName": "5.45x39mm PRS gs ammo pack (120 pcs)",
+      "calibreFromFullName": "5.45x39",
+      "nameMentionsAmmoPack": true
+    },
+    {
+      "itemId": "57372e1924597768553071c1",
+      "code": "PRS",
+      "normalizedCode": "PRS",
+      "fullName": "5.45x39mm PRS gs ammo pack (120 pcs)",
+      "calibreFromFullName": "5.45x39",
+      "nameMentionsAmmoPack": true
+    },
+    {
+      "itemId": "57372e4a24597768553071c2",
+      "code": "PRS",
+      "normalizedCode": "PRS",
+      "fullName": "5.45x39mm PRS gs ammo pack (30 pcs)",
+      "calibreFromFullName": "5.45x39",
+      "nameMentionsAmmoPack": true
+    },
+    {
+      "itemId": "57372e73245977685d4159b4",
+      "code": "PS",
+      "normalizedCode": "PS",
+      "fullName": "5.45x39mm PS gs ammo pack (120 pcs)",
+      "calibreFromFullName": "5.45x39",
+      "nameMentionsAmmoPack": true
+    },
+    {
+      "itemId": "57372e94245977685648d3e1",
+      "code": "PS",
+      "normalizedCode": "PS",
+      "fullName": "5.45x39mm PS gs ammo pack (120 pcs)",
+      "calibreFromFullName": "5.45x39",
+      "nameMentionsAmmoPack": true
+    },
+    {
+      "itemId": "57372ebf2459776862260582",
+      "code": "PS",
+      "normalizedCode": "PS",
+      "fullName": "5.45x39mm PS gs ammo pack (30 pcs)",
+      "calibreFromFullName": "5.45x39",
+      "nameMentionsAmmoPack": true
+    },
+    {
+      "itemId": "57372ee1245977685d4159b5",
+      "code": "T",
+      "normalizedCode": "T",
+      "fullName": "5.45x39mm T gs ammo pack (120 pcs)",
+      "calibreFromFullName": "5.45x39",
+      "nameMentionsAmmoPack": true
+    },
+    {
+      "itemId": "57372f2824597769a270a191",
+      "code": "T",
+      "normalizedCode": "T",
+      "fullName": "5.45x39mm T gs ammo pack (120 pcs)",
+      "calibreFromFullName": "5.45x39",
+      "nameMentionsAmmoPack": true
+    },
+    {
+      "itemId": "57372f5c24597769917c0131",
+      "code": "T",
+      "normalizedCode": "T",
+      "fullName": "5.45x39mm T gs ammo pack (30 pcs)",
+      "calibreFromFullName": "5.45x39",
+      "nameMentionsAmmoPack": true
+    },
+    {
+      "itemId": "57372f7d245977699b53e301",
+      "code": "US",
+      "normalizedCode": "US",
+      "fullName": "5.45x39mm US gs ammo pack (120 pcs)",
+      "calibreFromFullName": "5.45x39",
+      "nameMentionsAmmoPack": true
+    },
+    {
+      "itemId": "57372fc52459776998772ca1",
+      "code": "US",
+      "normalizedCode": "US",
+      "fullName": "5.45x39mm US gs ammo pack (120 pcs)",
+      "calibreFromFullName": "5.45x39",
+      "nameMentionsAmmoPack": true
+    },
+    {
+      "itemId": "5737300424597769942d5a01",
+      "code": "US",
+      "normalizedCode": "US",
+      "fullName": "5.45x39mm US gs ammo pack (30 pcs)",
+      "calibreFromFullName": "5.45x39",
+      "nameMentionsAmmoPack": true
+    },
+    {
+      "itemId": "5737330a2459776af32363a1",
+      "code": "FMJ",
+      "normalizedCode": "FMJ",
+      "fullName": "5.45x39mm FMJ ammo pack (30 pcs)",
+      "calibreFromFullName": "5.45x39",
+      "nameMentionsAmmoPack": true
+    },
+    {
+      "itemId": "5737339e2459776af261abeb",
+      "code": "HP",
+      "normalizedCode": "HP",
+      "fullName": "5.45x39mm HP ammo pack (30 pcs)",
+      "calibreFromFullName": "5.45x39",
+      "nameMentionsAmmoPack": true
+    },
+    {
+      "itemId": "573733c72459776b0b7b51b0",
+      "code": "SP",
+      "normalizedCode": "SP",
+      "fullName": "5.45x39mm SP ammo pack (30 pcs)",
+      "calibreFromFullName": "5.45x39",
+      "nameMentionsAmmoPack": true
+    },
+    {
+      "itemId": "5739d41224597779c3645501",
+      "code": "Pst",
+      "normalizedCode": "PST",
+      "fullName": "9x19mm Pst gzh ammo pack (16 pcs)",
+      "calibreFromFullName": "9x19",
+      "nameMentionsAmmoPack": true
+    },
+    {
+      "itemId": "57a0dfb82459774d3078b56c",
+      "code": "SP-5",
+      "normalizedCode": "SP5",
+      "fullName": "9x39mm SP-5 gs",
+      "calibreFromFullName": "9x39",
+      "nameMentionsAmmoPack": false
+    },
+    {
+      "itemId": "57a0e5022459774d1673f889",
+      "code": "SP-6",
+      "normalizedCode": "SP6",
+      "fullName": "9x39mm SP-6 gs",
+      "calibreFromFullName": "9x39",
+      "nameMentionsAmmoPack": false
+    },
+    {
+      "itemId": "58820d1224597753c90aeb13",
+      "code": "Slug",
+      "normalizedCode": "SLUG",
+      "fullName": "12/70 lead slug",
+      "calibreFromFullName": "12 Gauge",
+      "nameMentionsAmmoPack": false
+    },
+    {
+      "itemId": "58864a4f2459770fcc257101",
+      "code": "PSO",
+      "normalizedCode": "PSO",
+      "fullName": "9x19mm PSO gzh",
+      "calibreFromFullName": "9x19",
+      "nameMentionsAmmoPack": false
+    },
+    {
+      "itemId": "5887431f2459777e1612938f",
+      "code": "LPS",
+      "normalizedCode": "LPS",
+      "fullName": "7.62x54mm R LPS gzh",
+      "calibreFromFullName": "7.62x54R",
+      "nameMentionsAmmoPack": false
+    },
+    {
+      "itemId": "58dd3ad986f77403051cba8f",
+      "code": "M80",
+      "normalizedCode": "M80",
+      "fullName": "7.62x51mm M80",
+      "calibreFromFullName": "7.62x51",
+      "nameMentionsAmmoPack": false
+    },
+    {
+      "itemId": "59e0d99486f7744a32234762",
+      "code": "BP",
+      "normalizedCode": "BP",
+      "fullName": "7.62x39mm BP gzh",
+      "calibreFromFullName": "7.62x39",
+      "nameMentionsAmmoPack": false
+    },
+    {
+      "itemId": "59e4cf5286f7741778269d8a",
+      "code": "T-45M1",
+      "normalizedCode": "T45M1",
+      "fullName": "7.62x39mm T-45M1 gzh",
+      "calibreFromFullName": "7.62x39",
+      "nameMentionsAmmoPack": false
+    },
+    {
+      "itemId": "59e4d24686f7741776641ac7",
+      "code": "US",
+      "normalizedCode": "US",
+      "fullName": "7.62x39mm US gzh",
+      "calibreFromFullName": "7.62x39",
+      "nameMentionsAmmoPack": false
+    },
+    {
+      "itemId": "59e4d3d286f774176a36250a",
+      "code": "HP",
+      "normalizedCode": "HP",
+      "fullName": "7.62x39mm HP",
+      "calibreFromFullName": "7.62x39",
+      "nameMentionsAmmoPack": false
+    },
+    {
+      "itemId": "59e6542b86f77411dc52a77a",
+      "code": "FMJ",
+      "normalizedCode": "FMJ",
+      "fullName": ".366 TKM FMJ",
+      "calibreFromFullName": ".366 TKM",
+      "nameMentionsAmmoPack": false
+    },
+    {
+      "itemId": "59e655cb86f77411dc52a77b",
+      "code": "EKO",
+      "normalizedCode": "EKO",
+      "fullName": ".366 TKM EKO",
+      "calibreFromFullName": ".366 TKM",
+      "nameMentionsAmmoPack": false
+    },
+    {
+      "itemId": "59e6658b86f77411d949b250",
+      "code": "Geksa",
+      "normalizedCode": "GEKSA",
+      "fullName": ".366 TKM Geksa",
+      "calibreFromFullName": ".366 TKM",
+      "nameMentionsAmmoPack": false
+    },
+    {
+      "itemId": "59e68f6f86f7746c9f75e846",
+      "code": "M856",
+      "normalizedCode": "M856",
+      "fullName": "5.56x45mm M856",
+      "calibreFromFullName": "5.56x45",
+      "nameMentionsAmmoPack": false
+    },
+    {
+      "itemId": "59e6906286f7746c9f75e847",
+      "code": "M856A1",
+      "normalizedCode": "M856A1",
+      "fullName": "5.56x45mm M856A1",
+      "calibreFromFullName": "5.56x45",
+      "nameMentionsAmmoPack": false
+    },
+    {
+      "itemId": "59e690b686f7746c9f75e848",
+      "code": "M995",
+      "normalizedCode": "M995",
+      "fullName": "5.56x45mm M995",
+      "calibreFromFullName": "5.56x45",
+      "nameMentionsAmmoPack": false
+    },
+    {
+      "itemId": "59e6918f86f7746c9f75e849",
+      "code": "RRLP",
+      "normalizedCode": "RRLP",
+      "fullName": "5.56x45mm MK 255 Mod 0 (RRLP)",
+      "calibreFromFullName": "5.56x45",
+      "nameMentionsAmmoPack": false
+    },
+    {
+      "itemId": "59e6920f86f77411d82aa167",
+      "code": "FMJ",
+      "normalizedCode": "FMJ",
+      "fullName": "5.56x45mm FMJ",
+      "calibreFromFullName": "5.56x45",
+      "nameMentionsAmmoPack": false
+    },
+    {
+      "itemId": "59e6927d86f77411da468256",
+      "code": "HP",
+      "normalizedCode": "HP",
+      "fullName": "5.56x45mm HP",
+      "calibreFromFullName": "5.56x45",
+      "nameMentionsAmmoPack": false
+    },
+    {
+      "itemId": "59e77a2386f7742ee578960a",
+      "code": "PS",
+      "normalizedCode": "PS",
+      "fullName": "7.62x54mm R PS gzh",
+      "calibreFromFullName": "7.62x54R",
+      "nameMentionsAmmoPack": false
+    },
+    {
+      "itemId": "5a269f97c4a282000b151807",
+      "code": "PS",
+      "normalizedCode": "PS",
+      "fullName": "9x21mm PS gzh",
+      "calibreFromFullName": "9x21",
+      "nameMentionsAmmoPack": false
+    },
+    {
+      "itemId": "5a26abfac4a28232980eabff",
+      "code": "P",
+      "normalizedCode": "P",
+      "fullName": "9x21mm P gzh",
+      "calibreFromFullName": "9x21",
+      "nameMentionsAmmoPack": false
+    },
+    {
+      "itemId": "5a26ac06c4a282000c5a90a8",
+      "code": "PE",
+      "normalizedCode": "PE",
+      "fullName": "9x21mm PE gzh",
+      "calibreFromFullName": "9x21",
+      "nameMentionsAmmoPack": false
+    },
+    {
+      "itemId": "5a26ac0ec4a28200741e1e18",
+      "code": "BT",
+      "normalizedCode": "BT",
+      "fullName": "9x21mm BT gzh",
+      "calibreFromFullName": "9x21",
+      "nameMentionsAmmoPack": false
+    },
+    {
+      "itemId": "5a38ebd9c4a282000d722a5b",
+      "code": "7.5mm",
+      "normalizedCode": "75MM",
+      "fullName": "20/70 7.5mm buckshot",
+      "calibreFromFullName": "20 Gauge",
+      "nameMentionsAmmoPack": false
+    },
+    {
+      "itemId": "5a3c16fe86f77452b62de32a",
+      "code": "Luger CCI",
+      "normalizedCode": "LUGERCCI",
+      "fullName": "9x19mm Luger CCI",
+      "calibreFromFullName": "9x19",
+      "nameMentionsAmmoPack": false
+    },
+    {
+      "itemId": "5a6086ea4f39f99cd479502f",
+      "code": "M61",
+      "normalizedCode": "M61",
+      "fullName": "7.62x51mm M61",
+      "calibreFromFullName": "7.62x51",
+      "nameMentionsAmmoPack": false
+    },
+    {
+      "itemId": "5a608bf24f39f98ffc77720e",
+      "code": "M62",
+      "normalizedCode": "M62",
+      "fullName": "7.62x51mm M62 Tracer",
+      "calibreFromFullName": "7.62x51",
+      "nameMentionsAmmoPack": false
+    },
+    {
+      "itemId": "5ba2678ad4351e44f824b344",
+      "code": "FMJ SX",
+      "normalizedCode": "FMJSX",
+      "fullName": "4.6x30mm FMJ SX",
+      "calibreFromFullName": "4.6x30",
+      "nameMentionsAmmoPack": false
+    },
+    {
+      "itemId": "5ba26812d4351e003201fef1",
+      "code": "Action SX",
+      "normalizedCode": "ACTIONSX",
+      "fullName": "4.6x30mm Action SX",
+      "calibreFromFullName": "4.6x30",
+      "nameMentionsAmmoPack": false
+    },
+    {
+      "itemId": "5ba26835d4351e0035628ff5",
+      "code": "AP SX",
+      "normalizedCode": "APSX",
+      "fullName": "4.6x30mm AP SX",
+      "calibreFromFullName": "4.6x30",
+      "nameMentionsAmmoPack": false
+    },
+    {
+      "itemId": "5ba26844d4351e00334c9475",
+      "code": "Subsonic SX",
+      "normalizedCode": "SUBSONICSX",
+      "fullName": "4.6x30mm Subsonic SX",
+      "calibreFromFullName": "4.6x30",
+      "nameMentionsAmmoPack": false
+    },
+    {
+      "itemId": "5c0d56a986f774449d5de529",
+      "code": "RIP",
+      "normalizedCode": "RIP",
+      "fullName": "9x19mm RIP",
+      "calibreFromFullName": "9x19",
+      "nameMentionsAmmoPack": false
+    },
+    {
+      "itemId": "5c0d591486f7744c505b416f",
+      "code": "RIP",
+      "normalizedCode": "RIP",
+      "fullName": "12/70 RIP",
+      "calibreFromFullName": "12 Gauge",
+      "nameMentionsAmmoPack": false
+    },
+    {
+      "itemId": "5c0d5ae286f7741e46554302",
+      "code": "Warmage",
+      "normalizedCode": "WARMAGE",
+      "fullName": "5.56x45mm Warmageddon",
+      "calibreFromFullName": "5.56x45",
+      "nameMentionsAmmoPack": false
+    },
+    {
+      "itemId": "5c0d5e4486f77478390952fe",
+      "code": "PPBS",
+      "normalizedCode": "PPBS",
+      "fullName": "5.45x39mm PPBS gs Igolnik",
+      "calibreFromFullName": "5.45x39",
+      "nameMentionsAmmoPack": false
+    },
+    {
+      "itemId": "5c0d668f86f7747ccb7f13b2",
+      "code": "SPP",
+      "normalizedCode": "SPP",
+      "fullName": "9x39mm SPP gs",
+      "calibreFromFullName": "9x39",
+      "nameMentionsAmmoPack": false
+    },
+    {
+      "itemId": "5c0d688c86f77413ae3407b2",
+      "code": "BP",
+      "normalizedCode": "BP",
+      "fullName": "9x39mm BP gs",
+      "calibreFromFullName": "9x39",
+      "nameMentionsAmmoPack": false
+    },
+    {
+      "itemId": "5c11279ad174af029d64592b",
+      "code": "Warmage",
+      "normalizedCode": "WARMAGE",
+      "fullName": "5.56x45mm Warmageddon ammo pack (20 pcs)",
+      "calibreFromFullName": "5.56x45",
+      "nameMentionsAmmoPack": true
+    },
+    {
+      "itemId": "5c1127bdd174af44217ab8b9",
+      "code": "RIP",
+      "normalizedCode": "RIP",
+      "fullName": "9x19mm RIP ammo pack (20 pcs)",
+      "calibreFromFullName": "9x19",
+      "nameMentionsAmmoPack": true
+    },
+    {
+      "itemId": "5c1127d0d174af29be75cf68",
+      "code": "RIP",
+      "normalizedCode": "RIP",
+      "fullName": "12/70 RIP ammo pack (5 pcs)",
+      "calibreFromFullName": "12 Gauge",
+      "nameMentionsAmmoPack": true
+    },
+    {
+      "itemId": "5c1260dc86f7746b106e8748",
+      "code": "BP",
+      "normalizedCode": "BP",
+      "fullName": "9x39mm BP gs ammo pack (8 pcs)",
+      "calibreFromFullName": "9x39",
+      "nameMentionsAmmoPack": true
+    },
+    {
+      "itemId": "5c12619186f7743f871c8a32",
+      "code": "SPP",
+      "normalizedCode": "SPP",
+      "fullName": "9x39mm SPP gs ammo pack (8 pcs)",
+      "calibreFromFullName": "9x39",
+      "nameMentionsAmmoPack": true
+    },
+    {
+      "itemId": "5c1262a286f7743f8a69aab2",
+      "code": "PPBS",
+      "normalizedCode": "PPBS",
+      "fullName": "5.45x39mm PPBS gs Igolnik ammo pack (30 pcs)",
+      "calibreFromFullName": "5.45x39",
+      "nameMentionsAmmoPack": true
+    },
+    {
+      "itemId": "5c3df7d588a4501f290594e5",
+      "code": "GT",
+      "normalizedCode": "GT",
+      "fullName": "9x19mm Green Tracer",
+      "calibreFromFullName": "9x19",
+      "nameMentionsAmmoPack": false
+    },
+    {
+      "itemId": "5c925fa22e221601da359b7b",
+      "code": "AP 6.3",
+      "normalizedCode": "AP63",
+      "fullName": "9x19mm AP 6.3",
+      "calibreFromFullName": "9x19",
+      "nameMentionsAmmoPack": false
+    },
+    {
+      "itemId": "5cadf6ddae9215051e1c23b2",
+      "code": "PS12",
+      "normalizedCode": "PS12",
+      "fullName": "12.7x55mm PS12",
+      "calibreFromFullName": "12.7x55",
+      "nameMentionsAmmoPack": false
+    },
+    {
+      "itemId": "5cadf6e5ae921500113bb973",
+      "code": "PS12A",
+      "normalizedCode": "PS12A",
+      "fullName": "12.7x55mm PS12A",
+      "calibreFromFullName": "12.7x55",
+      "nameMentionsAmmoPack": false
+    },
+    {
+      "itemId": "5cadf6eeae921500134b2799",
+      "code": "PS12B",
+      "normalizedCode": "PS12B",
+      "fullName": "12.7x55mm PS12B",
+      "calibreFromFullName": "12.7x55",
+      "nameMentionsAmmoPack": false
+    },
+    {
+      "itemId": "5cc80f38e4a949001152b560",
+      "code": "SS190",
+      "normalizedCode": "SS190",
+      "fullName": "5.7x28mm SS190",
+      "calibreFromFullName": "5.7x28",
+      "nameMentionsAmmoPack": false
+    },
+    {
+      "itemId": "5cc80f53e4a949000e1ea4f8",
+      "code": "L191",
+      "normalizedCode": "L191",
+      "fullName": "5.7x28mm L191",
+      "calibreFromFullName": "5.7x28",
+      "nameMentionsAmmoPack": false
+    },
+    {
+      "itemId": "5cc80f67e4a949035e43bbba",
+      "code": "SB193",
+      "normalizedCode": "SB193",
+      "fullName": "5.7x28mm SB193",
+      "calibreFromFullName": "5.7x28",
+      "nameMentionsAmmoPack": false
+    },
+    {
+      "itemId": "5cc80f79e4a949033c7343b2",
+      "code": "SS198LF",
+      "normalizedCode": "SS198LF",
+      "fullName": "5.7x28mm SS198LF",
+      "calibreFromFullName": "5.7x28",
+      "nameMentionsAmmoPack": false
+    },
+    {
+      "itemId": "5cc80f8fe4a949033b0224a2",
+      "code": "SS197SR",
+      "normalizedCode": "SS197SR",
+      "fullName": "5.7x28mm SS197SR",
+      "calibreFromFullName": "5.7x28",
+      "nameMentionsAmmoPack": false
+    },
+    {
+      "itemId": "5cc86832d7f00c000d3a6e6c",
+      "code": "R37.F",
+      "normalizedCode": "R37F",
+      "fullName": "5.7x28mm R37.F",
+      "calibreFromFullName": "5.7x28",
+      "nameMentionsAmmoPack": false
+    },
+    {
+      "itemId": "5cc86840d7f00c002412c56c",
+      "code": "R37.X",
+      "normalizedCode": "R37X",
+      "fullName": "5.7x28mm R37.X",
+      "calibreFromFullName": "5.7x28",
+      "nameMentionsAmmoPack": false
+    },
+    {
+      "itemId": "5cde8864d7f00c0010373be1",
+      "code": "B-32",
+      "normalizedCode": "B32",
+      "fullName": "12.7x108mm B-32",
+      "calibreFromFullName": "12.7x108",
+      "nameMentionsAmmoPack": false
+    },
+    {
+      "itemId": "5d2f2ab648f03550091993ca",
+      "code": "BZT-44M",
+      "normalizedCode": "BZT44M",
+      "fullName": "12.7x108mm BZT-44M",
+      "calibreFromFullName": "12.7x108",
+      "nameMentionsAmmoPack": false
+    },
+    {
+      "itemId": "5d6e6772a4b936088465b17c",
+      "code": "5.25mm",
+      "normalizedCode": "525MM",
+      "fullName": "12/70 5.25mm buckshot",
+      "calibreFromFullName": "12 Gauge",
+      "nameMentionsAmmoPack": false
+    },
+    {
+      "itemId": "5d6e67fba4b9361bc73bc779",
+      "code": "Express",
+      "normalizedCode": "EXPRESS",
+      "fullName": "12/70 6.5mm Express buckshot",
+      "calibreFromFullName": "12 Gauge",
+      "nameMentionsAmmoPack": false
+    },
+    {
+      "itemId": "5d6e6806a4b936088465b17e",
+      "code": "Magnum",
+      "normalizedCode": "MAGNUM",
+      "fullName": "12/70 8.5mm Magnum buckshot",
+      "calibreFromFullName": "12 Gauge",
+      "nameMentionsAmmoPack": false
+    },
+    {
+      "itemId": "5d6e6869a4b9361c140bcfde",
+      "code": "Grizzly 40",
+      "normalizedCode": "GRIZZLY40",
+      "fullName": "12/70 Grizzly 40 slug",
+      "calibreFromFullName": "12 Gauge",
+      "nameMentionsAmmoPack": false
+    },
+    {
+      "itemId": "5d6e6891a4b9361bd473feea",
+      "code": "Poleva-3",
+      "normalizedCode": "POLEVA3",
+      "fullName": "12/70 Poleva-3 slug",
+      "calibreFromFullName": "12 Gauge",
+      "nameMentionsAmmoPack": false
+    },
+    {
+      "itemId": "5d6e689ca4b9361bc8618956",
+      "code": "Poleva-6u",
+      "normalizedCode": "POLEVA6U",
+      "fullName": "12/70 Poleva-6u slug",
+      "calibreFromFullName": "12 Gauge",
+      "nameMentionsAmmoPack": false
+    },
+    {
+      "itemId": "5d6e68a8a4b9360b6c0d54e2",
+      "code": "AP-20",
+      "normalizedCode": "AP20",
+      "fullName": "12/70 AP-20 armor-piercing slug",
+      "calibreFromFullName": "12 Gauge",
+      "nameMentionsAmmoPack": false
+    },
+    {
+      "itemId": "5d6e68b3a4b9361bca7e50b5",
+      "code": "CSP",
+      "normalizedCode": "CSP",
+      "fullName": "12/70 Copper Sabot Premier HP slug",
+      "calibreFromFullName": "12 Gauge",
+      "nameMentionsAmmoPack": false
+    },
+    {
+      "itemId": "5d6e68c4a4b9361b93413f79",
+      "code": ".50 BMG",
+      "normalizedCode": "50BMG",
+      "fullName": "12/70 makeshift .50 BMG slug",
+      "calibreFromFullName": "12 Gauge",
+      "nameMentionsAmmoPack": false
+    },
+    {
+      "itemId": "5d6e68d1a4b93622fe60e845",
+      "code": "SFormance",
+      "normalizedCode": "SFORMANCE",
+      "fullName": "12/70 SuperFormance HP slug",
+      "calibreFromFullName": "12 Gauge",
+      "nameMentionsAmmoPack": false
+    },
+    {
+      "itemId": "5d6e68dea4b9361bcc29e659",
+      "code": "DualSabot",
+      "normalizedCode": "DUALSABOT",
+      "fullName": "12/70 Dual Sabot slug",
+      "calibreFromFullName": "12 Gauge",
+      "nameMentionsAmmoPack": false
+    },
+    {
+      "itemId": "5d6e68e6a4b9361c140bcfe0",
+      "code": "FTX",
+      "normalizedCode": "FTX",
+      "fullName": "12/70 FTX Custom Lite slug",
+      "calibreFromFullName": "12 Gauge",
+      "nameMentionsAmmoPack": false
+    },
+    {
+      "itemId": "5d6e6911a4b9361bd5780d52",
+      "code": "Flechette",
+      "normalizedCode": "FLECHETTE",
+      "fullName": "12/70 flechette",
+      "calibreFromFullName": "12 Gauge",
+      "nameMentionsAmmoPack": false
+    },
+    {
+      "itemId": "5d6e695fa4b936359b35d852",
+      "code": "5.6mm",
+      "normalizedCode": "56MM",
+      "fullName": "20/70 5.6mm buckshot",
+      "calibreFromFullName": "20 Gauge",
+      "nameMentionsAmmoPack": false
+    },
+    {
+      "itemId": "5d6e69b9a4b9361bc8618958",
+      "code": "6.2mm",
+      "normalizedCode": "62MM",
+      "fullName": "20/70 6.2mm buckshot",
+      "calibreFromFullName": "20 Gauge",
+      "nameMentionsAmmoPack": false
+    },
+    {
+      "itemId": "5d6e69c7a4b9360b6c0d54e4",
+      "code": "7.3mm",
+      "normalizedCode": "73MM",
+      "fullName": "20/70 7.3mm buckshot",
+      "calibreFromFullName": "20 Gauge",
+      "nameMentionsAmmoPack": false
+    },
+    {
+      "itemId": "5d6e6a05a4b93618084f58d0",
+      "code": "Star",
+      "normalizedCode": "STAR",
+      "fullName": "20/70 Star slug",
+      "calibreFromFullName": "20 Gauge",
+      "nameMentionsAmmoPack": false
+    },
+    {
+      "itemId": "5d6e6a42a4b9364f07165f52",
+      "code": "Poleva-6u",
+      "normalizedCode": "POLEVA6U",
+      "fullName": "20/70 Poleva-6u slug",
+      "calibreFromFullName": "20 Gauge",
+      "nameMentionsAmmoPack": false
+    },
+    {
+      "itemId": "5d6e6a53a4b9361bd473feec",
+      "code": "Poleva-3",
+      "normalizedCode": "POLEVA3",
+      "fullName": "20/70 Poleva-3 slug",
+      "calibreFromFullName": "20 Gauge",
+      "nameMentionsAmmoPack": false
+    },
+    {
+      "itemId": "5d6e6a5fa4b93614ec501745",
+      "code": "Devastator",
+      "normalizedCode": "DEVASTATOR",
+      "fullName": "20/70 Devastator slug",
+      "calibreFromFullName": "20 Gauge",
+      "nameMentionsAmmoPack": false
+    },
+    {
+      "itemId": "5e023cf8186a883be655e54f",
+      "code": "T-46M",
+      "normalizedCode": "T46M",
+      "fullName": "7.62x54mm R T-46M gzh",
+      "calibreFromFullName": "7.62x54R",
+      "nameMentionsAmmoPack": false
+    },
+    {
+      "itemId": "5e023d34e8a400319a28ed44",
+      "code": "BT",
+      "normalizedCode": "BT",
+      "fullName": "7.62x54mm R BT gzh",
+      "calibreFromFullName": "7.62x54R",
+      "nameMentionsAmmoPack": false
+    },
+    {
+      "itemId": "5e023d48186a883be655e551",
+      "code": "BS",
+      "normalizedCode": "BS",
+      "fullName": "7.62x54mm R BS gs",
+      "calibreFromFullName": "7.62x54R",
+      "nameMentionsAmmoPack": false
+    },
+    {
+      "itemId": "5e023e53d4353e3302577c4c",
+      "code": "BCP FMJ",
+      "normalizedCode": "BCPFMJ",
+      "fullName": "7.62x51mm BCP FMJ",
+      "calibreFromFullName": "7.62x51",
+      "nameMentionsAmmoPack": false
+    },
+    {
+      "itemId": "5e023e6e34d52a55c3304f71",
+      "code": "TCW SP",
+      "normalizedCode": "TCWSP",
+      "fullName": "7.62x51mm TCW SP",
+      "calibreFromFullName": "7.62x51",
+      "nameMentionsAmmoPack": false
+    },
+    {
+      "itemId": "5e023e88277cce2b522ff2b1",
+      "code": "Ultra Nosler",
+      "normalizedCode": "ULTRANOSLER",
+      "fullName": "7.62x51mm Ultra Nosler",
+      "calibreFromFullName": "7.62x51",
+      "nameMentionsAmmoPack": false
+    },
+    {
+      "itemId": "5e81f423763d9f754677bf2e",
+      "code": "FMJ",
+      "normalizedCode": "FMJ",
+      "fullName": ".45 ACP Match FMJ",
+      "calibreFromFullName": ".45 ACP",
+      "nameMentionsAmmoPack": false
+    },
+    {
+      "itemId": "5e85a9a6eacf8c039e4e2ac1",
+      "code": "Shrap-10",
+      "normalizedCode": "SHRAP10",
+      "fullName": "23x75mm Shrapnel-10 buckshot",
+      "calibreFromFullName": "23x75",
+      "nameMentionsAmmoPack": false
+    },
+    {
+      "itemId": "5e85a9f4add9fe03027d9bf1",
+      "code": "Zvezda",
+      "normalizedCode": "ZVEZDA",
+      "fullName": "23x75mm Zvezda flashbang round",
+      "calibreFromFullName": "23x75",
+      "nameMentionsAmmoPack": false
+    },
+    {
+      "itemId": "5e85aa1a988a8701445df1f5",
+      "code": "Barrikada",
+      "normalizedCode": "BARRIKADA",
+      "fullName": "23x75mm Barrikada slug",
+      "calibreFromFullName": "23x75",
+      "nameMentionsAmmoPack": false
+    },
+    {
+      "itemId": "5ea2a8e200685063ec28c05a",
+      "code": "RIP",
+      "normalizedCode": "RIP",
+      "fullName": ".45 ACP RIP",
+      "calibreFromFullName": ".45 ACP",
+      "nameMentionsAmmoPack": false
+    },
+    {
+      "itemId": "5efb0c1bd79ff02a1f5e68d9",
+      "code": "M993",
+      "normalizedCode": "M993",
+      "fullName": "7.62x51mm M993",
+      "calibreFromFullName": "7.62x51",
+      "nameMentionsAmmoPack": false
+    },
+    {
+      "itemId": "5efb0cabfb3e451d70735af5",
+      "code": "AP",
+      "normalizedCode": "AP",
+      "fullName": ".45 ACP AP",
+      "calibreFromFullName": ".45 ACP",
+      "nameMentionsAmmoPack": false
+    },
+    {
+      "itemId": "5efb0d4f4bc50b58e81710f3",
+      "code": "Lasermatch",
+      "normalizedCode": "LASERMATCH",
+      "fullName": ".45 ACP Lasermatch FMJ",
+      "calibreFromFullName": ".45 ACP",
+      "nameMentionsAmmoPack": false
+    },
+    {
+      "itemId": "5efb0da7a29a85116f6ea05f",
+      "code": "PBP",
+      "normalizedCode": "PBP",
+      "fullName": "9x19mm PBP gzh",
+      "calibreFromFullName": "9x19",
+      "nameMentionsAmmoPack": false
+    },
+    {
+      "itemId": "5efb0e16aeb21837e749c7ff",
+      "code": "QuakeMaker",
+      "normalizedCode": "QUAKEMAKER",
+      "fullName": "9x19mm QuakeMaker",
+      "calibreFromFullName": "9x19",
+      "nameMentionsAmmoPack": false
+    },
+    {
+      "itemId": "5efb0fc6aeb21837e749c801",
+      "code": "HydraShok",
+      "normalizedCode": "HYDRASHOK",
+      "fullName": ".45 ACP Hydra-Shok",
+      "calibreFromFullName": ".45 ACP",
+      "nameMentionsAmmoPack": false
+    },
+    {
+      "itemId": "5f0596629e22f464da6bbdd9",
+      "code": "AP-M",
+      "normalizedCode": "APM",
+      "fullName": ".366 TKM AP-M",
+      "calibreFromFullName": ".366 TKM",
+      "nameMentionsAmmoPack": false
+    },
+    {
+      "itemId": "5f647f31b6238e5dd066e196",
+      "code": "Shrap-25",
+      "normalizedCode": "SHRAP25",
+      "fullName": "23x75mm Shrapnel-25 buckshot",
+      "calibreFromFullName": "23x75",
+      "nameMentionsAmmoPack": false
+    },
+    {
+      "itemId": "5f647fd3f6e4ab66c82faed6",
+      "code": "Volna-R",
+      "normalizedCode": "VOLNAR",
+      "fullName": "23x75mm Volna-R rubber slug",
+      "calibreFromFullName": "23x75",
+      "nameMentionsAmmoPack": false
+    },
+    {
+      "itemId": "5fbe3ffdf8b6a877a729ea82",
+      "code": "BCP FMJ",
+      "normalizedCode": "BCPFMJ",
+      "fullName": ".300 Blackout BCP FMJ",
+      "calibreFromFullName": ".300 Blackout",
+      "nameMentionsAmmoPack": false
+    },
+    {
+      "itemId": "5fc275cf85fd526b824a571a",
+      "code": "FMJ",
+      "normalizedCode": "FMJ",
+      "fullName": ".338 Lapua Magnum FMJ",
+      "calibreFromFullName": ".338 Lapua",
+      "nameMentionsAmmoPack": false
+    },
+    {
+      "itemId": "5fc382a9d724d907e2077dab",
+      "code": "AP",
+      "normalizedCode": "AP",
+      "fullName": ".338 Lapua Magnum AP",
+      "calibreFromFullName": ".338 Lapua",
+      "nameMentionsAmmoPack": false
+    },
+    {
+      "itemId": "5fc382b6d6fa9c00c571bbc3",
+      "code": "TAC-X",
+      "normalizedCode": "TACX",
+      "fullName": ".338 Lapua Magnum TAC-X",
+      "calibreFromFullName": ".338 Lapua",
+      "nameMentionsAmmoPack": false
+    },
+    {
+      "itemId": "5fc382c1016cce60e8341b20",
+      "code": "UCW",
+      "normalizedCode": "UCW",
+      "fullName": ".338 Lapua Magnum UCW",
+      "calibreFromFullName": ".338 Lapua",
+      "nameMentionsAmmoPack": false
+    },
+    {
+      "itemId": "5fd20ff893a8961fc660a954",
+      "code": "AP",
+      "normalizedCode": "AP",
+      "fullName": ".300 Blackout AP",
+      "calibreFromFullName": ".300 Blackout",
+      "nameMentionsAmmoPack": false
+    },
+    {
+      "itemId": "60194943740c5d77f6705eea",
+      "code": "SOST",
+      "normalizedCode": "SOST",
+      "fullName": "5.56x45mm MK 318 Mod 0 (SOST)",
+      "calibreFromFullName": "5.56x45",
+      "nameMentionsAmmoPack": false
+    },
+    {
+      "itemId": "601949593ae8f707c4608daa",
+      "code": "SSA AP",
+      "normalizedCode": "SSAAP",
+      "fullName": "5.56x45mm SSA AP",
+      "calibreFromFullName": "5.56x45",
+      "nameMentionsAmmoPack": false
+    },
+    {
+      "itemId": "601aa3d2b2bcb34913271e6d",
+      "code": "MAI AP",
+      "normalizedCode": "MAIAP",
+      "fullName": "7.62x39mm MAI AP",
+      "calibreFromFullName": "7.62x39",
+      "nameMentionsAmmoPack": false
+    },
+    {
+      "itemId": "61962b617c6c7b169525f168",
+      "code": "7N40",
+      "normalizedCode": "7N40",
+      "fullName": "5.45x39mm 7N40",
+      "calibreFromFullName": "5.45x39",
+      "nameMentionsAmmoPack": false
+    },
+    {
+      "itemId": "61962d879bb3d20b0946d385",
+      "code": "PAB-9",
+      "normalizedCode": "PAB9",
+      "fullName": "9x39mm PAB-9 gs",
+      "calibreFromFullName": "9x39",
+      "nameMentionsAmmoPack": false
+    },
+    {
+      "itemId": "6196364158ef8c428c287d9f",
+      "code": "V-Max",
+      "normalizedCode": "VMAX",
+      "fullName": ".300 Blackout V-Max",
+      "calibreFromFullName": ".300 Blackout",
+      "nameMentionsAmmoPack": false
+    },
+    {
+      "itemId": "6196365d58ef8c428c287da1",
+      "code": "Whisper",
+      "normalizedCode": "WHISPER",
+      "fullName": ".300 Whisper",
+      "calibreFromFullName": ".300 Blackout",
+      "nameMentionsAmmoPack": false
+    },
+    {
+      "itemId": "619636be6db0f2477964e710",
+      "code": "M62",
+      "normalizedCode": "M62",
+      "fullName": ".300 Blackout M62 Tracer",
+      "calibreFromFullName": ".300 Blackout",
+      "nameMentionsAmmoPack": false
+    },
+    {
+      "itemId": "62330b3ed4dc74626d570b95",
+      "code": "FMJ",
+      "normalizedCode": "FMJ",
+      "fullName": ".357 Magnum FMJ",
+      "calibreFromFullName": ".357 Magnum",
+      "nameMentionsAmmoPack": false
+    },
+    {
+      "itemId": "62330bfadc5883093563729b",
+      "code": "HP",
+      "normalizedCode": "HP",
+      "fullName": ".357 Magnum HP",
+      "calibreFromFullName": ".357 Magnum",
+      "nameMentionsAmmoPack": false
+    },
+    {
+      "itemId": "62330c18744e5e31df12f516",
+      "code": "JHP",
+      "normalizedCode": "JHP",
+      "fullName": ".357 Magnum JHP",
+      "calibreFromFullName": ".357 Magnum",
+      "nameMentionsAmmoPack": false
+    },
+    {
+      "itemId": "62330c40bdd19b369e1e53d1",
+      "code": "SP",
+      "normalizedCode": "SP",
+      "fullName": ".357 Magnum SP",
+      "calibreFromFullName": ".357 Magnum",
+      "nameMentionsAmmoPack": false
+    },
+    {
+      "itemId": "648983d6b5a2df1c815a04ec",
+      "code": "PS12B",
+      "normalizedCode": "PS12B",
+      "fullName": "12.7x55mm PS12B (10 pcs)",
+      "calibreFromFullName": "12.7x55",
+      "nameMentionsAmmoPack": false
+    },
+    {
+      "itemId": "6489848173c462723909a14b",
+      "code": "AP",
+      "normalizedCode": "AP",
+      "fullName": ".338 Lapua Magnum AP ammo pack (20 pcs)",
+      "calibreFromFullName": ".338 Lapua",
+      "nameMentionsAmmoPack": true
+    },
+    {
+      "itemId": "648984b8d5b4df6140000a1a",
+      "code": "BS",
+      "normalizedCode": "BS",
+      "fullName": "7.62x54mm R BS ammo pack (20 pcs)",
+      "calibreFromFullName": "7.62x54R",
+      "nameMentionsAmmoPack": true
+    },
+    {
+      "itemId": "648984e3f09d032aa9399d53",
+      "code": "M993",
+      "normalizedCode": "M993",
+      "fullName": "7.62x51mm M993 ammo pack (20 pcs)",
+      "calibreFromFullName": "7.62x51",
+      "nameMentionsAmmoPack": true
+    },
+    {
+      "itemId": "6489851fc827d4637f01791b",
+      "code": "MAI AP",
+      "normalizedCode": "MAIAP",
+      "fullName": "7.62x39mm MAI AP ammo pack (20 pcs)",
+      "calibreFromFullName": "7.62x39",
+      "nameMentionsAmmoPack": true
+    },
+    {
+      "itemId": "6489854673c462723909a14e",
+      "code": "BP",
+      "normalizedCode": "BP",
+      "fullName": "9x39mm BP ammo pack (20 pcs)",
+      "calibreFromFullName": "9x39",
+      "nameMentionsAmmoPack": true
+    },
+    {
+      "itemId": "64898583d5b4df6140000a1d",
+      "code": "SSA AP",
+      "normalizedCode": "SSAAP",
+      "fullName": "5.56x45mm SSA AP ammo pack (50 pcs)",
+      "calibreFromFullName": "5.56x45",
+      "nameMentionsAmmoPack": true
+    },
+    {
+      "itemId": "648985c074a806211e4fb682",
+      "code": "AP",
+      "normalizedCode": "AP",
+      "fullName": ".300 Blackout AP ammo pack (50 pcs)",
+      "calibreFromFullName": ".300 Blackout",
+      "nameMentionsAmmoPack": true
+    },
+    {
+      "itemId": "64898602f09d032aa9399d56",
+      "code": "7N40",
+      "normalizedCode": "7N40",
+      "fullName": "5.45x39mm 7N40 ammo pack (30 pcs)",
+      "calibreFromFullName": "5.45x39",
+      "nameMentionsAmmoPack": true
+    },
+    {
+      "itemId": "648986bbc827d4637f01791e",
+      "code": "SS190",
+      "normalizedCode": "SS190",
+      "fullName": "5.7x28mm SS190 ammo pack (50 pcs)",
+      "calibreFromFullName": "5.7x28",
+      "nameMentionsAmmoPack": true
+    },
+    {
+      "itemId": "6489870774a806211e4fb685",
+      "code": "AP SX",
+      "normalizedCode": "APSX",
+      "fullName": "4.6x30mm AP SX ammo pack (40 pcs)",
+      "calibreFromFullName": "4.6x30",
+      "nameMentionsAmmoPack": true
+    },
+    {
+      "itemId": "6489875745f9ca4ba51c4808",
+      "code": "BT",
+      "normalizedCode": "BT",
+      "fullName": "9x21mm BT ammo pack (30 pcs)",
+      "calibreFromFullName": "9x21",
+      "nameMentionsAmmoPack": true
+    },
+    {
+      "itemId": "6489879db5a2df1c815a04ef",
+      "code": "AP",
+      "normalizedCode": "AP",
+      "fullName": ".45 ACP AP ammo pack (50 pcs)",
+      "calibreFromFullName": ".45 ACP",
+      "nameMentionsAmmoPack": true
+    },
+    {
+      "itemId": "648987d673c462723909a151",
+      "code": "PBP",
+      "normalizedCode": "PBP",
+      "fullName": "9x19mm PBP ammo pack (50 pcs)",
+      "calibreFromFullName": "9x19",
+      "nameMentionsAmmoPack": true
+    },
+    {
+      "itemId": "64898838d5b4df6140000a20",
+      "code": "AP-20",
+      "normalizedCode": "AP20",
+      "fullName": "12/70 AP-20 ammo pack (25 pcs)",
+      "calibreFromFullName": "12 Gauge",
+      "nameMentionsAmmoPack": true
+    },
+    {
+      "itemId": "64ace9d9b5bf5e95f50a4c1d",
+      "code": "FMJ",
+      "normalizedCode": "FMJ",
+      "fullName": "7.62x39mm FMJ ammo pack (20 pcs)",
+      "calibreFromFullName": "7.62x39",
+      "nameMentionsAmmoPack": true
+    },
+    {
+      "itemId": "64ace9f9c4eda9354b0226aa",
+      "code": "PP",
+      "normalizedCode": "PP",
+      "fullName": "7.62x39mm PP gzh ammo pack (20 pcs)",
+      "calibreFromFullName": "7.62x39",
+      "nameMentionsAmmoPack": true
+    },
+    {
+      "itemId": "64ace9ff03378853630da538",
+      "code": "SP",
+      "normalizedCode": "SP",
+      "fullName": "7.62x39mm SP ammo pack (20 pcs)",
+      "calibreFromFullName": "7.62x39",
+      "nameMentionsAmmoPack": true
+    },
+    {
+      "itemId": "64acea09c4eda9354b0226ad",
+      "code": "T-45M1",
+      "normalizedCode": "T45M1",
+      "fullName": "7.62x39mm T-45M1 gzh ammo pack (20 pcs)",
+      "calibreFromFullName": "7.62x39",
+      "nameMentionsAmmoPack": true
+    },
+    {
+      "itemId": "64acea0d03378853630da53b",
+      "code": "US",
+      "normalizedCode": "US",
+      "fullName": "7.62x39mm US gzh ammo pack (20 pcs)",
+      "calibreFromFullName": "7.62x39",
+      "nameMentionsAmmoPack": true
+    },
+    {
+      "itemId": "64acea16c4eda9354b0226b0",
+      "code": "BP",
+      "normalizedCode": "BP",
+      "fullName": "7.62x39mm BP gzh ammo pack (20 pcs)",
+      "calibreFromFullName": "7.62x39",
+      "nameMentionsAmmoPack": true
+    },
+    {
+      "itemId": "64acea2c03378853630da53e",
+      "code": "HP",
+      "normalizedCode": "HP",
+      "fullName": "7.62x39mm HP ammo pack (20 pcs)",
+      "calibreFromFullName": "7.62x39",
+      "nameMentionsAmmoPack": true
+    },
+    {
+      "itemId": "64aceab0426a303417060654",
+      "code": "SP BT",
+      "normalizedCode": "SPBT",
+      "fullName": "7.62x54mm R SP BT gzh ammo pack (20 pcs)",
+      "calibreFromFullName": "7.62x54R",
+      "nameMentionsAmmoPack": true
+    },
+    {
+      "itemId": "64aceac0c4eda9354b0226b3",
+      "code": "FMJ",
+      "normalizedCode": "FMJ",
+      "fullName": "7.62x54mm R FMJ ammo pack (20 pcs)",
+      "calibreFromFullName": "7.62x54R",
+      "nameMentionsAmmoPack": true
+    },
+    {
+      "itemId": "64aceaecc4eda9354b0226b6",
+      "code": "JSP SX",
+      "normalizedCode": "JSPSX",
+      "fullName": "4.6x30mm JSP SX ammo pack (40 pcs)",
+      "calibreFromFullName": "4.6x30",
+      "nameMentionsAmmoPack": true
+    },
+    {
+      "itemId": "64aceafcb5bf5e95f50a4c20",
+      "code": "M882",
+      "normalizedCode": "M882",
+      "fullName": "9x19mm FMJ M882 ammo pack (30 pcs)",
+      "calibreFromFullName": "9x19",
+      "nameMentionsAmmoPack": true
+    },
+    {
+      "itemId": "64acee6903378853630da544",
+      "code": "HP BT",
+      "normalizedCode": "HPBT",
+      "fullName": "7.62x54mm R HP BT ammo pack (20 pcs)",
+      "calibreFromFullName": "7.62x54R",
+      "nameMentionsAmmoPack": true
+    },
+    {
+      "itemId": "64b6979341772715af0f9c39",
+      "code": "JSP SX",
+      "normalizedCode": "JSPSX",
+      "fullName": "4.6x30mm JSP SX",
+      "calibreFromFullName": "4.6x30",
+      "nameMentionsAmmoPack": false
+    },
+    {
+      "itemId": "64b7af434b75259c590fa893",
+      "code": "PP",
+      "normalizedCode": "PP",
+      "fullName": "7.62x39mm PP gzh",
+      "calibreFromFullName": "7.62x39",
+      "nameMentionsAmmoPack": false
+    },
+    {
+      "itemId": "64b7af5a8532cf95ee0a0dbd",
+      "code": "FMJ",
+      "normalizedCode": "FMJ",
+      "fullName": "7.62x39mm FMJ",
+      "calibreFromFullName": "7.62x39",
+      "nameMentionsAmmoPack": false
+    },
+    {
+      "itemId": "64b7af734b75259c590fa895",
+      "code": "SP",
+      "normalizedCode": "SP",
+      "fullName": "7.62x39mm SP",
+      "calibreFromFullName": "7.62x39",
+      "nameMentionsAmmoPack": false
+    },
+    {
+      "itemId": "64b7bbb74b75259c590fa897",
+      "code": "M882",
+      "normalizedCode": "M882",
+      "fullName": "9x19mm FMJ M882",
+      "calibreFromFullName": "9x19",
+      "nameMentionsAmmoPack": false
+    },
+    {
+      "itemId": "64b8725c4b75259c590fa899",
+      "code": "CBJ",
+      "normalizedCode": "CBJ",
+      "fullName": ".300 Blackout CBJ",
+      "calibreFromFullName": ".300 Blackout",
+      "nameMentionsAmmoPack": false
+    },
+    {
+      "itemId": "64b8ee384b75259c590fa89b",
+      "code": "Piranha",
+      "normalizedCode": "PIRANHA",
+      "fullName": "12/70 Piranha",
+      "calibreFromFullName": "12 Gauge",
+      "nameMentionsAmmoPack": false
+    },
+    {
+      "itemId": "64b8f7968532cf95ee0a0dbf",
+      "code": "FMJ",
+      "normalizedCode": "FMJ",
+      "fullName": "7.62x54mm R FMJ",
+      "calibreFromFullName": "7.62x54R",
+      "nameMentionsAmmoPack": false
+    },
+    {
+      "itemId": "64b8f7b5389d7ffd620ccba2",
+      "code": "SP BT",
+      "normalizedCode": "SPBT",
+      "fullName": "7.62x54mm R SP BT",
+      "calibreFromFullName": "7.62x54R",
+      "nameMentionsAmmoPack": false
+    },
+    {
+      "itemId": "64b8f7c241772715af0f9c3d",
+      "code": "HP BT",
+      "normalizedCode": "HPBT",
+      "fullName": "7.62x54mm R HP BT",
+      "calibreFromFullName": "7.62x54R",
+      "nameMentionsAmmoPack": false
+    },
+    {
+      "itemId": "6529243824cbe3c74a05e5c1",
+      "code": "Hybrid",
+      "normalizedCode": "HYBRID",
+      "fullName": "6.8x51mm SIG Hybrid",
+      "calibreFromFullName": "6.8x51",
+      "nameMentionsAmmoPack": false
+    },
+    {
+      "itemId": "6529302b8c26af6326029fb7",
+      "code": "FMJ",
+      "normalizedCode": "FMJ",
+      "fullName": "6.8x51mm SIG FMJ",
+      "calibreFromFullName": "6.8x51",
+      "nameMentionsAmmoPack": false
+    },
+    {
+      "itemId": "657023a9126cc4a57d0e17a6",
+      "code": "CBJ",
+      "normalizedCode": "CBJ",
+      "fullName": ".300 Blackout CBJ ammo pack (50 pcs)",
+      "calibreFromFullName": ".300 Blackout",
+      "nameMentionsAmmoPack": true
+    },
+    {
+      "itemId": "657023b1cfc010a0f50069e5",
+      "code": "M62",
+      "normalizedCode": "M62",
+      "fullName": ".300 Blackout M62 Tracer ammo pack (50 pcs)",
+      "calibreFromFullName": ".300 Blackout",
+      "nameMentionsAmmoPack": true
+    },
+    {
+      "itemId": "657023b71419851aef03e6e8",
+      "code": "V-Max",
+      "normalizedCode": "VMAX",
+      "fullName": ".300 Blackout V-Max ammo pack (50 pcs)",
+      "calibreFromFullName": ".300 Blackout",
+      "nameMentionsAmmoPack": true
+    },
+    {
+      "itemId": "657023bebfc87b3a34093207",
+      "code": "FMJ",
+      "normalizedCode": "FMJ",
+      "fullName": ".300 Blackout BCP FMJ ammo pack (50 pcs)",
+      "calibreFromFullName": ".300 Blackout",
+      "nameMentionsAmmoPack": true
+    },
+    {
+      "itemId": "657023c61419851aef03e6eb",
+      "code": "Whisper",
+      "normalizedCode": "WHISPER",
+      "fullName": ".300 Whisper ammo pack (50 pcs)",
+      "calibreFromFullName": ".300 Blackout",
+      "nameMentionsAmmoPack": true
+    },
+    {
+      "itemId": "657023ccbfc87b3a3409320a",
+      "code": "FMJ",
+      "normalizedCode": "FMJ",
+      "fullName": ".338 Lapua Magnum FMJ ammo pack (20 pcs)",
+      "calibreFromFullName": ".338 Lapua",
+      "nameMentionsAmmoPack": true
+    },
+    {
+      "itemId": "657023d6cfc010a0f50069e9",
+      "code": "TAC-X",
+      "normalizedCode": "TACX",
+      "fullName": ".338 Lapua Magnum TAC-X ammo pack (20 pcs)",
+      "calibreFromFullName": ".338 Lapua",
+      "nameMentionsAmmoPack": true
+    },
+    {
+      "itemId": "657023dabfc87b3a3409320d",
+      "code": "UCW",
+      "normalizedCode": "UCW",
+      "fullName": ".338 Lapua Magnum UCW ammo pack (20 pcs)",
+      "calibreFromFullName": ".338 Lapua",
+      "nameMentionsAmmoPack": true
+    },
+    {
+      "itemId": "657023decfc010a0f50069ec",
+      "code": "FMJ",
+      "normalizedCode": "FMJ",
+      "fullName": ".357 Magnum FMJ ammo pack (25 pcs)",
+      "calibreFromFullName": ".357 Magnum",
+      "nameMentionsAmmoPack": true
+    },
+    {
+      "itemId": "657023e31419851aef03e6ee",
+      "code": "HP",
+      "normalizedCode": "HP",
+      "fullName": ".357 Magnum HP ammo pack (25 pcs)",
+      "calibreFromFullName": ".357 Magnum",
+      "nameMentionsAmmoPack": true
+    },
+    {
+      "itemId": "657023e7c5d7d4cb4d078552",
+      "code": "JHP",
+      "normalizedCode": "JHP",
+      "fullName": ".357 Magnum JHP ammo pack (25 pcs)",
+      "calibreFromFullName": ".357 Magnum",
+      "nameMentionsAmmoPack": true
+    },
+    {
+      "itemId": "657023eccfc010a0f50069ef",
+      "code": "SP",
+      "normalizedCode": "SP",
+      "fullName": ".357 Magnum SP ammo pack (25 pcs)",
+      "calibreFromFullName": ".357 Magnum",
+      "nameMentionsAmmoPack": true
+    },
+    {
+      "itemId": "657023f1bfc87b3a34093210",
+      "code": "FMJ",
+      "normalizedCode": "FMJ",
+      "fullName": ".366 TKM FMJ ammo pack (20 pcs)",
+      "calibreFromFullName": ".366 TKM",
+      "nameMentionsAmmoPack": true
+    },
+    {
+      "itemId": "657023f81419851aef03e6f1",
+      "code": "AP-M",
+      "normalizedCode": "APM",
+      "fullName": ".366 TKM AP-M ammo pack (20 pcs)",
+      "calibreFromFullName": ".366 TKM",
+      "nameMentionsAmmoPack": true
+    },
+    {
+      "itemId": "657023fcbfc87b3a34093213",
+      "code": "Geksa",
+      "normalizedCode": "GEKSA",
+      "fullName": ".366 TKM Geksa ammo pack (20 pcs)",
+      "calibreFromFullName": ".366 TKM",
+      "nameMentionsAmmoPack": true
+    },
+    {
+      "itemId": "657024011419851aef03e6f4",
+      "code": "EKO",
+      "normalizedCode": "EKO",
+      "fullName": ".366 TKM EKO ammo pack (20 pcs)",
+      "calibreFromFullName": ".366 TKM",
+      "nameMentionsAmmoPack": true
+    },
+    {
+      "itemId": "65702406bfc87b3a34093216",
+      "code": "HydraShok",
+      "normalizedCode": "HYDRASHOK",
+      "fullName": ".45 ACP Hydra-Shok ammo pack (50 pcs)",
+      "calibreFromFullName": ".45 ACP",
+      "nameMentionsAmmoPack": true
+    },
+    {
+      "itemId": "6570240a1419851aef03e6f7",
+      "code": "Lasermatch",
+      "normalizedCode": "LASERMATCH",
+      "fullName": ".45 ACP Lasermatch FMJ ammo pack (50 pcs)",
+      "calibreFromFullName": ".45 ACP",
+      "nameMentionsAmmoPack": true
+    },
+    {
+      "itemId": "6570240ecfc010a0f50069f2",
+      "code": "FMJ",
+      "normalizedCode": "FMJ",
+      "fullName": ".45 ACP Match FMJ ammo pack (50 pcs)",
+      "calibreFromFullName": ".45 ACP",
+      "nameMentionsAmmoPack": true
+    },
+    {
+      "itemId": "65702414c5d7d4cb4d078555",
+      "code": "RIP",
+      "normalizedCode": "RIP",
+      "fullName": ".45 ACP RIP ammo pack (50 pcs)",
+      "calibreFromFullName": ".45 ACP",
+      "nameMentionsAmmoPack": true
+    },
+    {
+      "itemId": "6570241bcfc010a0f50069f5",
+      "code": "PS12",
+      "normalizedCode": "PS12",
+      "fullName": "12.7x55mm PS12 ammo pack (10 pcs)",
+      "calibreFromFullName": "12.7x55",
+      "nameMentionsAmmoPack": true
+    },
+    {
+      "itemId": "65702420bfc87b3a34093219",
+      "code": "PS12A",
+      "normalizedCode": "PS12A",
+      "fullName": "12.7x55mm PS12A ammo pack (10 pcs)",
+      "calibreFromFullName": "12.7x55",
+      "nameMentionsAmmoPack": true
+    },
+    {
+      "itemId": "65702426cfc010a0f50069f8",
+      "code": "5.25mm",
+      "normalizedCode": "525MM",
+      "fullName": "12/70 5.25mm buckshot ammo pack (25 pcs)",
+      "calibreFromFullName": "12 Gauge",
+      "nameMentionsAmmoPack": true
+    },
+    {
+      "itemId": "65702432bfc87b3a3409321c",
+      "code": "Express",
+      "normalizedCode": "EXPRESS",
+      "fullName": "12/70 6.5mm Express buckshot ammo pack (25 pcs)",
+      "calibreFromFullName": "12 Gauge",
+      "nameMentionsAmmoPack": true
+    },
+    {
+      "itemId": "657024361419851aef03e6fa",
+      "code": "7mm",
+      "normalizedCode": "7MM",
+      "fullName": "12/70 7mm buckshot ammo pack (25 pcs)",
+      "calibreFromFullName": "12 Gauge",
+      "nameMentionsAmmoPack": true
+    },
+    {
+      "itemId": "6570243bbfc87b3a3409321f",
+      "code": "Magnum",
+      "normalizedCode": "MAGNUM",
+      "fullName": "12/70 8.5mm Magnum buckshot ammo pack (25 pcs)",
+      "calibreFromFullName": "12 Gauge",
+      "nameMentionsAmmoPack": true
+    },
+    {
+      "itemId": "6570243fcfc010a0f50069fb",
+      "code": "DualSabot",
+      "normalizedCode": "DUALSABOT",
+      "fullName": "12/70 Dual Sabot slug ammo pack (25 pcs)",
+      "calibreFromFullName": "12 Gauge",
+      "nameMentionsAmmoPack": true
+    },
+    {
+      "itemId": "657024431419851aef03e6fd",
+      "code": "Piranha",
+      "normalizedCode": "PIRANHA",
+      "fullName": "12/70 Piranha ammo pack (25 pcs)",
+      "calibreFromFullName": "12 Gauge",
+      "nameMentionsAmmoPack": true
+    },
+    {
+      "itemId": "65702449bfc87b3a34093223",
+      "code": "FTX",
+      "normalizedCode": "FTX",
+      "fullName": "12/70 FTX Custom Lite slug ammo pack (25 pcs)",
+      "calibreFromFullName": "12 Gauge",
+      "nameMentionsAmmoPack": true
+    },
+    {
+      "itemId": "6570244ec5d7d4cb4d078558",
+      "code": "Grizzly 40",
+      "normalizedCode": "GRIZZLY40",
+      "fullName": "12/70 Grizzly 40 slug ammo pack (25 pcs)",
+      "calibreFromFullName": "12 Gauge",
+      "nameMentionsAmmoPack": true
+    },
+    {
+      "itemId": "65702452cfc010a0f50069fe",
+      "code": "Poleva-3",
+      "normalizedCode": "POLEVA3",
+      "fullName": "12/70 Poleva-3 slug ammo pack (25 pcs)",
+      "calibreFromFullName": "12 Gauge",
+      "nameMentionsAmmoPack": true
+    },
+    {
+      "itemId": "657024581419851aef03e700",
+      "code": "Poleva-6u",
+      "normalizedCode": "POLEVA6U",
+      "fullName": "12/70 Poleva-6u slug ammo pack (25 pcs)",
+      "calibreFromFullName": "12 Gauge",
+      "nameMentionsAmmoPack": true
+    },
+    {
+      "itemId": "65702469c5d7d4cb4d07855b",
+      "code": ".50 BMG",
+      "normalizedCode": "50BMG",
+      "fullName": "12/70 makeshift .50 BMG slug ammo pack (25 pcs)",
+      "calibreFromFullName": "12 Gauge",
+      "nameMentionsAmmoPack": true
+    },
+    {
+      "itemId": "6570246fcfc010a0f5006a01",
+      "code": "Slug",
+      "normalizedCode": "SLUG",
+      "fullName": "12/70 lead slug ammo pack (25 pcs)",
+      "calibreFromFullName": "12 Gauge",
+      "nameMentionsAmmoPack": true
+    },
+    {
+      "itemId": "65702474bfc87b3a34093226",
+      "code": "Flechette",
+      "normalizedCode": "FLECHETTE",
+      "fullName": "12/70 flechette ammo pack (25 pcs)",
+      "calibreFromFullName": "12 Gauge",
+      "nameMentionsAmmoPack": true
+    },
+    {
+      "itemId": "65702479c5d7d4cb4d07855e",
+      "code": "CSP",
+      "normalizedCode": "CSP",
+      "fullName": "12/70 Copper Sabot Premier HP slug ammo pack (25 pcs)",
+      "calibreFromFullName": "12 Gauge",
+      "nameMentionsAmmoPack": true
+    },
+    {
+      "itemId": "6570247ebfc87b3a34093229",
+      "code": "SFormance",
+      "normalizedCode": "SFORMANCE",
+      "fullName": "12/70 SuperFormance HP slug ammo pack (25 pcs)",
+      "calibreFromFullName": "12 Gauge",
+      "nameMentionsAmmoPack": true
+    },
+    {
+      "itemId": "657024831419851aef03e703",
+      "code": "5.6mm",
+      "normalizedCode": "56MM",
+      "fullName": "20/70 5.6mm buckshot ammo pack (25 pcs)",
+      "calibreFromFullName": "20 Gauge",
+      "nameMentionsAmmoPack": true
+    },
+    {
+      "itemId": "6570248dcfc010a0f5006a04",
+      "code": "6.2mm",
+      "normalizedCode": "62MM",
+      "fullName": "20/70 6.2mm buckshot ammo pack (25 pcs)",
+      "calibreFromFullName": "20 Gauge",
+      "nameMentionsAmmoPack": true
+    },
+    {
+      "itemId": "657024921419851aef03e706",
+      "code": "7.3mm",
+      "normalizedCode": "73MM",
+      "fullName": "20/70 7.3mm buckshot ammo pack (25 pcs)",
+      "calibreFromFullName": "20 Gauge",
+      "nameMentionsAmmoPack": true
+    },
+    {
+      "itemId": "65702495c5d7d4cb4d078561",
+      "code": "7.5mm",
+      "normalizedCode": "75MM",
+      "fullName": "20/70 7.5mm buckshot ammo pack (25 pcs)",
+      "calibreFromFullName": "20 Gauge",
+      "nameMentionsAmmoPack": true
+    },
+    {
+      "itemId": "6570249bcfc010a0f5006a07",
+      "code": "Devastator",
+      "normalizedCode": "DEVASTATOR",
+      "fullName": "20/70 Devastator slug ammo pack (25 pcs)",
+      "calibreFromFullName": "20 Gauge",
+      "nameMentionsAmmoPack": true
+    },
+    {
+      "itemId": "6570249f1419851aef03e709",
+      "code": "Star",
+      "normalizedCode": "STAR",
+      "fullName": "20/70 Star slug ammo pack (25 pcs)",
+      "calibreFromFullName": "20 Gauge",
+      "nameMentionsAmmoPack": true
+    },
+    {
+      "itemId": "657024a4bfc87b3a3409322c",
+      "code": "Poleva-3",
+      "normalizedCode": "POLEVA3",
+      "fullName": "20/70 Poleva-3 slug ammo pack (25 pcs)",
+      "calibreFromFullName": "20 Gauge",
+      "nameMentionsAmmoPack": true
+    },
+    {
+      "itemId": "657024a91419851aef03e70c",
+      "code": "Poleva-6u",
+      "normalizedCode": "POLEVA6U",
+      "fullName": "20/70 Poleva-6u slug ammo pack (25 pcs)",
+      "calibreFromFullName": "20 Gauge",
+      "nameMentionsAmmoPack": true
+    },
+    {
+      "itemId": "657024aebfc87b3a3409322f",
+      "code": "Shrap-10",
+      "normalizedCode": "SHRAP10",
+      "fullName": "23x75mm Shrapnel-10 buckshot ammo pack (5 pcs)",
+      "calibreFromFullName": "23x75",
+      "nameMentionsAmmoPack": true
+    },
+    {
+      "itemId": "657024b31419851aef03e70f",
+      "code": "Shrap-25",
+      "normalizedCode": "SHRAP25",
+      "fullName": "23x75mm Shrapnel-25 buckshot ammo pack (5 pcs)",
+      "calibreFromFullName": "23x75",
+      "nameMentionsAmmoPack": true
+    },
+    {
+      "itemId": "657024b8bfc87b3a34093232",
+      "code": "Barrikada",
+      "normalizedCode": "BARRIKADA",
+      "fullName": "23x75mm Barrikada slug ammo pack (5 pcs)",
+      "calibreFromFullName": "23x75",
+      "nameMentionsAmmoPack": true
+    },
+    {
+      "itemId": "657024bdc5d7d4cb4d078564",
+      "code": "Zvezda",
+      "normalizedCode": "ZVEZDA",
+      "fullName": "23x75mm Zvezda flashbang round ammo pack (5 pcs)",
+      "calibreFromFullName": "23x75",
+      "nameMentionsAmmoPack": true
+    },
+    {
+      "itemId": "657024c81419851aef03e712",
+      "code": "Action SX",
+      "normalizedCode": "ACTIONSX",
+      "fullName": "4.6x30mm Action SX ammo pack (40 pcs)",
+      "calibreFromFullName": "4.6x30",
+      "nameMentionsAmmoPack": true
+    },
+    {
+      "itemId": "657024cecfc010a0f5006a0a",
+      "code": "FMJ SX",
+      "normalizedCode": "FMJSX",
+      "fullName": "4.6x30mm FMJ SX ammo pack (40 pcs)",
+      "calibreFromFullName": "4.6x30",
+      "nameMentionsAmmoPack": true
+    },
+    {
+      "itemId": "657024d2bfc87b3a34093235",
+      "code": "Subsonic SX",
+      "normalizedCode": "SUBSONICSX",
+      "fullName": "4.6x30mm Subsonic SX ammo pack (40 pcs)",
+      "calibreFromFullName": "4.6x30",
+      "nameMentionsAmmoPack": true
+    },
+    {
+      "itemId": "657024d8c5d7d4cb4d078567",
+      "code": "FMJ",
+      "normalizedCode": "FMJ",
+      "fullName": "5.56x45mm FMJ ammo pack (50 pcs)",
+      "calibreFromFullName": "5.56x45",
+      "nameMentionsAmmoPack": true
+    },
+    {
+      "itemId": "657024debfc87b3a34093238",
+      "code": "HP",
+      "normalizedCode": "HP",
+      "fullName": "5.56x45mm HP ammo pack (50 pcs)",
+      "calibreFromFullName": "5.56x45",
+      "nameMentionsAmmoPack": true
+    },
+    {
+      "itemId": "657024e3c5d7d4cb4d07856a",
+      "code": "M855A1",
+      "normalizedCode": "M855A1",
+      "fullName": "5.56x45mm M855A1 ammo pack (50 pcs)",
+      "calibreFromFullName": "5.56x45",
+      "nameMentionsAmmoPack": true
+    },
+    {
+      "itemId": "657024e8cfc010a0f5006a0d",
+      "code": "M856",
+      "normalizedCode": "M856",
+      "fullName": "5.56x45mm M856 ammo pack (50 pcs)",
+      "calibreFromFullName": "5.56x45",
+      "nameMentionsAmmoPack": true
+    },
+    {
+      "itemId": "657024ecc5d7d4cb4d07856d",
+      "code": "M856A1",
+      "normalizedCode": "M856A1",
+      "fullName": "5.56x45mm M856A1 ammo pack (50 pcs)",
+      "calibreFromFullName": "5.56x45",
+      "nameMentionsAmmoPack": true
+    },
+    {
+      "itemId": "657024f01419851aef03e715",
+      "code": "M995",
+      "normalizedCode": "M995",
+      "fullName": "5.56x45mm M995 ammo pack (50 pcs)",
+      "calibreFromFullName": "5.56x45",
+      "nameMentionsAmmoPack": true
+    },
+    {
+      "itemId": "657024f5cfc010a0f5006a10",
+      "code": "RRLP",
+      "normalizedCode": "RRLP",
+      "fullName": "5.56x45mm MK 255 Mod 0 (RRLP) ammo pack (50 pcs)",
+      "calibreFromFullName": "5.56x45",
+      "nameMentionsAmmoPack": true
+    },
+    {
+      "itemId": "657024f9bfc87b3a3409323b",
+      "code": "SOST",
+      "normalizedCode": "SOST",
+      "fullName": "5.56x45mm MK 318 Mod 0 (SOST) ammo pack (50 pcs)",
+      "calibreFromFullName": "5.56x45",
+      "nameMentionsAmmoPack": true
+    },
+    {
+      "itemId": "657025161419851aef03e718",
+      "code": "L191",
+      "normalizedCode": "L191",
+      "fullName": "5.7x28mm L191 ammo pack (50 pcs)",
+      "calibreFromFullName": "5.7x28",
+      "nameMentionsAmmoPack": true
+    },
+    {
+      "itemId": "6570251ccfc010a0f5006a13",
+      "code": "R37.F",
+      "normalizedCode": "R37F",
+      "fullName": "5.7x28mm R37.F ammo pack (50 pcs)",
+      "calibreFromFullName": "5.7x28",
+      "nameMentionsAmmoPack": true
+    },
+    {
+      "itemId": "65702520bfc87b3a3409323e",
+      "code": "R37.X",
+      "normalizedCode": "R37X",
+      "fullName": "5.7x28mm R37.X ammo pack (50 pcs)",
+      "calibreFromFullName": "5.7x28",
+      "nameMentionsAmmoPack": true
+    },
+    {
+      "itemId": "65702524cfc010a0f5006a16",
+      "code": "SB193",
+      "normalizedCode": "SB193",
+      "fullName": "5.7x28mm SB193 ammo pack (50 pcs)",
+      "calibreFromFullName": "5.7x28",
+      "nameMentionsAmmoPack": true
+    },
+    {
+      "itemId": "657025281419851aef03e71b",
+      "code": "SS197SR",
+      "normalizedCode": "SS197SR",
+      "fullName": "5.7x28mm SS197SR ammo pack (50 pcs)",
+      "calibreFromFullName": "5.7x28",
+      "nameMentionsAmmoPack": true
+    },
+    {
+      "itemId": "6570252dbfc87b3a34093241",
+      "code": "SS198LF",
+      "normalizedCode": "SS198LF",
+      "fullName": "5.7x28mm SS198LF ammo pack (50 pcs)",
+      "calibreFromFullName": "5.7x28",
+      "nameMentionsAmmoPack": true
+    },
+    {
+      "itemId": "65702532cfc010a0f5006a19",
+      "code": "FMJ43",
+      "normalizedCode": "FMJ43",
+      "fullName": "7.62x25mm ТТ FMJ43 ammo pack (25 pcs)",
+      "calibreFromFullName": "7.62x25",
+      "nameMentionsAmmoPack": true
+    },
+    {
+      "itemId": "65702536c5d7d4cb4d078570",
+      "code": "LRN",
+      "normalizedCode": "LRN",
+      "fullName": "7.62x25mm ТТ LRN ammo pack (25 pcs)",
+      "calibreFromFullName": "7.62x25",
+      "nameMentionsAmmoPack": true
+    },
+    {
+      "itemId": "6570253acfc010a0f5006a1c",
+      "code": "LRNPC",
+      "normalizedCode": "LRNPC",
+      "fullName": "7.62x25mm ТТ LRNPC ammo pack (25 pcs)",
+      "calibreFromFullName": "7.62x25",
+      "nameMentionsAmmoPack": true
+    },
+    {
+      "itemId": "6570253ec5d7d4cb4d078573",
+      "code": "AKBS",
+      "normalizedCode": "AKBS",
+      "fullName": "7.62x25mm TT AKBS ammo pack (25 pcs)",
+      "calibreFromFullName": "7.62x25",
+      "nameMentionsAmmoPack": true
+    },
+    {
+      "itemId": "657025421419851aef03e71e",
+      "code": "P",
+      "normalizedCode": "P",
+      "fullName": "7.62x25mm TT P gl ammo pack (25 pcs)",
+      "calibreFromFullName": "7.62x25",
+      "nameMentionsAmmoPack": true
+    },
+    {
+      "itemId": "65702546cfc010a0f5006a1f",
+      "code": "Pst",
+      "normalizedCode": "PST",
+      "fullName": "7.62x25mm TT Pst gzh ammo pack (25 pcs)",
+      "calibreFromFullName": "7.62x25",
+      "nameMentionsAmmoPack": true
+    },
+    {
+      "itemId": "6570254abfc87b3a34093244",
+      "code": "PT",
+      "normalizedCode": "PT",
+      "fullName": "7.62x25mm TT PT gzh ammo pack (25 pcs)",
+      "calibreFromFullName": "7.62x25",
+      "nameMentionsAmmoPack": true
+    },
+    {
+      "itemId": "6570254fcfc010a0f5006a22",
+      "code": "M61",
+      "normalizedCode": "M61",
+      "fullName": "7.62x51mm M61 ammo pack (20 pcs)",
+      "calibreFromFullName": "7.62x51",
+      "nameMentionsAmmoPack": true
+    },
+    {
+      "itemId": "65702554bfc87b3a34093247",
+      "code": "M62",
+      "normalizedCode": "M62",
+      "fullName": "7.62x51mm M62 Tracer ammo pack (20 pcs)",
+      "calibreFromFullName": "7.62x51",
+      "nameMentionsAmmoPack": true
+    },
+    {
+      "itemId": "65702558cfc010a0f5006a25",
+      "code": "M80",
+      "normalizedCode": "M80",
+      "fullName": "7.62x51mm M80 ammo pack (20 pcs)",
+      "calibreFromFullName": "7.62x51",
+      "nameMentionsAmmoPack": true
+    },
+    {
+      "itemId": "6570255dbfc87b3a3409324a",
+      "code": "Ultra Nosler",
+      "normalizedCode": "ULTRANOSLER",
+      "fullName": "7.62x51mm Ultra Nosler ammo pack (20 pcs)",
+      "calibreFromFullName": "7.62x51",
+      "nameMentionsAmmoPack": true
+    },
+    {
+      "itemId": "65702561cfc010a0f5006a28",
+      "code": "BCP FMJ",
+      "normalizedCode": "BCPFMJ",
+      "fullName": "7.62x51mm BCP FMJ ammo pack (20 pcs)",
+      "calibreFromFullName": "7.62x51",
+      "nameMentionsAmmoPack": true
+    },
+    {
+      "itemId": "65702566bfc87b3a3409324d",
+      "code": "TCW SP",
+      "normalizedCode": "TCWSP",
+      "fullName": "7.62x51mm TCW SP ammo pack (20 pcs)",
+      "calibreFromFullName": "7.62x51",
+      "nameMentionsAmmoPack": true
+    },
+    {
+      "itemId": "65702572c5d7d4cb4d078576",
+      "code": "BT",
+      "normalizedCode": "BT",
+      "fullName": "7.62x54mm R BT gzh ammo pack (20 pcs)",
+      "calibreFromFullName": "7.62x54R",
+      "nameMentionsAmmoPack": true
+    },
+    {
+      "itemId": "65702577cfc010a0f5006a2c",
+      "code": "LPS",
+      "normalizedCode": "LPS",
+      "fullName": "7.62x54mm R LPS gzh ammo pack (20 pcs)",
+      "calibreFromFullName": "7.62x54R",
+      "nameMentionsAmmoPack": true
+    },
+    {
+      "itemId": "6570257cc5d7d4cb4d078579",
+      "code": "PS",
+      "normalizedCode": "PS",
+      "fullName": "7.62x54mm R PS gzh ammo pack (20 pcs)",
+      "calibreFromFullName": "7.62x54R",
+      "nameMentionsAmmoPack": true
+    },
+    {
+      "itemId": "65702584cfc010a0f5006a2f",
+      "code": "T-46M",
+      "normalizedCode": "T46M",
+      "fullName": "7.62x54mm R T-46M gzh ammo pack (20 pcs)",
+      "calibreFromFullName": "7.62x54R",
+      "nameMentionsAmmoPack": true
+    },
+    {
+      "itemId": "65702591c5d7d4cb4d07857c",
+      "code": "AP 6.3",
+      "normalizedCode": "AP63",
+      "fullName": "9x19mm AP 6.3 ammo pack (50 pcs)",
+      "calibreFromFullName": "9x19",
+      "nameMentionsAmmoPack": true
+    },
+    {
+      "itemId": "657025961419851aef03e721",
+      "code": "GT",
+      "normalizedCode": "GT",
+      "fullName": "9x19mm Green Tracer ammo pack (50 pcs)",
+      "calibreFromFullName": "9x19",
+      "nameMentionsAmmoPack": true
+    },
+    {
+      "itemId": "6570259bc5d7d4cb4d07857f",
+      "code": "Luger CCI",
+      "normalizedCode": "LUGERCCI",
+      "fullName": "9x19mm Luger CCI ammo pack (50 pcs)",
+      "calibreFromFullName": "9x19",
+      "nameMentionsAmmoPack": true
+    },
+    {
+      "itemId": "6570259fcfc010a0f5006a32",
+      "code": "QuakeMaker",
+      "normalizedCode": "QUAKEMAKER",
+      "fullName": "9x19mm QuakeMaker ammo pack (50 pcs)",
+      "calibreFromFullName": "9x19",
+      "nameMentionsAmmoPack": true
+    },
+    {
+      "itemId": "657025a4bfc87b3a34093250",
+      "code": "PSO",
+      "normalizedCode": "PSO",
+      "fullName": "9x19mm PSO gzh ammo pack (50 pcs)",
+      "calibreFromFullName": "9x19",
+      "nameMentionsAmmoPack": true
+    },
+    {
+      "itemId": "657025a81419851aef03e724",
+      "code": "Pst",
+      "normalizedCode": "PST",
+      "fullName": "9x19mm Pst gzh ammo pack (50 pcs)",
+      "calibreFromFullName": "9x19",
+      "nameMentionsAmmoPack": true
+    },
+    {
+      "itemId": "657025bbcfc010a0f5006a35",
+      "code": "P",
+      "normalizedCode": "P",
+      "fullName": "9x21mm P gzh ammo pack (30 pcs)",
+      "calibreFromFullName": "9x21",
+      "nameMentionsAmmoPack": true
+    },
+    {
+      "itemId": "657025c4c5d7d4cb4d078582",
+      "code": "PS",
+      "normalizedCode": "PS",
+      "fullName": "9x21mm PS gzh ammo pack (30 pcs)",
+      "calibreFromFullName": "9x21",
+      "nameMentionsAmmoPack": true
+    },
+    {
+      "itemId": "657025c9cfc010a0f5006a38",
+      "code": "PE",
+      "normalizedCode": "PE",
+      "fullName": "9x21mm PE gzh ammo pack (30 pcs)",
+      "calibreFromFullName": "9x21",
+      "nameMentionsAmmoPack": true
+    },
+    {
+      "itemId": "657025cfbfc87b3a34093253",
+      "code": "PAB-9",
+      "normalizedCode": "PAB9",
+      "fullName": "9x39mm PAB-9 gs ammo pack (20 pcs)",
+      "calibreFromFullName": "9x39",
+      "nameMentionsAmmoPack": true
+    },
+    {
+      "itemId": "657025d4c5d7d4cb4d078585",
+      "code": "SP-5",
+      "normalizedCode": "SP5",
+      "fullName": "9x39mm SP-5 gs ammo pack (20 pcs)",
+      "calibreFromFullName": "9x39",
+      "nameMentionsAmmoPack": true
+    },
+    {
+      "itemId": "657025dabfc87b3a34093256",
+      "code": "SP-6",
+      "normalizedCode": "SP6",
+      "fullName": "9x39mm SP-6 gs ammo pack (20 pcs)",
+      "calibreFromFullName": "9x39",
+      "nameMentionsAmmoPack": true
+    },
+    {
+      "itemId": "657025dfcfc010a0f5006a3b",
+      "code": "SPP",
+      "normalizedCode": "SPP",
+      "fullName": "9x39mm SPP gs ammo pack (20 pcs)",
+      "calibreFromFullName": "9x39",
+      "nameMentionsAmmoPack": true
+    },
+    {
+      "itemId": "657025ebc5d7d4cb4d078588",
+      "code": "PPBS",
+      "normalizedCode": "PPBS",
+      "fullName": "5.45x39mm PPBS gs Igolnik ammo pack (120 pcs)",
+      "calibreFromFullName": "5.45x39",
+      "nameMentionsAmmoPack": true
+    },
+    {
+      "itemId": "65702606cfc010a0f5006a3e",
+      "code": "BZhT",
+      "normalizedCode": "BZHT",
+      "fullName": "9x18mm PM BZhT gzh ammo pack (50 pcs)",
+      "calibreFromFullName": "9x18",
+      "nameMentionsAmmoPack": true
+    },
+    {
+      "itemId": "6570260c1419851aef03e727",
+      "code": "P",
+      "normalizedCode": "P",
+      "fullName": "9x18mm PM P gzh ammo pack (50 pcs)",
+      "calibreFromFullName": "9x18",
+      "nameMentionsAmmoPack": true
+    },
+    {
+      "itemId": "65702610cfc010a0f5006a41",
+      "code": "PBM",
+      "normalizedCode": "PBM",
+      "fullName": "9x18mm PM PBM gzh ammo pack (50 pcs)",
+      "calibreFromFullName": "9x18",
+      "nameMentionsAmmoPack": true
+    },
+    {
+      "itemId": "65702614c5d7d4cb4d07858b",
+      "code": "PPT",
+      "normalizedCode": "PPT",
+      "fullName": "9x18mm PM PPT gzh ammo pack (50 pcs)",
+      "calibreFromFullName": "9x18",
+      "nameMentionsAmmoPack": true
+    },
+    {
+      "itemId": "65702619bfc87b3a34093259",
+      "code": "PPe",
+      "normalizedCode": "PPE",
+      "fullName": "9x18mm PM PPe gzh ammo pack (50 pcs)",
+      "calibreFromFullName": "9x18",
+      "nameMentionsAmmoPack": true
+    },
+    {
+      "itemId": "6570261dc5d7d4cb4d07858e",
+      "code": "PRS",
+      "normalizedCode": "PRS",
+      "fullName": "9x18mm PM PRS gs ammo pack (50 pcs)",
+      "calibreFromFullName": "9x18",
+      "nameMentionsAmmoPack": true
+    },
+    {
+      "itemId": "65702621cfc010a0f5006a44",
+      "code": "PS PPO",
+      "normalizedCode": "PSPPO",
+      "fullName": "9x18mm PM PS gs PPO ammo pack (50 pcs)",
+      "calibreFromFullName": "9x18",
+      "nameMentionsAmmoPack": true
+    },
+    {
+      "itemId": "657026251419851aef03e72a",
+      "code": "PSV",
+      "normalizedCode": "PSV",
+      "fullName": "9x18mm PM PSV ammo pack (50 pcs)",
+      "calibreFromFullName": "9x18",
+      "nameMentionsAmmoPack": true
+    },
+    {
+      "itemId": "65702629cfc010a0f5006a47",
+      "code": "PSO",
+      "normalizedCode": "PSO",
+      "fullName": "9x18mm PM PSO gzh ammo pack (50 pcs)",
+      "calibreFromFullName": "9x18",
+      "nameMentionsAmmoPack": true
+    },
+    {
+      "itemId": "6570262d1419851aef03e72d",
+      "code": "Pst",
+      "normalizedCode": "PST",
+      "fullName": "9x18mm PM Pst gzh ammo pack (50 pcs)",
+      "calibreFromFullName": "9x18",
+      "nameMentionsAmmoPack": true
+    },
+    {
+      "itemId": "65702630cfc010a0f5006a4a",
+      "code": "RG028",
+      "normalizedCode": "RG028",
+      "fullName": "9x18mm PM RG028 gzh ammo pack (50 pcs)",
+      "calibreFromFullName": "9x18",
+      "nameMentionsAmmoPack": true
+    },
+    {
+      "itemId": "657026341419851aef03e730",
+      "code": "SP7",
+      "normalizedCode": "SP7",
+      "fullName": "9x18mm PM SP7 gzh ammo pack (50 pcs)",
+      "calibreFromFullName": "9x18",
+      "nameMentionsAmmoPack": true
+    },
+    {
+      "itemId": "65702639bfc87b3a3409325c",
+      "code": "SP8",
+      "normalizedCode": "SP8",
+      "fullName": "9x18mm PM SP8 gzh ammo pack (50 pcs)",
+      "calibreFromFullName": "9x18",
+      "nameMentionsAmmoPack": true
+    },
+    {
+      "itemId": "65702640cfc010a0f5006a4d",
+      "code": "PstM",
+      "normalizedCode": "PSTM",
+      "fullName": "9x18mm PMM PstM gzh ammo pack (50 pcs)",
+      "calibreFromFullName": "9x18",
+      "nameMentionsAmmoPack": true
+    },
+    {
+      "itemId": "657026451419851aef03e733",
+      "code": "FMJ",
+      "normalizedCode": "FMJ",
+      "fullName": "5.56x45mm FMJ ammo pack (100 pcs)",
+      "calibreFromFullName": "5.56x45",
+      "nameMentionsAmmoPack": true
+    },
+    {
+      "itemId": "6570264acfc010a0f5006a50",
+      "code": "HP",
+      "normalizedCode": "HP",
+      "fullName": "5.56x45mm HP ammo pack (100 pcs)",
+      "calibreFromFullName": "5.56x45",
+      "nameMentionsAmmoPack": true
+    },
+    {
+      "itemId": "6570264d1419851aef03e736",
+      "code": "M855",
+      "normalizedCode": "M855",
+      "fullName": "5.56x45mm M855 ammo pack (100 pcs)",
+      "calibreFromFullName": "5.56x45",
+      "nameMentionsAmmoPack": true
+    },
+    {
+      "itemId": "65702652cfc010a0f5006a53",
+      "code": "M855A1",
+      "normalizedCode": "M855A1",
+      "fullName": "5.56x45mm M855A1 ammo pack (100 pcs)",
+      "calibreFromFullName": "5.56x45",
+      "nameMentionsAmmoPack": true
+    },
+    {
+      "itemId": "65702656c5d7d4cb4d078591",
+      "code": "M856",
+      "normalizedCode": "M856",
+      "fullName": "5.56x45mm M856 ammo pack (100 pcs)",
+      "calibreFromFullName": "5.56x45",
+      "nameMentionsAmmoPack": true
+    },
+    {
+      "itemId": "6570265bcfc010a0f5006a56",
+      "code": "M856A1",
+      "normalizedCode": "M856A1",
+      "fullName": "5.56x45mm M856A1 ammo pack (100 pcs)",
+      "calibreFromFullName": "5.56x45",
+      "nameMentionsAmmoPack": true
+    },
+    {
+      "itemId": "6570265f1419851aef03e739",
+      "code": "M995",
+      "normalizedCode": "M995",
+      "fullName": "5.56x45mm M995 ammo pack (100 pcs)",
+      "calibreFromFullName": "5.56x45",
+      "nameMentionsAmmoPack": true
+    },
+    {
+      "itemId": "65702664cfc010a0f5006a59",
+      "code": "RRLP",
+      "normalizedCode": "RRLP",
+      "fullName": "5.56x45mm MK 255 Mod 0 (RRLP) ammo pack (100 pcs)",
+      "calibreFromFullName": "5.56x45",
+      "nameMentionsAmmoPack": true
+    },
+    {
+      "itemId": "6570266bc5d7d4cb4d078594",
+      "code": "SOST",
+      "normalizedCode": "SOST",
+      "fullName": "5.56x45mm MK 318 Mod 0 (SOST) ammo pack (100 pcs)",
+      "calibreFromFullName": "5.56x45",
+      "nameMentionsAmmoPack": true
+    },
+    {
+      "itemId": "65702681bfc87b3a3409325f",
+      "code": "SSA AP",
+      "normalizedCode": "SSAAP",
+      "fullName": "5.56x45mm SSA AP ammo pack (100 pcs)",
+      "calibreFromFullName": "5.56x45",
+      "nameMentionsAmmoPack": true
+    },
+    {
+      "itemId": "6570900858b315e8b70a8a98",
+      "code": "7N40",
+      "normalizedCode": "7N40",
+      "fullName": "5.45x39mm 7N40 ammo pack (120 pcs)",
+      "calibreFromFullName": "5.45x39",
+      "nameMentionsAmmoPack": true
+    },
+    {
+      "itemId": "6576f4708ca9c4381d16cd9d",
+      "code": "7N42",
+      "normalizedCode": "7N42",
+      "fullName": "9x21mm 7N42 Zubilo",
+      "calibreFromFullName": "9x21",
+      "nameMentionsAmmoPack": false
+    },
+    {
+      "itemId": "6576f93989f0062e741ba952",
+      "code": "7U4",
+      "normalizedCode": "7U4",
+      "fullName": "9x21mm 7U4",
+      "calibreFromFullName": "9x21",
+      "nameMentionsAmmoPack": false
+    },
+    {
+      "itemId": "6576f96220d53a5b8f3e395e",
+      "code": "FMJ",
+      "normalizedCode": "FMJ",
+      "fullName": "9x39mm FMJ",
+      "calibreFromFullName": "9x39",
+      "nameMentionsAmmoPack": false
+    },
+    {
+      "itemId": "6579846c1ec1943afb14c15a",
+      "code": "7U4",
+      "normalizedCode": "7U4",
+      "fullName": "9x21mm 7U4 ammo pack (30 pcs)",
+      "calibreFromFullName": "9x21",
+      "nameMentionsAmmoPack": true
+    },
+    {
+      "itemId": "6579847c5a0e5879d12f2873",
+      "code": "7N42",
+      "normalizedCode": "7N42",
+      "fullName": "9x21mm 7N42 ammo pack (30 pcs)",
+      "calibreFromFullName": "9x21",
+      "nameMentionsAmmoPack": true
+    },
+    {
+      "itemId": "657984a50fbff513dd435765",
+      "code": "FMJ",
+      "normalizedCode": "FMJ",
+      "fullName": "9x39mm FMJ ammo pack (20 pcs)",
+      "calibreFromFullName": "9x39",
+      "nameMentionsAmmoPack": true
+    },
+    {
+      "itemId": "660137d8481cc6907a0c5cda",
+      "code": "TSS AP",
+      "normalizedCode": "TSSAP",
+      "fullName": "20/70 TSS Armor Piercing Slug",
+      "calibreFromFullName": "20 Gauge",
+      "nameMentionsAmmoPack": false
+    },
+    {
+      "itemId": "660137ef76c1b56143052be8",
+      "code": "DGS",
+      "normalizedCode": "DGS",
+      "fullName": "20/70 Dangerous Game Slug",
+      "calibreFromFullName": "20 Gauge",
+      "nameMentionsAmmoPack": false
+    },
+    {
+      "itemId": "6601380580e77cfd080e3418",
+      "code": "Flechette",
+      "normalizedCode": "FLECHETTE",
+      "fullName": "20/70 flechette",
+      "calibreFromFullName": "20 Gauge",
+      "nameMentionsAmmoPack": false
+    },
+    {
+      "itemId": "668fe62ac62660a5d8071446",
+      "code": "FMJ",
+      "normalizedCode": "FMJ",
+      "fullName": ".50 AE FMJ",
+      "calibreFromFullName": ".50 AE",
+      "nameMentionsAmmoPack": false
+    },
+    {
+      "itemId": "66a0d1c87d0d369e270bb9de",
+      "code": "JHP",
+      "normalizedCode": "JHP",
+      "fullName": ".50 AE JHP",
+      "calibreFromFullName": ".50 AE",
+      "nameMentionsAmmoPack": false
+    },
+    {
+      "itemId": "66a0d1e0ed648d72fe064d06",
+      "code": "Copper",
+      "normalizedCode": "COPPER",
+      "fullName": ".50 AE Copper Solid",
+      "calibreFromFullName": ".50 AE",
+      "nameMentionsAmmoPack": false
+    },
+    {
+      "itemId": "66a0d1f88486c69fce00fdf6",
+      "code": "Hawk JSP",
+      "normalizedCode": "HAWKJSP",
+      "fullName": ".50 AE Hawk JSP",
+      "calibreFromFullName": ".50 AE",
+      "nameMentionsAmmoPack": false
+    },
+    {
+      "itemId": "676009ddb623f3b8ba079419",
+      "code": "Copper",
+      "normalizedCode": "COPPER",
+      "fullName": ".50 AE Copper Solid ammo pack (20 pcs)",
+      "calibreFromFullName": ".50 AE",
+      "nameMentionsAmmoPack": true
+    },
+    {
+      "itemId": "676009ed8f1fee08740f9479",
+      "code": "FMJ",
+      "normalizedCode": "FMJ",
+      "fullName": ".50 AE FMJ ammo pack (20 pcs)",
+      "calibreFromFullName": ".50 AE",
+      "nameMentionsAmmoPack": true
+    },
+    {
+      "itemId": "676009fe8f1fee08740f947c",
+      "code": "JHP",
+      "normalizedCode": "JHP",
+      "fullName": ".50 AE JHP ammo pack (20 pcs)",
+      "calibreFromFullName": ".50 AE",
+      "nameMentionsAmmoPack": true
+    },
+    {
+      "itemId": "67600a0e84e242067d0dc4cd",
+      "code": "JSP",
+      "normalizedCode": "JSP",
+      "fullName": ".50 AE Hawk JSP ammo pack (20 pcs)",
+      "calibreFromFullName": ".50 AE",
+      "nameMentionsAmmoPack": true
+    },
+    {
+      "itemId": "67600a42b32eb5d23e0eb459",
+      "code": "FMJ",
+      "normalizedCode": "FMJ",
+      "fullName": "6.8x51mm SIG FMJ ammo pack (20 pcs)",
+      "calibreFromFullName": "6.8x51",
+      "nameMentionsAmmoPack": true
+    },
+    {
+      "itemId": "67600a516f01341c9106ab4c",
+      "code": "Hybrid",
+      "normalizedCode": "HYBRID",
+      "fullName": "6.8x51mm SIG Hybrid ammo pack (20 pcs)",
+      "calibreFromFullName": "6.8x51",
+      "nameMentionsAmmoPack": true
+    },
+    {
+      "itemId": "676577166d874f6502106a21",
+      "code": "Flechette",
+      "normalizedCode": "FLECHETTE",
+      "fullName": "20/70 Flechette ammo pack (25 pcs)",
+      "calibreFromFullName": "20 Gauge",
+      "nameMentionsAmmoPack": true
+    },
+    {
+      "itemId": "67657764c832f8c59c016d45",
+      "code": "TSS AP",
+      "normalizedCode": "TSSAP",
+      "fullName": "20/70 TSS Armor Piercing Slug ammo pack (25 pcs)",
+      "calibreFromFullName": "20 Gauge",
+      "nameMentionsAmmoPack": true
+    },
+    {
+      "itemId": "67657773b83469e4f102dc27",
+      "code": "DGS",
+      "normalizedCode": "DGS",
+      "fullName": "20/70 Dangerous Game Slug ammo pack (25 pcs)",
+      "calibreFromFullName": "20 Gauge",
+      "nameMentionsAmmoPack": true
+    },
+    {
+      "itemId": "6768c25aa7b238f14a08d3f6",
+      "code": "M80A1",
+      "normalizedCode": "M80A1",
+      "fullName": "7.62x51mm M80A1",
+      "calibreFromFullName": "7.62x51",
+      "nameMentionsAmmoPack": false
+    },
+    {
+      "itemId": "6769b8e3c1a1466c850658a8",
+      "code": "M80A1",
+      "normalizedCode": "M80A1",
+      "fullName": "7.62x51mm M80A1 ammo pack (20 pcs)",
+      "calibreFromFullName": "7.62x51",
+      "nameMentionsAmmoPack": true
+    },
+    {
+      "itemId": "67d41936f378a36c4706eeb9",
+      "code": "HP",
+      "normalizedCode": "HP",
+      "fullName": ".50 BMG HP",
+      "calibreFromFullName": ".50 BMG",
+      "nameMentionsAmmoPack": false
+    },
+    {
+      "itemId": "67dc212493ce32834b0fa446",
+      "code": "M21",
+      "normalizedCode": "M21",
+      "fullName": ".50 BMG M21",
+      "calibreFromFullName": ".50 BMG",
+      "nameMentionsAmmoPack": false
+    },
+    {
+      "itemId": "67dc255ee3028a8b120efc48",
+      "code": "M33",
+      "normalizedCode": "M33",
+      "fullName": ".50 BMG M33",
+      "calibreFromFullName": ".50 BMG",
+      "nameMentionsAmmoPack": false
+    },
+    {
+      "itemId": "67dc2648ba5b79876906a166",
+      "code": "M903",
+      "normalizedCode": "M903",
+      "fullName": ".50 BMG M903 SLAP",
+      "calibreFromFullName": ".50 BMG",
+      "nameMentionsAmmoPack": false
+    }
+  ],
+  "projectCodesWithoutMatchingDatedFullName": [
+    "LOKT",
+    "ME",
+    "SUBSONIC",
+    "TT995"
+  ],
+  "corroboratingSource": "https://github.com/sp-tarkov/server-csharp/blob/fe74b07c6361e2c6d1532dc21ba1c3b981d88d93/Libraries/SPTarkov.Server.Assets/SPT_Data/database/locales/global/en.json",
+  "corroboratingSourceCompatibleGameVersion": "0.16.9.40743",
+  "userConfirmedValuesSeparateFromDataset": [
+    {
+      "code": "T-45M1",
+      "calibre": "7.62x39",
+      "penetration": 30,
+      "source": "User assertion relayed by task owner; not independently current-source verified"
+    },
+    {
+      "code": "M855A1",
+      "calibre": "5.56x45",
+      "penetration": 44,
+      "source": "User assertion relayed by task owner; not independently current-source verified"
+    },
+    {
+      "code": "BS",
+      "calibre": "5.45x39",
+      "penetration": 54,
+      "source": "User assertion relayed by task owner; not independently current-source verified"
+    },
+    {
+      "code": "BT",
+      "calibre": "5.45x39",
+      "penetration": 37,
+      "source": "User assertion relayed by task owner; not independently current-source verified"
+    },
+    {
+      "code": "BS",
+      "calibre": "7.62x54R",
+      "penetration": 70,
+      "source": "User assertion relayed by task owner; not independently current-source verified"
+    }
+  ],
+  "fullNamePrefixCalibreMappings": [
+    {
+      "prefix": ".300 Blackout ",
+      "calibre": ".300 Blackout"
+    },
+    {
+      "prefix": ".300 Whisper",
+      "calibre": ".300 Blackout"
+    },
+    {
+      "prefix": ".338 Lapua Magnum ",
+      "calibre": ".338 Lapua"
+    },
+    {
+      "prefix": ".357 Magnum ",
+      "calibre": ".357 Magnum"
+    },
+    {
+      "prefix": ".366 TKM ",
+      "calibre": ".366 TKM"
+    },
+    {
+      "prefix": ".45 ACP ",
+      "calibre": ".45 ACP"
+    },
+    {
+      "prefix": ".50 AE ",
+      "calibre": ".50 AE"
+    },
+    {
+      "prefix": ".50 BMG ",
+      "calibre": ".50 BMG"
+    },
+    {
+      "prefix": "12/70 ",
+      "calibre": "12 Gauge"
+    },
+    {
+      "prefix": "20/70 ",
+      "calibre": "20 Gauge"
+    },
+    {
+      "prefix": "23x75mm ",
+      "calibre": "23x75"
+    },
+    {
+      "prefix": "4.6x30mm ",
+      "calibre": "4.6x30"
+    },
+    {
+      "prefix": "5.45x39mm ",
+      "calibre": "5.45x39"
+    },
+    {
+      "prefix": "5.56x45mm ",
+      "calibre": "5.56x45"
+    },
+    {
+      "prefix": "5.7x28mm ",
+      "calibre": "5.7x28"
+    },
+    {
+      "prefix": "6.8x51mm ",
+      "calibre": "6.8x51"
+    },
+    {
+      "prefix": "7.62x25mm ",
+      "calibre": "7.62x25"
+    },
+    {
+      "prefix": "7.62x39mm ",
+      "calibre": "7.62x39"
+    },
+    {
+      "prefix": "7.62x51mm ",
+      "calibre": "7.62x51"
+    },
+    {
+      "prefix": "7.62x54mm R ",
+      "calibre": "7.62x54R"
+    },
+    {
+      "prefix": "9x18mm ",
+      "calibre": "9x18"
+    },
+    {
+      "prefix": "9x19mm ",
+      "calibre": "9x19"
+    },
+    {
+      "prefix": "9x21mm ",
+      "calibre": "9x21"
+    },
+    {
+      "prefix": "9x39mm ",
+      "calibre": "9x39"
+    },
+    {
+      "prefix": "12.7x55mm ",
+      "calibre": "12.7x55"
+    },
+    {
+      "prefix": "12.7x108mm ",
+      "calibre": "12.7x108"
+    }
+  ],
+  "excludedPrefixExamples": [
+    "30x29mm",
+    "40x46mm",
+    "20x1mm"
+  ],
+  "projectCodeUniquenessInDatedLedger": [
+    {
+      "normalizedCode": "50BMG",
+      "calibresInDatedLedger": [
+        "12 Gauge"
+      ],
+      "singleCalibreInDatedLedger": true,
+      "looseNameRecords": 1,
+      "packNameRecords": 1
+    },
+    {
+      "normalizedCode": "525MM",
+      "calibresInDatedLedger": [
+        "12 Gauge"
+      ],
+      "singleCalibreInDatedLedger": true,
+      "looseNameRecords": 1,
+      "packNameRecords": 1
+    },
+    {
+      "normalizedCode": "56MM",
+      "calibresInDatedLedger": [
+        "20 Gauge"
+      ],
+      "singleCalibreInDatedLedger": true,
+      "looseNameRecords": 1,
+      "packNameRecords": 1
+    },
+    {
+      "normalizedCode": "62MM",
+      "calibresInDatedLedger": [
+        "20 Gauge"
+      ],
+      "singleCalibreInDatedLedger": true,
+      "looseNameRecords": 1,
+      "packNameRecords": 1
+    },
+    {
+      "normalizedCode": "73MM",
+      "calibresInDatedLedger": [
+        "20 Gauge"
+      ],
+      "singleCalibreInDatedLedger": true,
+      "looseNameRecords": 1,
+      "packNameRecords": 1
+    },
+    {
+      "normalizedCode": "75MM",
+      "calibresInDatedLedger": [
+        "20 Gauge"
+      ],
+      "singleCalibreInDatedLedger": true,
+      "looseNameRecords": 1,
+      "packNameRecords": 1
+    },
+    {
+      "normalizedCode": "7MM",
+      "calibresInDatedLedger": [
+        "12 Gauge"
+      ],
+      "singleCalibreInDatedLedger": true,
+      "looseNameRecords": 1,
+      "packNameRecords": 1
+    },
+    {
+      "normalizedCode": "7N40",
+      "calibresInDatedLedger": [
+        "5.45x39"
+      ],
+      "singleCalibreInDatedLedger": true,
+      "looseNameRecords": 1,
+      "packNameRecords": 2
+    },
+    {
+      "normalizedCode": "7N42",
+      "calibresInDatedLedger": [
+        "9x21"
+      ],
+      "singleCalibreInDatedLedger": true,
+      "looseNameRecords": 1,
+      "packNameRecords": 1
+    },
+    {
+      "normalizedCode": "7U4",
+      "calibresInDatedLedger": [
+        "9x21"
+      ],
+      "singleCalibreInDatedLedger": true,
+      "looseNameRecords": 1,
+      "packNameRecords": 1
+    },
+    {
+      "normalizedCode": "ACTIONSX",
+      "calibresInDatedLedger": [
+        "4.6x30"
+      ],
+      "singleCalibreInDatedLedger": true,
+      "looseNameRecords": 1,
+      "packNameRecords": 1
+    },
+    {
+      "normalizedCode": "AKBS",
+      "calibresInDatedLedger": [
+        "7.62x25"
+      ],
+      "singleCalibreInDatedLedger": true,
+      "looseNameRecords": 1,
+      "packNameRecords": 1
+    },
+    {
+      "normalizedCode": "AP",
+      "calibresInDatedLedger": [
+        ".300 Blackout",
+        ".338 Lapua",
+        ".45 ACP"
+      ],
+      "singleCalibreInDatedLedger": false,
+      "looseNameRecords": 3,
+      "packNameRecords": 3
+    },
+    {
+      "normalizedCode": "AP20",
+      "calibresInDatedLedger": [
+        "12 Gauge"
+      ],
+      "singleCalibreInDatedLedger": true,
+      "looseNameRecords": 1,
+      "packNameRecords": 1
+    },
+    {
+      "normalizedCode": "AP63",
+      "calibresInDatedLedger": [
+        "9x19"
+      ],
+      "singleCalibreInDatedLedger": true,
+      "looseNameRecords": 1,
+      "packNameRecords": 1
+    },
+    {
+      "normalizedCode": "APM",
+      "calibresInDatedLedger": [
+        ".366 TKM"
+      ],
+      "singleCalibreInDatedLedger": true,
+      "looseNameRecords": 1,
+      "packNameRecords": 1
+    },
+    {
+      "normalizedCode": "APSX",
+      "calibresInDatedLedger": [
+        "4.6x30"
+      ],
+      "singleCalibreInDatedLedger": true,
+      "looseNameRecords": 1,
+      "packNameRecords": 1
+    },
+    {
+      "normalizedCode": "B32",
+      "calibresInDatedLedger": [
+        "12.7x108"
+      ],
+      "singleCalibreInDatedLedger": true,
+      "looseNameRecords": 1,
+      "packNameRecords": 0
+    },
+    {
+      "normalizedCode": "BARRIKADA",
+      "calibresInDatedLedger": [
+        "23x75"
+      ],
+      "singleCalibreInDatedLedger": true,
+      "looseNameRecords": 1,
+      "packNameRecords": 1
+    },
+    {
+      "normalizedCode": "BCPFMJ",
+      "calibresInDatedLedger": [
+        ".300 Blackout",
+        "7.62x51"
+      ],
+      "singleCalibreInDatedLedger": false,
+      "looseNameRecords": 2,
+      "packNameRecords": 1
+    },
+    {
+      "normalizedCode": "BP",
+      "calibresInDatedLedger": [
+        "5.45x39",
+        "7.62x39",
+        "9x39"
+      ],
+      "singleCalibreInDatedLedger": false,
+      "looseNameRecords": 3,
+      "packNameRecords": 6
+    },
+    {
+      "normalizedCode": "BS",
+      "calibresInDatedLedger": [
+        "5.45x39",
+        "7.62x54R"
+      ],
+      "singleCalibreInDatedLedger": false,
+      "looseNameRecords": 2,
+      "packNameRecords": 4
+    },
+    {
+      "normalizedCode": "BT",
+      "calibresInDatedLedger": [
+        "5.45x39",
+        "7.62x54R",
+        "9x21"
+      ],
+      "singleCalibreInDatedLedger": false,
+      "looseNameRecords": 3,
+      "packNameRecords": 5
+    },
+    {
+      "normalizedCode": "BZHT",
+      "calibresInDatedLedger": [
+        "9x18"
+      ],
+      "singleCalibreInDatedLedger": true,
+      "looseNameRecords": 1,
+      "packNameRecords": 2
+    },
+    {
+      "normalizedCode": "BZT44M",
+      "calibresInDatedLedger": [
+        "12.7x108"
+      ],
+      "singleCalibreInDatedLedger": true,
+      "looseNameRecords": 1,
+      "packNameRecords": 0
+    },
+    {
+      "normalizedCode": "CBJ",
+      "calibresInDatedLedger": [
+        ".300 Blackout"
+      ],
+      "singleCalibreInDatedLedger": true,
+      "looseNameRecords": 1,
+      "packNameRecords": 1
+    },
+    {
+      "normalizedCode": "COPPER",
+      "calibresInDatedLedger": [
+        ".50 AE"
+      ],
+      "singleCalibreInDatedLedger": true,
+      "looseNameRecords": 1,
+      "packNameRecords": 1
+    },
+    {
+      "normalizedCode": "CSP",
+      "calibresInDatedLedger": [
+        "12 Gauge"
+      ],
+      "singleCalibreInDatedLedger": true,
+      "looseNameRecords": 1,
+      "packNameRecords": 1
+    },
+    {
+      "normalizedCode": "DEVASTATOR",
+      "calibresInDatedLedger": [
+        "20 Gauge"
+      ],
+      "singleCalibreInDatedLedger": true,
+      "looseNameRecords": 1,
+      "packNameRecords": 1
+    },
+    {
+      "normalizedCode": "DGS",
+      "calibresInDatedLedger": [
+        "20 Gauge"
+      ],
+      "singleCalibreInDatedLedger": true,
+      "looseNameRecords": 1,
+      "packNameRecords": 1
+    },
+    {
+      "normalizedCode": "DUALSABOT",
+      "calibresInDatedLedger": [
+        "12 Gauge"
+      ],
+      "singleCalibreInDatedLedger": true,
+      "looseNameRecords": 1,
+      "packNameRecords": 1
+    },
+    {
+      "normalizedCode": "EKO",
+      "calibresInDatedLedger": [
+        ".366 TKM"
+      ],
+      "singleCalibreInDatedLedger": true,
+      "looseNameRecords": 1,
+      "packNameRecords": 1
+    },
+    {
+      "normalizedCode": "EXPRESS",
+      "calibresInDatedLedger": [
+        "12 Gauge"
+      ],
+      "singleCalibreInDatedLedger": true,
+      "looseNameRecords": 1,
+      "packNameRecords": 1
+    },
+    {
+      "normalizedCode": "FLECHETTE",
+      "calibresInDatedLedger": [
+        "12 Gauge",
+        "20 Gauge"
+      ],
+      "singleCalibreInDatedLedger": false,
+      "looseNameRecords": 2,
+      "packNameRecords": 2
+    },
+    {
+      "normalizedCode": "FMJ",
+      "calibresInDatedLedger": [
+        ".300 Blackout",
+        ".338 Lapua",
+        ".357 Magnum",
+        ".366 TKM",
+        ".45 ACP",
+        ".50 AE",
+        "5.45x39",
+        "5.56x45",
+        "6.8x51",
+        "7.62x39",
+        "7.62x54R",
+        "9x39"
+      ],
+      "singleCalibreInDatedLedger": false,
+      "looseNameRecords": 11,
+      "packNameRecords": 13
+    },
+    {
+      "normalizedCode": "FMJ43",
+      "calibresInDatedLedger": [
+        "7.62x25"
+      ],
+      "singleCalibreInDatedLedger": true,
+      "looseNameRecords": 1,
+      "packNameRecords": 1
+    },
+    {
+      "normalizedCode": "FMJSX",
+      "calibresInDatedLedger": [
+        "4.6x30"
+      ],
+      "singleCalibreInDatedLedger": true,
+      "looseNameRecords": 1,
+      "packNameRecords": 1
+    },
+    {
+      "normalizedCode": "FTX",
+      "calibresInDatedLedger": [
+        "12 Gauge"
+      ],
+      "singleCalibreInDatedLedger": true,
+      "looseNameRecords": 1,
+      "packNameRecords": 1
+    },
+    {
+      "normalizedCode": "GEKSA",
+      "calibresInDatedLedger": [
+        ".366 TKM"
+      ],
+      "singleCalibreInDatedLedger": true,
+      "looseNameRecords": 1,
+      "packNameRecords": 1
+    },
+    {
+      "normalizedCode": "GRIZZLY40",
+      "calibresInDatedLedger": [
+        "12 Gauge"
+      ],
+      "singleCalibreInDatedLedger": true,
+      "looseNameRecords": 1,
+      "packNameRecords": 1
+    },
+    {
+      "normalizedCode": "GT",
+      "calibresInDatedLedger": [
+        "9x19"
+      ],
+      "singleCalibreInDatedLedger": true,
+      "looseNameRecords": 1,
+      "packNameRecords": 1
+    },
+    {
+      "normalizedCode": "HAWKJSP",
+      "calibresInDatedLedger": [
+        ".50 AE"
+      ],
+      "singleCalibreInDatedLedger": true,
+      "looseNameRecords": 1,
+      "packNameRecords": 0
+    },
+    {
+      "normalizedCode": "HP",
+      "calibresInDatedLedger": [
+        ".357 Magnum",
+        ".50 BMG",
+        "5.45x39",
+        "5.56x45",
+        "7.62x39"
+      ],
+      "singleCalibreInDatedLedger": false,
+      "looseNameRecords": 5,
+      "packNameRecords": 5
+    },
+    {
+      "normalizedCode": "HPBT",
+      "calibresInDatedLedger": [
+        "7.62x54R"
+      ],
+      "singleCalibreInDatedLedger": true,
+      "looseNameRecords": 1,
+      "packNameRecords": 1
+    },
+    {
+      "normalizedCode": "HYBRID",
+      "calibresInDatedLedger": [
+        "6.8x51"
+      ],
+      "singleCalibreInDatedLedger": true,
+      "looseNameRecords": 1,
+      "packNameRecords": 1
+    },
+    {
+      "normalizedCode": "HYDRASHOK",
+      "calibresInDatedLedger": [
+        ".45 ACP"
+      ],
+      "singleCalibreInDatedLedger": true,
+      "looseNameRecords": 1,
+      "packNameRecords": 1
+    },
+    {
+      "normalizedCode": "JHP",
+      "calibresInDatedLedger": [
+        ".357 Magnum",
+        ".50 AE"
+      ],
+      "singleCalibreInDatedLedger": false,
+      "looseNameRecords": 2,
+      "packNameRecords": 2
+    },
+    {
+      "normalizedCode": "JSP",
+      "calibresInDatedLedger": [
+        ".50 AE"
+      ],
+      "singleCalibreInDatedLedger": true,
+      "looseNameRecords": 0,
+      "packNameRecords": 1
+    },
+    {
+      "normalizedCode": "JSPSX",
+      "calibresInDatedLedger": [
+        "4.6x30"
+      ],
+      "singleCalibreInDatedLedger": true,
+      "looseNameRecords": 1,
+      "packNameRecords": 1
+    },
+    {
+      "normalizedCode": "L191",
+      "calibresInDatedLedger": [
+        "5.7x28"
+      ],
+      "singleCalibreInDatedLedger": true,
+      "looseNameRecords": 1,
+      "packNameRecords": 1
+    },
+    {
+      "normalizedCode": "LASERMATCH",
+      "calibresInDatedLedger": [
+        ".45 ACP"
+      ],
+      "singleCalibreInDatedLedger": true,
+      "looseNameRecords": 1,
+      "packNameRecords": 1
+    },
+    {
+      "normalizedCode": "LPS",
+      "calibresInDatedLedger": [
+        "7.62x54R"
+      ],
+      "singleCalibreInDatedLedger": true,
+      "looseNameRecords": 1,
+      "packNameRecords": 1
+    },
+    {
+      "normalizedCode": "LRN",
+      "calibresInDatedLedger": [
+        "7.62x25"
+      ],
+      "singleCalibreInDatedLedger": true,
+      "looseNameRecords": 1,
+      "packNameRecords": 1
+    },
+    {
+      "normalizedCode": "LRNPC",
+      "calibresInDatedLedger": [
+        "7.62x25"
+      ],
+      "singleCalibreInDatedLedger": true,
+      "looseNameRecords": 1,
+      "packNameRecords": 1
+    },
+    {
+      "normalizedCode": "LUGERCCI",
+      "calibresInDatedLedger": [
+        "9x19"
+      ],
+      "singleCalibreInDatedLedger": true,
+      "looseNameRecords": 1,
+      "packNameRecords": 1
+    },
+    {
+      "normalizedCode": "M21",
+      "calibresInDatedLedger": [
+        ".50 BMG"
+      ],
+      "singleCalibreInDatedLedger": true,
+      "looseNameRecords": 1,
+      "packNameRecords": 0
+    },
+    {
+      "normalizedCode": "M33",
+      "calibresInDatedLedger": [
+        ".50 BMG"
+      ],
+      "singleCalibreInDatedLedger": true,
+      "looseNameRecords": 1,
+      "packNameRecords": 0
+    },
+    {
+      "normalizedCode": "M61",
+      "calibresInDatedLedger": [
+        "7.62x51"
+      ],
+      "singleCalibreInDatedLedger": true,
+      "looseNameRecords": 1,
+      "packNameRecords": 1
+    },
+    {
+      "normalizedCode": "M62",
+      "calibresInDatedLedger": [
+        ".300 Blackout",
+        "7.62x51"
+      ],
+      "singleCalibreInDatedLedger": false,
+      "looseNameRecords": 2,
+      "packNameRecords": 2
+    },
+    {
+      "normalizedCode": "M80",
+      "calibresInDatedLedger": [
+        "7.62x51"
+      ],
+      "singleCalibreInDatedLedger": true,
+      "looseNameRecords": 1,
+      "packNameRecords": 1
+    },
+    {
+      "normalizedCode": "M80A1",
+      "calibresInDatedLedger": [
+        "7.62x51"
+      ],
+      "singleCalibreInDatedLedger": true,
+      "looseNameRecords": 1,
+      "packNameRecords": 1
+    },
+    {
+      "normalizedCode": "M855",
+      "calibresInDatedLedger": [
+        "5.56x45"
+      ],
+      "singleCalibreInDatedLedger": true,
+      "looseNameRecords": 1,
+      "packNameRecords": 2
+    },
+    {
+      "normalizedCode": "M855A1",
+      "calibresInDatedLedger": [
+        "5.56x45"
+      ],
+      "singleCalibreInDatedLedger": true,
+      "looseNameRecords": 1,
+      "packNameRecords": 2
+    },
+    {
+      "normalizedCode": "M856",
+      "calibresInDatedLedger": [
+        "5.56x45"
+      ],
+      "singleCalibreInDatedLedger": true,
+      "looseNameRecords": 1,
+      "packNameRecords": 2
+    },
+    {
+      "normalizedCode": "M856A1",
+      "calibresInDatedLedger": [
+        "5.56x45"
+      ],
+      "singleCalibreInDatedLedger": true,
+      "looseNameRecords": 1,
+      "packNameRecords": 2
+    },
+    {
+      "normalizedCode": "M882",
+      "calibresInDatedLedger": [
+        "9x19"
+      ],
+      "singleCalibreInDatedLedger": true,
+      "looseNameRecords": 1,
+      "packNameRecords": 1
+    },
+    {
+      "normalizedCode": "M903",
+      "calibresInDatedLedger": [
+        ".50 BMG"
+      ],
+      "singleCalibreInDatedLedger": true,
+      "looseNameRecords": 1,
+      "packNameRecords": 0
+    },
+    {
+      "normalizedCode": "M993",
+      "calibresInDatedLedger": [
+        "7.62x51"
+      ],
+      "singleCalibreInDatedLedger": true,
+      "looseNameRecords": 1,
+      "packNameRecords": 1
+    },
+    {
+      "normalizedCode": "M995",
+      "calibresInDatedLedger": [
+        "5.56x45"
+      ],
+      "singleCalibreInDatedLedger": true,
+      "looseNameRecords": 1,
+      "packNameRecords": 2
+    },
+    {
+      "normalizedCode": "MAGNUM",
+      "calibresInDatedLedger": [
+        "12 Gauge"
+      ],
+      "singleCalibreInDatedLedger": true,
+      "looseNameRecords": 1,
+      "packNameRecords": 1
+    },
+    {
+      "normalizedCode": "MAIAP",
+      "calibresInDatedLedger": [
+        "7.62x39"
+      ],
+      "singleCalibreInDatedLedger": true,
+      "looseNameRecords": 1,
+      "packNameRecords": 1
+    },
+    {
+      "normalizedCode": "P",
+      "calibresInDatedLedger": [
+        "7.62x25",
+        "9x18",
+        "9x21"
+      ],
+      "singleCalibreInDatedLedger": false,
+      "looseNameRecords": 3,
+      "packNameRecords": 4
+    },
+    {
+      "normalizedCode": "PAB9",
+      "calibresInDatedLedger": [
+        "9x39"
+      ],
+      "singleCalibreInDatedLedger": true,
+      "looseNameRecords": 1,
+      "packNameRecords": 1
+    },
+    {
+      "normalizedCode": "PBM",
+      "calibresInDatedLedger": [
+        "9x18"
+      ],
+      "singleCalibreInDatedLedger": true,
+      "looseNameRecords": 1,
+      "packNameRecords": 2
+    },
+    {
+      "normalizedCode": "PBP",
+      "calibresInDatedLedger": [
+        "9x19"
+      ],
+      "singleCalibreInDatedLedger": true,
+      "looseNameRecords": 1,
+      "packNameRecords": 1
+    },
+    {
+      "normalizedCode": "PE",
+      "calibresInDatedLedger": [
+        "9x21"
+      ],
+      "singleCalibreInDatedLedger": true,
+      "looseNameRecords": 1,
+      "packNameRecords": 1
+    },
+    {
+      "normalizedCode": "PIRANHA",
+      "calibresInDatedLedger": [
+        "12 Gauge"
+      ],
+      "singleCalibreInDatedLedger": true,
+      "looseNameRecords": 1,
+      "packNameRecords": 1
+    },
+    {
+      "normalizedCode": "POLEVA3",
+      "calibresInDatedLedger": [
+        "12 Gauge",
+        "20 Gauge"
+      ],
+      "singleCalibreInDatedLedger": false,
+      "looseNameRecords": 2,
+      "packNameRecords": 2
+    },
+    {
+      "normalizedCode": "POLEVA6U",
+      "calibresInDatedLedger": [
+        "12 Gauge",
+        "20 Gauge"
+      ],
+      "singleCalibreInDatedLedger": false,
+      "looseNameRecords": 2,
+      "packNameRecords": 2
+    },
+    {
+      "normalizedCode": "PP",
+      "calibresInDatedLedger": [
+        "5.45x39",
+        "7.62x39"
+      ],
+      "singleCalibreInDatedLedger": false,
+      "looseNameRecords": 2,
+      "packNameRecords": 4
+    },
+    {
+      "normalizedCode": "PPBS",
+      "calibresInDatedLedger": [
+        "5.45x39"
+      ],
+      "singleCalibreInDatedLedger": true,
+      "looseNameRecords": 1,
+      "packNameRecords": 2
+    },
+    {
+      "normalizedCode": "PPE",
+      "calibresInDatedLedger": [
+        "9x18"
+      ],
+      "singleCalibreInDatedLedger": true,
+      "looseNameRecords": 1,
+      "packNameRecords": 2
+    },
+    {
+      "normalizedCode": "PPT",
+      "calibresInDatedLedger": [
+        "9x18"
+      ],
+      "singleCalibreInDatedLedger": true,
+      "looseNameRecords": 1,
+      "packNameRecords": 2
+    },
+    {
+      "normalizedCode": "PRS",
+      "calibresInDatedLedger": [
+        "5.45x39",
+        "9x18"
+      ],
+      "singleCalibreInDatedLedger": false,
+      "looseNameRecords": 2,
+      "packNameRecords": 5
+    },
+    {
+      "normalizedCode": "PS",
+      "calibresInDatedLedger": [
+        "5.45x39",
+        "7.62x39",
+        "7.62x54R",
+        "9x21"
+      ],
+      "singleCalibreInDatedLedger": false,
+      "looseNameRecords": 4,
+      "packNameRecords": 6
+    },
+    {
+      "normalizedCode": "PS12",
+      "calibresInDatedLedger": [
+        "12.7x55"
+      ],
+      "singleCalibreInDatedLedger": true,
+      "looseNameRecords": 1,
+      "packNameRecords": 1
+    },
+    {
+      "normalizedCode": "PS12A",
+      "calibresInDatedLedger": [
+        "12.7x55"
+      ],
+      "singleCalibreInDatedLedger": true,
+      "looseNameRecords": 1,
+      "packNameRecords": 1
+    },
+    {
+      "normalizedCode": "PS12B",
+      "calibresInDatedLedger": [
+        "12.7x55"
+      ],
+      "singleCalibreInDatedLedger": true,
+      "looseNameRecords": 2,
+      "packNameRecords": 0
+    },
+    {
+      "normalizedCode": "PSO",
+      "calibresInDatedLedger": [
+        "9x18",
+        "9x19"
+      ],
+      "singleCalibreInDatedLedger": false,
+      "looseNameRecords": 2,
+      "packNameRecords": 3
+    },
+    {
+      "normalizedCode": "PSPPO",
+      "calibresInDatedLedger": [
+        "9x18"
+      ],
+      "singleCalibreInDatedLedger": true,
+      "looseNameRecords": 1,
+      "packNameRecords": 2
+    },
+    {
+      "normalizedCode": "PST",
+      "calibresInDatedLedger": [
+        "7.62x25",
+        "9x18",
+        "9x19"
+      ],
+      "singleCalibreInDatedLedger": false,
+      "looseNameRecords": 3,
+      "packNameRecords": 5
+    },
+    {
+      "normalizedCode": "PSTM",
+      "calibresInDatedLedger": [
+        "9x18"
+      ],
+      "singleCalibreInDatedLedger": true,
+      "looseNameRecords": 1,
+      "packNameRecords": 2
+    },
+    {
+      "normalizedCode": "PSV",
+      "calibresInDatedLedger": [
+        "9x18"
+      ],
+      "singleCalibreInDatedLedger": true,
+      "looseNameRecords": 1,
+      "packNameRecords": 2
+    },
+    {
+      "normalizedCode": "PT",
+      "calibresInDatedLedger": [
+        "7.62x25"
+      ],
+      "singleCalibreInDatedLedger": true,
+      "looseNameRecords": 1,
+      "packNameRecords": 1
+    },
+    {
+      "normalizedCode": "QUAKEMAKER",
+      "calibresInDatedLedger": [
+        "9x19"
+      ],
+      "singleCalibreInDatedLedger": true,
+      "looseNameRecords": 1,
+      "packNameRecords": 1
+    },
+    {
+      "normalizedCode": "R37F",
+      "calibresInDatedLedger": [
+        "5.7x28"
+      ],
+      "singleCalibreInDatedLedger": true,
+      "looseNameRecords": 1,
+      "packNameRecords": 1
+    },
+    {
+      "normalizedCode": "R37X",
+      "calibresInDatedLedger": [
+        "5.7x28"
+      ],
+      "singleCalibreInDatedLedger": true,
+      "looseNameRecords": 1,
+      "packNameRecords": 1
+    },
+    {
+      "normalizedCode": "RG028",
+      "calibresInDatedLedger": [
+        "9x18"
+      ],
+      "singleCalibreInDatedLedger": true,
+      "looseNameRecords": 1,
+      "packNameRecords": 2
+    },
+    {
+      "normalizedCode": "RIP",
+      "calibresInDatedLedger": [
+        ".45 ACP",
+        "12 Gauge",
+        "9x19"
+      ],
+      "singleCalibreInDatedLedger": false,
+      "looseNameRecords": 3,
+      "packNameRecords": 3
+    },
+    {
+      "normalizedCode": "RRLP",
+      "calibresInDatedLedger": [
+        "5.56x45"
+      ],
+      "singleCalibreInDatedLedger": true,
+      "looseNameRecords": 1,
+      "packNameRecords": 2
+    },
+    {
+      "normalizedCode": "SB193",
+      "calibresInDatedLedger": [
+        "5.7x28"
+      ],
+      "singleCalibreInDatedLedger": true,
+      "looseNameRecords": 1,
+      "packNameRecords": 1
+    },
+    {
+      "normalizedCode": "SFORMANCE",
+      "calibresInDatedLedger": [
+        "12 Gauge"
+      ],
+      "singleCalibreInDatedLedger": true,
+      "looseNameRecords": 1,
+      "packNameRecords": 1
+    },
+    {
+      "normalizedCode": "SHRAP10",
+      "calibresInDatedLedger": [
+        "23x75"
+      ],
+      "singleCalibreInDatedLedger": true,
+      "looseNameRecords": 1,
+      "packNameRecords": 1
+    },
+    {
+      "normalizedCode": "SHRAP25",
+      "calibresInDatedLedger": [
+        "23x75"
+      ],
+      "singleCalibreInDatedLedger": true,
+      "looseNameRecords": 1,
+      "packNameRecords": 1
+    },
+    {
+      "normalizedCode": "SLUG",
+      "calibresInDatedLedger": [
+        "12 Gauge"
+      ],
+      "singleCalibreInDatedLedger": true,
+      "looseNameRecords": 1,
+      "packNameRecords": 1
+    },
+    {
+      "normalizedCode": "SNB",
+      "calibresInDatedLedger": [
+        "7.62x54R"
+      ],
+      "singleCalibreInDatedLedger": true,
+      "looseNameRecords": 1,
+      "packNameRecords": 1
+    },
+    {
+      "normalizedCode": "SOST",
+      "calibresInDatedLedger": [
+        "5.56x45"
+      ],
+      "singleCalibreInDatedLedger": true,
+      "looseNameRecords": 1,
+      "packNameRecords": 2
+    },
+    {
+      "normalizedCode": "SP",
+      "calibresInDatedLedger": [
+        ".357 Magnum",
+        "5.45x39",
+        "7.62x39"
+      ],
+      "singleCalibreInDatedLedger": false,
+      "looseNameRecords": 3,
+      "packNameRecords": 3
+    },
+    {
+      "normalizedCode": "SP5",
+      "calibresInDatedLedger": [
+        "9x39"
+      ],
+      "singleCalibreInDatedLedger": true,
+      "looseNameRecords": 1,
+      "packNameRecords": 1
+    },
+    {
+      "normalizedCode": "SP6",
+      "calibresInDatedLedger": [
+        "9x39"
+      ],
+      "singleCalibreInDatedLedger": true,
+      "looseNameRecords": 1,
+      "packNameRecords": 1
+    },
+    {
+      "normalizedCode": "SP7",
+      "calibresInDatedLedger": [
+        "9x18"
+      ],
+      "singleCalibreInDatedLedger": true,
+      "looseNameRecords": 1,
+      "packNameRecords": 2
+    },
+    {
+      "normalizedCode": "SP8",
+      "calibresInDatedLedger": [
+        "9x18"
+      ],
+      "singleCalibreInDatedLedger": true,
+      "looseNameRecords": 1,
+      "packNameRecords": 2
+    },
+    {
+      "normalizedCode": "SPBT",
+      "calibresInDatedLedger": [
+        "7.62x54R"
+      ],
+      "singleCalibreInDatedLedger": true,
+      "looseNameRecords": 1,
+      "packNameRecords": 1
+    },
+    {
+      "normalizedCode": "SPP",
+      "calibresInDatedLedger": [
+        "9x39"
+      ],
+      "singleCalibreInDatedLedger": true,
+      "looseNameRecords": 1,
+      "packNameRecords": 2
+    },
+    {
+      "normalizedCode": "SS190",
+      "calibresInDatedLedger": [
+        "5.7x28"
+      ],
+      "singleCalibreInDatedLedger": true,
+      "looseNameRecords": 1,
+      "packNameRecords": 1
+    },
+    {
+      "normalizedCode": "SS197SR",
+      "calibresInDatedLedger": [
+        "5.7x28"
+      ],
+      "singleCalibreInDatedLedger": true,
+      "looseNameRecords": 1,
+      "packNameRecords": 1
+    },
+    {
+      "normalizedCode": "SS198LF",
+      "calibresInDatedLedger": [
+        "5.7x28"
+      ],
+      "singleCalibreInDatedLedger": true,
+      "looseNameRecords": 1,
+      "packNameRecords": 1
+    },
+    {
+      "normalizedCode": "SSAAP",
+      "calibresInDatedLedger": [
+        "5.56x45"
+      ],
+      "singleCalibreInDatedLedger": true,
+      "looseNameRecords": 1,
+      "packNameRecords": 2
+    },
+    {
+      "normalizedCode": "STAR",
+      "calibresInDatedLedger": [
+        "20 Gauge"
+      ],
+      "singleCalibreInDatedLedger": true,
+      "looseNameRecords": 1,
+      "packNameRecords": 1
+    },
+    {
+      "normalizedCode": "SUBSONICSX",
+      "calibresInDatedLedger": [
+        "4.6x30"
+      ],
+      "singleCalibreInDatedLedger": true,
+      "looseNameRecords": 1,
+      "packNameRecords": 1
+    },
+    {
+      "normalizedCode": "T",
+      "calibresInDatedLedger": [
+        "5.45x39"
+      ],
+      "singleCalibreInDatedLedger": true,
+      "looseNameRecords": 1,
+      "packNameRecords": 3
+    },
+    {
+      "normalizedCode": "T45M1",
+      "calibresInDatedLedger": [
+        "7.62x39"
+      ],
+      "singleCalibreInDatedLedger": true,
+      "looseNameRecords": 1,
+      "packNameRecords": 1
+    },
+    {
+      "normalizedCode": "T46M",
+      "calibresInDatedLedger": [
+        "7.62x54R"
+      ],
+      "singleCalibreInDatedLedger": true,
+      "looseNameRecords": 1,
+      "packNameRecords": 1
+    },
+    {
+      "normalizedCode": "TACX",
+      "calibresInDatedLedger": [
+        ".338 Lapua"
+      ],
+      "singleCalibreInDatedLedger": true,
+      "looseNameRecords": 1,
+      "packNameRecords": 1
+    },
+    {
+      "normalizedCode": "TCWSP",
+      "calibresInDatedLedger": [
+        "7.62x51"
+      ],
+      "singleCalibreInDatedLedger": true,
+      "looseNameRecords": 1,
+      "packNameRecords": 1
+    },
+    {
+      "normalizedCode": "TSSAP",
+      "calibresInDatedLedger": [
+        "20 Gauge"
+      ],
+      "singleCalibreInDatedLedger": true,
+      "looseNameRecords": 1,
+      "packNameRecords": 1
+    },
+    {
+      "normalizedCode": "UCW",
+      "calibresInDatedLedger": [
+        ".338 Lapua"
+      ],
+      "singleCalibreInDatedLedger": true,
+      "looseNameRecords": 1,
+      "packNameRecords": 1
+    },
+    {
+      "normalizedCode": "ULTRANOSLER",
+      "calibresInDatedLedger": [
+        "7.62x51"
+      ],
+      "singleCalibreInDatedLedger": true,
+      "looseNameRecords": 1,
+      "packNameRecords": 1
+    },
+    {
+      "normalizedCode": "US",
+      "calibresInDatedLedger": [
+        "5.45x39",
+        "7.62x39"
+      ],
+      "singleCalibreInDatedLedger": false,
+      "looseNameRecords": 2,
+      "packNameRecords": 4
+    },
+    {
+      "normalizedCode": "VMAX",
+      "calibresInDatedLedger": [
+        ".300 Blackout"
+      ],
+      "singleCalibreInDatedLedger": true,
+      "looseNameRecords": 1,
+      "packNameRecords": 1
+    },
+    {
+      "normalizedCode": "VOLNAR",
+      "calibresInDatedLedger": [
+        "23x75"
+      ],
+      "singleCalibreInDatedLedger": true,
+      "looseNameRecords": 1,
+      "packNameRecords": 0
+    },
+    {
+      "normalizedCode": "WARMAGE",
+      "calibresInDatedLedger": [
+        "5.56x45"
+      ],
+      "singleCalibreInDatedLedger": true,
+      "looseNameRecords": 1,
+      "packNameRecords": 1
+    },
+    {
+      "normalizedCode": "WHISPER",
+      "calibresInDatedLedger": [
+        ".300 Blackout"
+      ],
+      "singleCalibreInDatedLedger": true,
+      "looseNameRecords": 1,
+      "packNameRecords": 1
+    },
+    {
+      "normalizedCode": "ZVEZDA",
+      "calibresInDatedLedger": [
+        "23x75"
+      ],
+      "singleCalibreInDatedLedger": true,
+      "looseNameRecords": 1,
+      "packNameRecords": 1
+    }
+  ],
+  "recordCount": 388
+}

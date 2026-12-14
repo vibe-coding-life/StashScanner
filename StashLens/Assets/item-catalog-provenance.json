@@ -1,0 +1,19 @@
+{
+  "RetrievedAt": "2026-11-17T12:57:00.7427516+00:00",
+  "Mode": "PvP regular",
+  "Items": 5497,
+  "MarketQuotes": 3556,
+  "Sources": [
+    {
+      "Url": "https://json.tarkov.dev/regular/items",
+      "Sha256": "40d362ba97dc2eab614ed5f9b38e78826d407e9d039ebda1bcefbf6c9a190bb8",
+      "Bytes": 17347961
+    },
+    {
+      "Url": "https://json.tarkov.dev/regular/items_en",
+      "Sha256": "9ecbf3b43f891e09c571166b4e416ccdc4194b3f91a4ad4300f3b123452fe352",
+      "Bytes": 1703260
+    }
+  ],
+  "Notes": "Canonical IDs and English names. Unavailable and noFlea quotes are absent; highest priceRUB trader quote; base-item estimates only. One provider entry excluded for invalid item geometry."
+}

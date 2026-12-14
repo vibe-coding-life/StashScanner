@@ -1,0 +1,60 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <PropertyGroup>
+    <OutputType>WinExe</OutputType>
+    <TargetFramework>net10.0-windows</TargetFramework>
+    <UseWPF>true</UseWPF>
+    <UseWindowsForms>true</UseWindowsForms>
+    <Nullable>enable</Nullable>
+    <ImplicitUsings>disable</ImplicitUsings>
+    <EnableWindowsTargeting>true</EnableWindowsTargeting>
+    <ApplicationManifest>app.manifest</ApplicationManifest>
+    <ApplicationIcon Condition="Exists('Assets\app.ico')">Assets\app.ico</ApplicationIcon>
+    <Product>StashScanner</Product>
+    <AssemblyName>$(Product)</AssemblyName>
+    <AssemblyTitle>$(Product)</AssemblyTitle>
+    <Version>0.3.0-preview.40</Version>
+    <SelfContained>false</SelfContained>
+    <PlatformTarget>x64</PlatformTarget>
+    <SatelliteResourceLanguages>en</SatelliteResourceLanguages>
+    <RootNamespace>StashLens</RootNamespace>
+  </PropertyGroup>
+  <ItemGroup>
+    <Resource Include="Assets\Fonts\**\*.ttf" />
+    <Resource Include="Assets\Theme\charcoal.png" />
+    <Resource Include="Assets\Theme\stashscanner-banner.png" />
+    <Resource Include="Assets\CollectorIcons\*.png" />
+    <Content Include="Assets\Fonts\OFL.txt" CopyToOutputDirectory="Always" CopyToPublishDirectory="Always" />
+    <ProjectReference Include="..\StashLens.Core\StashLens.Core.csproj" />
+    <Compile Remove="Models\AmmoCatalog.cs" />
+    <PackageReference Include="Tesseract" Version="5.2.0" />
+    <PackageReference Include="OpenCvSharp4.Extensions" Version="4.9.0.20240103" />
+    <PackageReference Include="OpenCvSharp4.Windows" Version="4.9.0.20240103" />
+  </ItemGroup>
+  <ItemGroup>
+    <Content Include="..\scripts\Start-StashScanner.cmd" Link="Start-StashScanner.cmd" CopyToOutputDirectory="Always" CopyToPublishDirectory="Always" />
+    <Content Include="..\RUNTIME_REQUIREMENTS.md" Link="RUNTIME_REQUIREMENTS.md" CopyToOutputDirectory="Always" CopyToPublishDirectory="Always" />
+    <Content Include="..\STARTUP_HELP.md" Link="STARTUP_HELP.md" CopyToOutputDirectory="Always" CopyToPublishDirectory="Always" />
+    <Content Include="Assets\AmmoArtwork\**\*" CopyToOutputDirectory="Always" CopyToPublishDirectory="Always" />
+    <Content Include="Assets\AmmoLibrary\**\*" CopyToOutputDirectory="Always" CopyToPublishDirectory="Always" />
+    <Content Include="tessdata\market\**\*" CopyToOutputDirectory="Always" CopyToPublishDirectory="Always" />
+    <Content Include="tessdata\eng.traineddata" CopyToOutputDirectory="Always" CopyToPublishDirectory="Always" />
+    <Content Include="Assets\ammo-pack-data.json" CopyToOutputDirectory="Always" CopyToPublishDirectory="Always" />
+    <Content Include="Assets\item-catalog-provenance.json" CopyToOutputDirectory="Always" CopyToPublishDirectory="Always" />
+    <Content Include="Assets\ThirdParty\OpenCV-LICENSE.txt" CopyToOutputDirectory="Always" CopyToPublishDirectory="Always" />
+    <Content Include="Assets\ThirdParty\OpenCvSharp-LICENSE.txt" CopyToOutputDirectory="Always" CopyToPublishDirectory="Always" />
+    <Content Include="Assets\ThirdParty\NOTICES.md" CopyToOutputDirectory="Always" CopyToPublishDirectory="Always" />
+    <Content Include="Assets\item-catalog.json" CopyToOutputDirectory="Always" CopyToPublishDirectory="Always" />
+    <Content Include="Assets\collector-items.json" CopyToOutputDirectory="Always" CopyToPublishDirectory="Always" />
+    <Content Include="Assets\kappa-tasks.json" CopyToOutputDirectory="Always" CopyToPublishDirectory="Always" />
+    <Content Include="Assets\ammo-data.json" CopyToOutputDirectory="Always" CopyToPublishDirectory="Always" />
+    <Content Include="Assets\inventory-font.json" CopyToOutputDirectory="Always" CopyToPublishDirectory="Always" Condition="Exists('Assets\inventory-font.json')" />
+    <Content Include="Assets\ammo-data-provenance.json" CopyToOutputDirectory="Always" CopyToPublishDirectory="Always" Condition="Exists('Assets\ammo-data-provenance.json')" />
+    <Content Include="Assets\canonical-identities.json" CopyToOutputDirectory="Always" CopyToPublishDirectory="Always" />
+    <Content Include="Assets\ThirdParty\SkiaSharp-LICENSE.txt" CopyToOutputDirectory="Always" CopyToPublishDirectory="Always" />
+    <Content Include="Assets\ThirdParty\SkiaSharp-THIRD-PARTY-NOTICES.txt" CopyToOutputDirectory="Always" CopyToPublishDirectory="Always" />
+    <Content Include="Assets\icon-references.json" CopyToOutputDirectory="Always" CopyToPublishDirectory="Always" Condition="Exists('Assets\icon-references.json')" />
+    <Content Include="Assets\verified-fixture-references.json" CopyToOutputDirectory="Always" CopyToPublishDirectory="Always" Condition="Exists('Assets\verified-fixture-references.json')" />
+    <Content Include="Assets\app-logo.png" CopyToOutputDirectory="Always" CopyToPublishDirectory="Always" Condition="Exists('Assets\app-logo.png')" />
+    <Content Include="Assets\app.ico" CopyToOutputDirectory="Always" CopyToPublishDirectory="Always" Condition="Exists('Assets\app.ico')" />
+  </ItemGroup>
+</Project>

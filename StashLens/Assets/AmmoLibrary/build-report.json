@@ -1,0 +1,18 @@
+{
+  "Schema": 1,
+  "CapturedAt": "2026-11-14T11:59:28.07722+00:00",
+  "GeneratedAt": "2026-11-14T12:57:44.1593177+00:00",
+  "RoundIdentities": 200,
+  "PacketIdentities": 223,
+  "BallisticRounds": 185,
+  "GridReferences": 422,
+  "MaskedReferences": 199,
+  "PreviewImages": 1019,
+  "GridFailures": [
+    "6a60f36fb3d057447a095aee: unsupported or conflicting grid-image metadata"
+  ],
+  "MaskedFailures": [
+    "6a60f36fb3d057447a095aee: unsupported or conflicting alpha-image metadata"
+  ],
+  "Sources": "Actual public metadata and downloaded image bytes; source photographs are not independent recognition evaluation."
+}

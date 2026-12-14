@@ -1,0 +1,6 @@
+# Fixture proofs also bind scripts and JSON; preserve their LF bytes on Windows.
+* text=auto eol=lf
+# Library manifests bind original bytes, including encoded images and raw facts.
+/StashLens/Assets/AmmoLibrary/** -text
+# Preserve the distributed SkiaSharp notice bytes.
+/StashLens/Assets/ThirdParty/SkiaSharp-*.txt -text

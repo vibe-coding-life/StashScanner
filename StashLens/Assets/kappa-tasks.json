@@ -1,0 +1,27 @@
+{
+  "CheckedOn": "2026-12-12",
+  "Requirements": [
+    {"Id": "collector-level-42", "Name": "Reach character level 42"},
+    {"Id": "6a552c67118a7958b0339fca", "Name": "Reach +3.00 Fence reputation (scav karma)"},
+    {"Id": "6a552c792d8ced290458dacc", "Name": "Reach loyalty level 4 with Jaeger"},
+    {"Id": "6a552c6ff325376a526f528e", "Name": "Reach loyalty level 4 with Mechanic"},
+    {"Id": "6a552c5b974e6f0a98cef376", "Name": "Reach loyalty level 4 with Peacekeeper"},
+    {"Id": "6a552c52a13900d21718b522", "Name": "Reach loyalty level 4 with Prapor"},
+    {"Id": "6a552c8da87dcb0bb0ceedfb", "Name": "Reach loyalty level 4 with Ragman"},
+    {"Id": "6a552c8343985b961d575fb3", "Name": "Reach loyalty level 4 with Skier"},
+    {"Id": "6a552c46cce29d763cdb839d", "Name": "Reach loyalty level 4 with Therapist"}
+  ],
+  "Tasks": [
+    {"Id": "5979f9ba86f7740f6c3fe9f2", "Name": "Chemical - Part 1", "Trader": "Skier"},
+    {"Id": "597a0b2986f77426d66c0633", "Name": "Chemical - Part 2", "Trader": "Skier"},
+    {"Id": "597a0e5786f77426d66c0636", "Name": "Chemical - Part 3", "Trader": "Skier"},
+    {"Id": "5ae4495086f77443c122bc40", "Name": "Sew it Good - Part 1", "Trader": "Ragman"},
+    {"Id": "5ae4497b86f7744cf402ed00", "Name": "Sew it Good - Part 2", "Trader": "Ragman"},
+    {"Id": "5c0bde0986f77479cf22c2f8", "Name": "Shooter Born in Heaven", "Trader": "Mechanic"},
+    {"Id": "5bc4776586f774512d07cf05", "Name": "The Tarkov Shooter - Part 1", "Trader": "Jaeger"},
+    {"Id": "5bc479e586f7747f376c7da3", "Name": "The Tarkov Shooter - Part 2", "Trader": "Jaeger"},
+    {"Id": "5bc47dbf86f7741ee74e93b9", "Name": "The Tarkov Shooter - Part 3", "Trader": "Jaeger"},
+    {"Id": "5bc480a686f7741af0342e29", "Name": "The Tarkov Shooter - Part 4", "Trader": "Jaeger"},
+    {"Id": "5c51aac186f77432ea65c552", "Name": "Collector", "Trader": "Fence"}
+  ]
+}
