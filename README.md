@@ -10,9 +10,9 @@ StashScanner is a Windows companion for Escape from Tarkov. It reads your game s
 
 | Download | Contents |
 | --- | --- |
-| [Windows x64 ZIP](https://github.com/vibe-coding-life/StashScanner/releases/download/v0.3.0-preview.41/StashScanner-Windows-x64.zip) | Latest build, v0.3.0-preview.41. Includes the executable, its DLLs and the .NET Desktop Runtime. |
-| [Source ZIP](https://github.com/vibe-coding-life/StashScanner/archive/refs/tags/v0.3.0-preview.41.zip) | Source files for the same version, available for inspection. |
-| [Release notes and SHA-256 checksum](https://github.com/vibe-coding-life/StashScanner/releases/tag/v0.3.0-preview.41) | Build details and the checksum for verifying the Windows ZIP. |
+| [Windows x64 ZIP](https://github.com/vibe-coding-life/StashScanner/releases/download/v0.3.0-preview.42/StashScanner-Windows-x64.zip) | Latest build, v0.3.0-preview.42. Includes the executable, its DLLs and the .NET Desktop Runtime. |
+| [Source ZIP](https://github.com/vibe-coding-life/StashScanner/archive/refs/tags/v0.3.0-preview.42.zip) | Source files for the same version, available for inspection. |
+| [Release notes and SHA-256 checksum](https://github.com/vibe-coding-life/StashScanner/releases/tag/v0.3.0-preview.42) | Build details and the checksum for verifying the Windows ZIP. |
 
 Extract the entire Windows ZIP, then run `StashScanner.exe` from the extracted folder. Keep the `runtimes` folder and DLLs beside it. The app runs as a normal Windows user. [Windows setup](https://stashscanner.com/windows-setup.html) · [Startup help](STARTUP_HELP.md)
 
