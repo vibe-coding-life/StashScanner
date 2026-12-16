@@ -12,6 +12,7 @@ using StashLens.Services;
 using Color = System.Windows.Media.Color;
 using Drawing = System.Drawing;
 using SolidColorBrush = System.Windows.Media.SolidColorBrush;
+using TranslateTransform = System.Windows.Media.TranslateTransform;
 
 namespace StashLens;
 
@@ -119,7 +120,7 @@ public partial class MainWindow
                 && NameColour(phoneName) == Color.FromRgb(245, 179, 106)
                 && KappaSummary.Text == "2/44 found · 41 needed · 1 to check" && CollectedLast(),
                 "A possible match stays orange and unticked above found items");
-            CheckKappaQuickOverlay(eggName, phoneName, require);
+            await CheckKappaQuickOverlayAsync(eggName, phoneName, directory, require);
             ApplyCollectorScan(result);
             require(_collectorProgress is { Seen.Length: 2, Possible.Length: 1 },
                 "Rescanning the same stash preserves unique confirmed and possible IDs");
@@ -201,7 +202,7 @@ public partial class MainWindow
         }
     }
 
-    private void CheckKappaQuickOverlay(string found, string possible, Action<bool, string> require)
+    private async Task CheckKappaQuickOverlayAsync(string found, string possible, string directory, Action<bool, string> require)
     {
         var area = System.Windows.Forms.Screen.FromHandle(_handle).WorkingArea;
         int? previousX = _settings.KappaOverlayX, previousY = _settings.KappaOverlayY;
@@ -225,6 +226,20 @@ public partial class MainWindow
                 && AppSettings.Load().KappaOverlayX == area.Left + 16 && AppSettings.Load().KappaOverlayY == area.Top + 16,
                 "The quick checklist restores its saved position within the monitor work area");
 
+            var track = Descendants(overlay).OfType<StackPanel>().Single(panel => panel.RenderTransform is TranslateTransform);
+            var offset = (TranslateTransform)track.RenderTransform;
+            double fullWidth = overlay.ActualWidth;
+            require(overlay.ActualHeight <= 26.5 && fullWidth <= 640.5 && track.Parent is Grid { ClipToBounds: true },
+                "The quick checklist fits in a single clipped line");
+            double start = offset.X;
+            await Task.Delay(300);
+            require(offset.X < start, "The remaining names scroll across the visible Kappa strip");
+
+            overlay.SetItems(false, [("Cord", false)]);
+            require(overlay.ActualWidth < fullWidth / 2 && offset.X == 0,
+                "A short Kappa list shrinks to its text and stops scrolling");
+            RefreshKappaOverlay();
+
             KappaMoveOverlayButton.RaiseEvent(new RoutedEventArgs(Button.ClickEvent));
             require(overlay.IsHitTestVisible && (Native.GetExtendedStyle(handle).ToInt64() & clickThrough) == 0,
                 "Move overlay enables dragging on the visible checklist");
@@ -232,6 +247,7 @@ public partial class MainWindow
             require(!overlay.IsVisible && !overlay.IsHitTestVisible, "The shortcut hides the checklist and exits move mode");
             PressShortcut();
             require(overlay.IsVisible && !overlay.IsHitTestVisible, "The shortcut reopens the checklist in click-through mode");
+            RenderWindow(overlay, directory, "kappa-overlay-strip.png", overlay.ActualWidth, overlay.ActualHeight);
 
             void PressShortcut()
             {

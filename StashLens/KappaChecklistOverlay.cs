@@ -4,6 +4,7 @@ using System.Windows.Documents;
 using System.Windows.Input;
 using System.Windows.Interop;
 using System.Windows.Media;
+using System.Windows.Media.Animation;
 using StashLens.Services;
 using Drawing = System.Drawing;
 using Forms = System.Windows.Forms;
@@ -12,11 +13,30 @@ namespace StashLens;
 
 internal sealed class KappaChecklistOverlay : Window
 {
-    private const double PanelWidth = 490;
-    private readonly TextBlock _heading = new() { FontWeight = FontWeights.Bold, FontSize = 18 };
-    private readonly TextBlock _moveHint = new() { Text = "Drag to position", FontSize = 14, Visibility = Visibility.Collapsed };
-    private readonly TextBlock _left = new() { FontSize = 16, TextWrapping = TextWrapping.Wrap, Margin = new Thickness(0, 0, 8, 0) };
-    private readonly TextBlock _right = new() { FontSize = 16, TextWrapping = TextWrapping.Wrap };
+    private const double StripHeight = 26;
+    private const double MaximumWidth = 640;
+    private const double SidePadding = 8;
+    private const double RepeatGap = 28;
+    private const double ScrollSpeed = 28;
+    private readonly TextBlock _heading = new()
+    {
+        FontWeight = FontWeights.Bold, FontSize = 12, VerticalAlignment = VerticalAlignment.Center,
+        Margin = new Thickness(0, 0, 10, 0)
+    };
+    private readonly TextBlock _moveHint = new()
+    {
+        Text = "Drag to position", FontSize = 12, VerticalAlignment = VerticalAlignment.Center,
+        Margin = new Thickness(10, 0, 0, 0), Visibility = Visibility.Collapsed
+    };
+    private readonly TextBlock _names = new() { FontSize = 13 };
+    private readonly TextBlock _repeatedNames = new()
+    {
+        FontSize = 13, Margin = new Thickness(RepeatGap, 0, 0, 0), Visibility = Visibility.Collapsed
+    };
+    private readonly Grid _viewport = new() { ClipToBounds = true };
+    private readonly TranslateTransform _offset = new();
+    private (string Name, bool NeedsCheck)[] _items = [];
+    private double _scrollDistance;
     private readonly Action<int, int> _moved;
     private nint Handle => new WindowInteropHelper(this).Handle;
 
@@ -24,8 +44,8 @@ internal sealed class KappaChecklistOverlay : Window
     {
         _moved = moved;
         Title = $"{AppBranding.DisplayName} Kappa checklist";
-        Width = PanelWidth;
-        SizeToContent = SizeToContent.Height;
+        Width = MaximumWidth;
+        Height = StripHeight;
         WindowStartupLocation = WindowStartupLocation.Manual;
         WindowStyle = WindowStyle.None;
         ResizeMode = ResizeMode.NoResize;
@@ -37,26 +57,31 @@ internal sealed class KappaChecklistOverlay : Window
         Background = Brushes.Transparent;
         _heading.Foreground = AppTheme.KappaAccent;
         _moveHint.Foreground = AppTheme.Muted;
-        var columns = new Grid { Margin = new Thickness(0, 7, 0, 0) };
-        columns.ColumnDefinitions.Add(new ColumnDefinition());
-        columns.ColumnDefinitions.Add(new ColumnDefinition());
-        Grid.SetColumn(_right, 1);
-        columns.Children.Add(_left);
-        columns.Children.Add(_right);
-        var content = new StackPanel();
-        content.Children.Add(_heading);
-        content.Children.Add(_moveHint);
-        content.Children.Add(columns);
-        Content = new Viewbox
+        var scrollingLine = new StackPanel
         {
-            StretchDirection = StretchDirection.DownOnly,
-            Child = new Border
-            {
-                Width = PanelWidth, Background = new SolidColorBrush(Color.FromArgb(238, 22, 27, 23)),
-                BorderBrush = new SolidColorBrush(Color.FromRgb(111, 122, 105)),
-                BorderThickness = new Thickness(1), Padding = new Thickness(12, 8, 12, 10), Child = content
-            }
+            Orientation = Orientation.Horizontal, HorizontalAlignment = HorizontalAlignment.Left,
+            VerticalAlignment = VerticalAlignment.Center, RenderTransform = _offset
         };
+        scrollingLine.Children.Add(_names);
+        scrollingLine.Children.Add(_repeatedNames);
+        _viewport.Children.Add(scrollingLine);
+
+        var strip = new Grid();
+        strip.ColumnDefinitions.Add(new ColumnDefinition { Width = GridLength.Auto });
+        strip.ColumnDefinitions.Add(new ColumnDefinition());
+        strip.ColumnDefinitions.Add(new ColumnDefinition { Width = GridLength.Auto });
+        Grid.SetColumn(_viewport, 1);
+        Grid.SetColumn(_moveHint, 2);
+        strip.Children.Add(_heading);
+        strip.Children.Add(_viewport);
+        strip.Children.Add(_moveHint);
+        Content = new Border
+        {
+            Background = new SolidColorBrush(Color.FromArgb(170, 22, 27, 23)),
+            CornerRadius = new CornerRadius(3), Padding = new Thickness(SidePadding, 0, SidePadding, 0), Child = strip
+        };
+        _viewport.SizeChanged += (_, _) => UpdateScroll();
+        IsVisibleChanged += (_, _) => UpdateScroll();
         SourceInitialized += (_, _) => SetMoving(false);
         Deactivated += (_, _) => SetMoving(false);
         MouseLeftButtonDown += DragOverlay;
@@ -64,25 +89,30 @@ internal sealed class KappaChecklistOverlay : Window
 
     internal void SetItems(bool pve, (string Name, bool NeedsCheck)[] remaining)
     {
-        _heading.Text = $"Kappa · {(pve ? "PvE" : "PvP")} · {remaining.Length} remaining";
-        _left.Inlines.Clear();
-        _right.Inlines.Clear();
-        if (remaining.Length == 0) _left.Inlines.Add(new Run("Checklist complete") { Foreground = AppTheme.Mist });
-        int leftCount = (remaining.Length + 1) / 2;
-        for (int i = 0; i < remaining.Length; i++)
-        {
-            var column = i < leftCount ? _left : _right;
-            if (column.Inlines.Count > 0) column.Inlines.Add(new LineBreak());
-            var (name, check) = remaining[i];
-            column.Inlines.Add(new Run(name) { Foreground = AppTheme.KappaItemBrush(check) });
-        }
+        string summary = $"Kappa · {(pve ? "PvE" : "PvP")} · {remaining.Length} left";
+        if (_heading.Text == summary && _items.SequenceEqual(remaining)) return;
+        _items = remaining;
+        _heading.Text = summary;
+        WriteNames(_names);
+        WriteNames(_repeatedNames);
         KeepInView();
+
+        void WriteNames(TextBlock line)
+        {
+            line.Inlines.Clear();
+            if (remaining.Length == 0) line.Inlines.Add(new Run("Checklist complete") { Foreground = AppTheme.Mist });
+            foreach (var (name, check) in remaining)
+            {
+                if (line.Inlines.Count > 0) line.Inlines.Add(new Run("  ·  ") { Foreground = AppTheme.Muted });
+                line.Inlines.Add(new Run(name) { Foreground = AppTheme.KappaItemBrush(check) });
+            }
+        }
     }
 
     internal void ShowAt(Drawing.Rectangle area, int? x, int? y)
     {
         new WindowInteropHelper(this).EnsureHandle();
-        // Determine the DPI on the target display before laying out the list.
+        // Determine the DPI on the target display before laying out the strip.
         MoveNative(area.Left, area.Top);
         FitToArea(area);
         Show();
@@ -120,6 +150,7 @@ internal sealed class KappaChecklistOverlay : Window
         FitToArea(area);
         UpdateLayout();
         ClampToArea(area, bounds.Left, bounds.Top);
+        UpdateScroll();
     }
 
     private void FitToArea(Drawing.Rectangle area)
@@ -128,14 +159,40 @@ internal sealed class KappaChecklistOverlay : Window
         double factor = dpi == 0 ? 1 : dpi / 96d;
         MaxWidth = Math.Max(1, area.Width / factor - 16);
         MaxHeight = Math.Max(1, area.Height / factor - 16);
-        Width = Math.Min(PanelWidth, MaxWidth);
+        var unconstrained = new Size(double.PositiveInfinity, StripHeight);
+        _heading.Measure(unconstrained);
+        _names.Measure(unconstrained);
+        _moveHint.Measure(unconstrained);
+        double desired = 2 * SidePadding + _heading.DesiredSize.Width + _names.DesiredSize.Width + _moveHint.DesiredSize.Width;
+        Width = Math.Min(Math.Min(desired, MaximumWidth), MaxWidth);
+    }
+
+    private void UpdateScroll()
+    {
+        double nameWidth = _names.DesiredSize.Width;
+        double distance = IsVisible && !IsHitTestVisible && _viewport.ActualWidth > 0
+            && nameWidth > _viewport.ActualWidth + 1 ? nameWidth + RepeatGap : 0;
+        if (distance == _scrollDistance) return;
+
+        _scrollDistance = distance;
+        _offset.BeginAnimation(TranslateTransform.XProperty, null);
+        _offset.X = 0;
+        _repeatedNames.Visibility = distance > 0 ? Visibility.Visible : Visibility.Collapsed;
+        if (distance > 0)
+        {
+            var slide = new DoubleAnimation(0, -distance, TimeSpan.FromSeconds(distance / ScrollSpeed))
+            {
+                RepeatBehavior = RepeatBehavior.Forever
+            };
+            _offset.BeginAnimation(TranslateTransform.XProperty, slide);
+        }
     }
 
     private void ClampToArea(Drawing.Rectangle area, int? x, int? y)
     {
         if (!Native.TryGetWindowBounds(Handle, out var bounds)) return;
-        int left = Math.Clamp(x ?? area.Right - bounds.Width - 18, area.Left, Math.Max(area.Left, area.Right - bounds.Width));
-        int top = Math.Clamp(y ?? area.Top + 30, area.Top, Math.Max(area.Top, area.Bottom - bounds.Height));
+        int left = Math.Clamp(x ?? area.Left + (area.Width - bounds.Width) / 2, area.Left, Math.Max(area.Left, area.Right - bounds.Width));
+        int top = Math.Clamp(y ?? area.Top + 8, area.Top, Math.Max(area.Top, area.Bottom - bounds.Height));
         MoveNative(left, top);
     }
 
