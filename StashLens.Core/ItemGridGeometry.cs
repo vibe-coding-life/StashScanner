@@ -125,8 +125,10 @@ public static class ItemGridGeometry
                 // Number the shared separator as the first pixel of each tile.
                 int tileWidth = right - left + 2, tileHeight = bottom - top + 2;
                 if (left == 0 || top == 0 || right == width - 1 || bottom == height - 1
-                    || !FitsGrid(tileWidth) || !FitsGrid(tileHeight)
-                    || count < .92 * (tileWidth - 1) * (tileHeight - 1))
+                    || !FitsGrid(tileWidth) || !FitsGrid(tileHeight))
+                    continue;
+                int interiorArea = (tileWidth - 1) * (tileHeight - 1);
+                if (count < .92 * interiorArea && !HasClosedOutline(left, top, right, bottom, count, interiorArea))
                     continue;
                 result.Add(new Rectangle(left - 1, top - 1, tileWidth, tileHeight));
 
@@ -148,6 +150,38 @@ public static class ItemGridGeometry
         {
             double slots = Math.Round(size / pitch);
             return slots is >= 1 and <= 16 && Math.Abs(size - slots * pitch) <= Math.Max(3, 5 * scale);
+        }
+
+        bool HasClosedOutline(int left, int top, int right, int bottom, int count, int interiorArea)
+        {
+            // Highlighted item pixels can share the separator colours. Recover
+            // the tile only when its four sides close and every missing interior
+            // pixel was marked as a divider.
+            if (count < .80 * interiorArea) return false;
+            int outerLeft = left - 1, outerRight = right + 1;
+            int outerTop = top - 1, outerBottom = bottom + 1;
+            int horizontalLength = outerRight - outerLeft + 1;
+            int verticalLength = outerBottom - outerTop + 1;
+            if (!MarkedSpan(outerTop * width + outerLeft, horizontalLength, 1)
+                || !MarkedSpan(outerBottom * width + outerLeft, horizontalLength, 1)
+                || !MarkedSpan(outerTop * width + outerLeft, verticalLength, width)
+                || !MarkedSpan(outerTop * width + outerRight, verticalLength, width))
+                return false;
+
+            for (int y = top; y <= bottom; y++)
+            {
+                token.ThrowIfCancellationRequested();
+                for (int x = left; x <= right; x++)
+                    if (state[y * width + x] == 1) count++;
+            }
+            return count == interiorArea;
+        }
+
+        bool MarkedSpan(int start, int length, int stride)
+        {
+            for (int i = 0; i < length; i++)
+                if (state[start + i * stride] != 1) return false;
+            return true;
         }
 
         void MarkRuns(int lines, int length, int across, int along)

@@ -76,7 +76,9 @@ public partial class App : System.Windows.Application
         string photo=Directory.EnumerateFiles(images,"*-base.webp").First();
         var image=Recognition.ReferenceImageDecoder.DecodeAlpha(File.ReadAllBytes(photo));
         if(image.Width!=64 || image.Height!=64) throw new InvalidDataException("Bundled native image decoding failed");
-        using var ocr=new Services.TesseractLabelReader();
+        // Exercise Item Values as the first OCR consumer in a fresh process.
+        using var itemText = new Services.ItemTextSession();
+        itemText.Engine(Path.Combine(AppContext.BaseDirectory, "tessdata"));
         if(string.IsNullOrEmpty(OpenCvSharp.Cv2.GetVersionString()))throw new InvalidDataException("OpenCV initialization failed");
     }
 

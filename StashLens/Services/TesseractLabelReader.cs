@@ -17,14 +17,19 @@ public sealed class TesseractLabelReader : ILabelReader
     public TesseractLabelReader(string? tessdata = null,bool useAccurateFallback=false,float fallbackBelow=.68f,IEnumerable<string>? supportedNames=null)
     {
         _useAccurateFallback=useAccurateFallback;_fallbackBelow=fallbackBelow;_knownNames=(supportedNames??[]).Select(AmmoCatalog.Normalize).ToHashSet(StringComparer.Ordinal);
+        ConfigureNativeLibraries();
+        _engine = new(tessdata ?? Path.Combine(AppContext.BaseDirectory, "tessdata"), "eng", EngineMode.Default);
+        _engine.SetVariable("tessedit_char_whitelist", "ABCDEFGHIJKLMNOPQRSTUVWXYZabcdefghijklmnopqrstuvwxyz0123456789-. ");
+    }
+
+    internal static void ConfigureNativeLibraries()
+    {
         // Explicit native path is required when the managed wrapper is bundled.
         TesseractEnviornment.CustomSearchPath=AppContext.BaseDirectory;
         if(OperatingSystem.IsWindows())
             foreach(string file in new[]{"tesseract50.dll","leptonica-1.82.0.dll"})
                 if(!File.Exists(Path.Combine(AppContext.BaseDirectory,"x64",file)))
                     throw new DllNotFoundException("Missing native OCR library: x64/"+file+". Extract the complete package.");
-        _engine = new(tessdata ?? Path.Combine(AppContext.BaseDirectory, "tessdata"), "eng", EngineMode.Default);
-        _engine.SetVariable("tessedit_char_whitelist", "ABCDEFGHIJKLMNOPQRSTUVWXYZabcdefghijklmnopqrstuvwxyz0123456789-. ");
     }
     public OcrReading Read(PixelImage label, string pass, CancellationToken cancellation)
     {

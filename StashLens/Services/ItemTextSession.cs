@@ -24,6 +24,7 @@ internal sealed class ItemTextSession:IDisposable
     internal TesseractEngine Engine(string directory)
     {
         if(_engines.TryGetValue(directory,out var engine))return engine;
+        TesseractLabelReader.ConfigureNativeLibraries();
         engine=new TesseractEngine(directory,"eng",EngineMode.LstmOnly);
         // Each frame must stand on its own pixels, not a document dictionary learned from another item.
         engine.SetVariable("classify_enable_learning",false);engine.SetVariable("classify_enable_adaptive_matcher",false);
