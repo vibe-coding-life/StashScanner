@@ -206,8 +206,12 @@ public partial class MainWindow
     {
         var area = System.Windows.Forms.Screen.FromHandle(_handle).WorkingArea;
         int? previousX = _settings.KappaOverlayX, previousY = _settings.KappaOverlayY;
+        double previousTextSize = _settings.ItemOverlayTextSize;
+        double previousBackdrop = _settings.ItemOverlayBackdrop;
+        double previousOpacity = PinnedOpacitySlider.Value;
         try
         {
+            _settings.ItemOverlayTextSize = 14;
             SaveKappaOverlayPosition(area.Left + 16, area.Top + 16);
             KappaOverlayButton.RaiseEvent(new RoutedEventArgs(Button.ClickEvent));
             var overlay = _kappaOverlay ?? throw new InvalidOperationException("The quick Kappa checklist did not open.");
@@ -218,7 +222,7 @@ public partial class MainWindow
                 "The quick Kappa checklist is visible, click-through and nonactivating");
             var names = Descendants(overlay).OfType<TextBlock>().SelectMany(text => text.Inlines.OfType<Run>()).ToArray();
             require(names.All(name => name.Text != found)
-                && names.Any(name => name.Text == possible && name.Foreground == AppTheme.KappaItemBrush(true)),
+                && names.Any(name => name.Text == possible && name.Foreground == PriceStatusEdges.ValueBrush(ItemValueBand.Medium)),
                 "The quick checklist omits found items and identifies possible matches in orange");
             require(Native.TryGetWindowBounds(handle, out var bounds) && area.Contains(bounds)
                 && bounds.Left == Math.Min(area.Left + 16, area.Right - bounds.Width)
@@ -229,15 +233,43 @@ public partial class MainWindow
             var track = Descendants(overlay).OfType<StackPanel>().Single(panel => panel.RenderTransform is TranslateTransform);
             var offset = (TranslateTransform)track.RenderTransform;
             double fullWidth = overlay.ActualWidth;
-            require(overlay.ActualHeight <= 26.5 && fullWidth <= 640.5 && track.Parent is Grid { ClipToBounds: true },
+            require(overlay.ActualHeight <= 26.5 && fullWidth <= 640.5 && track.Parent is Canvas { ClipToBounds: true },
                 "The quick checklist fits in a single clipped line");
             double start = offset.X;
             await Task.Delay(300);
             require(offset.X < start, "The remaining names scroll across the visible Kappa strip");
 
             overlay.SetItems(false, [("Cord", false)]);
-            require(overlay.ActualWidth < fullWidth / 2 && offset.X == 0,
-                "A short Kappa list shrinks to its text and stops scrolling");
+            var repeats = track.Children.OfType<TextBlock>().ToArray();
+            require(overlay.ActualWidth < fullWidth / 2 && repeats.Length == 2
+                && repeats.All(line => line.Inlines.OfType<Run>().Any(run => run.Text.Trim() == "│ Start │")),
+                "A short Kappa list has two compact copies with a start separator in each cycle");
+            double secondLeft = repeats[1].TransformToAncestor(track).Transform(new Point()).X;
+            require(Math.Abs(secondLeft - repeats[0].ActualWidth) < .5,
+                "The next Kappa cycle begins directly after the first without an empty span");
+            var wrapTimer = System.Diagnostics.Stopwatch.StartNew();
+            double previousOffset = offset.X;
+            bool wrapped = false;
+            while (!wrapped && wrapTimer.Elapsed < TimeSpan.FromSeconds(6))
+            {
+                await Task.Delay(80);
+                double currentOffset = offset.X;
+                wrapped = currentOffset > previousOffset + 2;
+                previousOffset = currentOffset;
+            }
+            require(wrapped && offset.HasAnimatedProperties, "The short Kappa list wraps and keeps scrolling");
+
+            PinnedOpacitySlider.Value = .65;
+            _settings.ItemOverlayTextSize = 20;
+            _settings.ItemOverlayBackdrop = .45;
+            RefreshItemDisplaySettings();
+            var priceView = new PriceTextView(null, "", .45, 20);
+            require(Math.Abs(overlay.Opacity - .65) < .001
+                && overlay.Content is Border { Background: SolidColorBrush kappaBackdrop }
+                && priceView.Background is SolidColorBrush priceBackdrop && kappaBackdrop.Color == priceBackdrop.Color
+                && repeats.All(line => line.FontSize == 20 && line.FontFamily.Source == TextElement.GetFontFamily(priceView).Source)
+                && overlay.ActualHeight >= repeats[0].ActualHeight + 5,
+                "The open Kappa strip uses the pinned panel opacity, backdrop, font and text size");
             RefreshKappaOverlay();
 
             KappaMoveOverlayButton.RaiseEvent(new RoutedEventArgs(Button.ClickEvent));
@@ -247,6 +279,9 @@ public partial class MainWindow
             require(!overlay.IsVisible && !overlay.IsHitTestVisible, "The shortcut hides the checklist and exits move mode");
             PressShortcut();
             require(overlay.IsVisible && !overlay.IsHitTestVisible, "The shortcut reopens the checklist in click-through mode");
+            var sample = KappaItems.Items.OfType<CollectorRow>().Where(row => !row.IsFound).Take(7)
+                .Select(row => (row.DisplayName, row.NeedsCheck)).ToArray();
+            overlay.SetItems(false, sample);
             RenderWindow(overlay, directory, "kappa-overlay-strip.png", overlay.ActualWidth, overlay.ActualHeight);
 
             void PressShortcut()
@@ -261,6 +296,10 @@ public partial class MainWindow
             _kappaOverlay?.Close();
             _settings.KappaOverlayX = previousX;
             _settings.KappaOverlayY = previousY;
+            _settings.ItemOverlayTextSize = previousTextSize;
+            _settings.ItemOverlayBackdrop = previousBackdrop;
+            PinnedOpacitySlider.Value = previousOpacity;
+            RefreshItemDisplaySettings();
             _settings.Save();
         }
     }

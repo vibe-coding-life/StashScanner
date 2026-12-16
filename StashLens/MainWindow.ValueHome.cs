@@ -158,6 +158,7 @@ public partial class MainWindow
         _settings.CursorPriceOpacity=CursorOpacitySlider.Value;_settings.PinnedPriceOpacity=PinnedOpacitySlider.Value;
         if(_itemCard is not null)_itemCard.Opacity=_settings.CursorPriceOpacity;
         if(_itemPanel is not null)_itemPanel.Opacity=_settings.PinnedPriceOpacity;
+        if(_kappaOverlay is not null)_kappaOverlay.Opacity=_settings.PinnedPriceOpacity;
         try{_settings.Save();}catch(Exception error) when(FailureDiagnostics.IsRecoverable(error)){ValueStateText.Text="Opacity changed; settings could not be saved.";}
     }
 

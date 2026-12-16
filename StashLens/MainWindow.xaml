@@ -61,8 +61,8 @@
      <UniformGrid Columns="2" Margin="0,8,0,0"><Button Content="Overlay settings" Click="ValueSettings_Click" Height="34" Margin="0,0,4,0"/><Button x:Name="ValuePinLockButton" Content="Pin / lock panel" Click="TogglePinLock_Click" Height="34" Margin="4,0,0,0"/></UniformGrid>
      <DockPanel Margin="0,10,0,3"><TextBlock Text="{Binding Value, ElementName=CursorOpacitySlider, StringFormat={}{0:P0}}" DockPanel.Dock="Right" TextAlignment="Right" FontSize="15"/><TextBlock Text="Cursor overlay opacity" FontSize="15"/></DockPanel>
      <Slider x:Name="CursorOpacitySlider" AutomationProperties.Name="Cursor overlay opacity" Minimum="0" Maximum="1" TickFrequency="0.05" IsSnapToTickEnabled="True" ValueChanged="OpacitySlider_Changed"/>
-     <DockPanel Margin="0,6,0,3"><TextBlock Text="{Binding Value, ElementName=PinnedOpacitySlider, StringFormat={}{0:P0}}" DockPanel.Dock="Right" TextAlignment="Right" FontSize="15"/><TextBlock Text="Pinned overlay opacity" FontSize="15"/></DockPanel>
-     <Slider x:Name="PinnedOpacitySlider" AutomationProperties.Name="Pinned overlay opacity" Minimum="0" Maximum="1" TickFrequency="0.05" IsSnapToTickEnabled="True" ValueChanged="OpacitySlider_Changed"/>
+     <DockPanel Margin="0,6,0,3"><TextBlock Text="{Binding Value, ElementName=PinnedOpacitySlider, StringFormat={}{0:P0}}" DockPanel.Dock="Right" TextAlignment="Right" FontSize="15"/><TextBlock Text="Pinned and Kappa opacity" FontSize="15"/></DockPanel>
+     <Slider x:Name="PinnedOpacitySlider" AutomationProperties.Name="Pinned and Kappa opacity" Minimum="0" Maximum="1" TickFrequency="0.05" IsSnapToTickEnabled="True" ValueChanged="OpacitySlider_Changed"/>
      <Button Content="Manual scan in 3 seconds" Click="ManualValueScan_Click" Height="34" HorizontalContentAlignment="Left" Margin="0,8,0,0"/>
      <Button Content="Save scans for support…" Click="ExportItemScan_Click" ToolTip="Saves recent captures and recognition logs in a local ZIP file." Height="34" HorizontalContentAlignment="Left" Margin="0,8,0,0"/>
      <Border Style="{StaticResource RuleLine}"/>
@@ -343,10 +343,10 @@
      <CheckBox x:Name="RotatedIconsBox" Content="Recognise rotated item icons"/>
      <CheckBox x:Name="CacheTemplatesBox" Content="Cache prepared item images"/>
      <CheckBox x:Name="ShiftClickBox" Content="Require Shift + left-click for icon scans"/>
-     <TextBlock Text="Cursor and pinned opacity sliders are on Item Values." FontSize="15" Foreground="{StaticResource Muted}" TextWrapping="Wrap" Margin="0,8,0,4"/>
+     <TextBlock Text="Overlay opacity sliders are on Item Values." FontSize="15" Foreground="{StaticResource Muted}" TextWrapping="Wrap" Margin="0,8,0,4"/>
 
-     <TextBlock Text="Text size" FontSize="15" Margin="0,8,0,4"/><Slider x:Name="OverlayTextSlider" SmallChange="1" LargeChange="3" Minimum="11" Maximum="24" TickFrequency="1" IsSnapToTickEnabled="True"/>
-     <TextBlock Text="Pinned background · zero is fully transparent" FontSize="15" Margin="0,8,0,4"/><Slider x:Name="OverlayBackdropSlider" Minimum="0" Maximum="0.9" TickFrequency="0.1" IsSnapToTickEnabled="True"/>
+     <TextBlock Text="Item Values and Kappa text size" FontSize="15" Margin="0,8,0,4"/><Slider x:Name="OverlayTextSlider" SmallChange="1" LargeChange="3" Minimum="11" Maximum="24" TickFrequency="1" IsSnapToTickEnabled="True"/>
+     <TextBlock Text="Pinned and Kappa backdrop opacity" FontSize="15" Margin="0,8,0,4"/><Slider x:Name="OverlayBackdropSlider" Minimum="0" Maximum="0.9" TickFrequency="0.1" IsSnapToTickEnabled="True"/>
      <TextBlock Text="Item scan animation" FontSize="15" Margin="0,8,0,4"/>
      <ComboBox x:Name="ItemAnimationBox" AutomationProperties.Name="Item scan animation">
       <ComboBoxItem Content="Smooth motion"/><ComboBoxItem Content="Subtle fade"/><ComboBoxItem Content="No animation"/>

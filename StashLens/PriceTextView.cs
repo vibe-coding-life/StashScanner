@@ -2,7 +2,6 @@ using System.Windows;
 using System.Windows.Controls;
 using System.Windows.Documents;
 using System.Windows.Media;
-using System.Windows.Media.Effects;
 using StashLens.Models;
 using StashLens.Recognition;
 
@@ -11,7 +10,6 @@ namespace StashLens;
 /// <summary>The detailed price strip for Item Values and the pinned panel.</summary>
 internal sealed class PriceTextView : Border
 {
-    private static readonly Brush Muted = new SolidColorBrush(Color.FromRgb(184, 194, 189));
     private readonly TextBlock _message = Text();
     private readonly TextBlock _kappaNotice = new()
     {
@@ -37,13 +35,13 @@ internal sealed class PriceTextView : Border
     {
         Width = 240;
         BorderThickness = new Thickness(3, 0, 0, 0);
-        TextElement.SetFontFamily(this, new FontFamily("Segoe UI"));
+        TextElement.SetFontFamily(this, AppTheme.OverlayFont);
         TextElement.SetForeground(this, Brushes.White);
-        Effect = new DropShadowEffect { Color = Colors.Black, BlurRadius = 3, ShadowDepth = 1, Opacity = .95 };
+        Effect = AppTheme.CreateOverlayShadow();
         _name.FontWeight = FontWeights.SemiBold;
         _amount.FontWeight = FontWeights.Bold;
         _band.VerticalAlignment = VerticalAlignment.Center;
-        _source.Foreground = _trader.Foreground = Muted;
+        _source.Foreground = _trader.Foreground = AppTheme.OverlayMuted;
         DockPanel.SetDock(_band, Dock.Right);
         var line = new DockPanel { Margin = new Thickness(0, 5, 0, 3) };
         line.Children.Add(_band);
@@ -68,9 +66,8 @@ internal sealed class PriceTextView : Border
 
     internal void SetAppearance(double backdrop, double textSize, ItemOverlayAnimation motion)
     {
-        double size = double.IsFinite(textSize) ? Math.Clamp(textSize, 11, 24) : 14;
-        double alpha = double.IsFinite(backdrop) ? Math.Clamp(backdrop, 0, .9) : 0;
-        Background = new SolidColorBrush(Color.FromArgb((byte)Math.Round(alpha * 255), 16, 21, 19));
+        double size = AppTheme.OverlayTextSize(textSize);
+        Background = AppTheme.OverlayBackground(backdrop);
         _message.FontSize = _name.FontSize = size;
         _kappaNotice.FontSize = Math.Max(11, size - 1);
         _amount.FontSize = size + 7;

@@ -97,5 +97,6 @@ public partial class MainWindow
         ValueQuoteView().SetAppearance(0, _settings.ItemOverlayTextSize, _settings.ItemOverlayMotion);
         _itemPanel?.SetAppearance(_settings.ItemOverlayBackdrop, _settings.ItemOverlayTextSize, _settings.ItemOverlayMotion);
         _itemCard?.SetAppearance(_settings.ItemPriceSeconds, _settings.ItemOverlayTextSize, _settings.ItemOverlayMotion);
+        RefreshKappaOverlayAppearance();
     }
 }

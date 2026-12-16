@@ -64,6 +64,7 @@ public partial class MainWindow
             _kappaOverlay = new KappaChecklistOverlay(SaveKappaOverlayPosition);
             _kappaOverlay.Closed += (_, _) => { _kappaOverlay = null; KappaOverlayButton.Content = "Show overlay"; };
         }
+        RefreshKappaOverlayAppearance();
         RefreshKappaOverlay();
         if (!_kappaOverlay.IsVisible)
         {
@@ -99,6 +100,9 @@ public partial class MainWindow
             .Select(row => (row.DisplayName, row.NeedsCheck)).ToArray();
         overlay.SetItems(_settings.KappaPve, remaining);
     }
+
+    private void RefreshKappaOverlayAppearance() =>
+        _kappaOverlay?.SetAppearance(_settings.ItemOverlayBackdrop, _settings.ItemOverlayTextSize, _settings.PinnedPriceOpacity);
 
     private void SaveKappaOverlayPosition(int x, int y)
     {
